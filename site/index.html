@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>College Data Feeds</title>
-<meta name="claude:search" content="A searchable directory of free data feeds and APIs published by universities. Search or filter by topic and access, then click a card to open a side drawer with what the data contains, how to use it and how to access it. Dark header with a large search box over a grid of slim cards, like a public data catalog.">
+<meta name="claude:search" content="A searchable directory of free data feeds and APIs published by universities. Search, sort or filter by topic and access, then click a card to open a side drawer with what the data contains, how to use it and how to access it. Dark header with a large search box over a grid of slim cards, like a public data catalog.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
@@ -56,6 +56,7 @@ dt{color:var(--muted)}dd{margin:0;overflow-wrap:anywhere}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--hot);color:#fff;text-decoration:none;font-weight:600;border:0;cursor:pointer}
 .btn.ghost{background:none;color:var(--ink);border:1px solid var(--line)}
 footer{max-width:1440px;margin:0 auto;padding:0 max(5vw,16px) 40px;color:var(--muted);font-size:14px}
+@media (max-width:700px){.tb{position:static;gap:4px 16px}.tb select{flex:1 1 150px}#count{margin-left:0;width:100%}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -67,6 +68,11 @@ footer{max-width:1440px;margin:0 auto;padding:0 max(5vw,16px) 40px;color:var(--m
 </section>
 <div class="tb">
   <select id="cat" aria-label="Topic"><option value="">All topics</option></select>
+  <select id="sort" aria-label="Sort by">
+    <option value="best">Sort: best match</option><option value="name">Sort: name</option>
+    <option value="inst">Sort: university</option><option value="cat">Sort: topic</option>
+    <option value="freq">Sort: most often updated</option><option value="api">Sort: APIs first</option>
+  </select>
   <label><input type="checkbox" id="api"> Has an API</label>
   <label><input type="checkbox" id="open"> No sign-up</label>
   <label><input type="checkbox" id="fresh"> Updated daily or weekly</label>
@@ -131,6 +137,20 @@ function detail(s) {
   <p class="go"><a class="btn" href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">Open source</a>${s.access.api_docs ? `<a class="btn ghost" href="${esc(safeUrl(s.access.api_docs))}" target="_blank" rel="noopener">API docs</a>` : ""}</p>`;
 }
 
+// Turns free-text update frequencies into a rank: 0 is real time, 9 is no longer updated.
+const FREQ = [[/no longer/i, 9], [/static/i, 8], [/real time|minute|hourly/i, 0], [/daily|continuous/i, 1], [/weekly/i, 2],
+  [/monthly/i, 3], [/quarterly|several|twice a year|periodic|ongoing|during each year/i, 4],
+  [/year or two|two years|2 years/i, 6], [/few years/i, 7], [/annual|yearly|each march/i, 5]];
+const freq = SOURCES.map(s => (FREQ.find(([re]) => re.test(s.update_frequency)) || [0, 7])[1]);
+const abc = (a, b) => a.localeCompare(b, undefined, { sensitivity: "base" });
+const SORTS = {
+  name: (a, b) => abc(SOURCES[a].name, SOURCES[b].name),
+  inst: (a, b) => abc(SOURCES[a].institution, SOURCES[b].institution) || abc(SOURCES[a].name, SOURCES[b].name),
+  cat: (a, b) => a - b,
+  freq: (a, b) => freq[a] - freq[b] || abc(SOURCES[a].name, SOURCES[b].name),
+  api: (a, b) => (+!SOURCES[a].access.type.includes("API")) - (+!SOURCES[b].access.type.includes("API")) || a - b
+};
+
 function render() {
   const c = $("cat").value, words = $("q").value.toLowerCase().split(/\s+/).filter(Boolean);
   const res = words.map(wordRe), found = [];
@@ -141,7 +161,9 @@ function render() {
       if (sc) found.push([sc, i]);
     }
   });
-  if (words.length) found.sort((a, b) => b[0] - a[0] || a[1] - b[1]);
+  const by = $("sort").value;
+  if (SORTS[by]) found.sort((a, b) => SORTS[by](a[1], b[1]));
+  else if (words.length) found.sort((a, b) => b[0] - a[0] || a[1] - b[1]);
   const hits = found.map(([, i]) => card(SOURCES[i], i));
   $("count").textContent = `${hits.length} of ${SOURCES.length} sources`;
   $("list").innerHTML = hits.length ? hits.join("") : `<div class="empty">No sources match. Try fewer words or clear a filter.</div>`;
@@ -161,7 +183,7 @@ $("drawer").addEventListener("click", e => {
   if (e.target.id === "close" || e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) close();
 });
 $("list").addEventListener("click", e => { const b = e.target.closest(".card"); if (b) open(+b.dataset.i); });
-["q", "cat", "api", "open", "fresh"].forEach(id => $(id).addEventListener("input", render));
+["q", "cat", "sort", "api", "open", "fresh"].forEach(id => $(id).addEventListener("input", render));
 render();
 const start = decodeURIComponent(location.hash.slice(1));
 if (start) open(SOURCES.findIndex(s => s.id === start));
