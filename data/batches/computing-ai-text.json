@@ -1,0 +1,2629 @@
+[
+  {
+    "id": "stanford-helm",
+    "name": "HELM (Holistic Evaluation of Language Models)",
+    "institution": "Stanford University (Center for Research on Foundation Models)",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "LLM",
+      "benchmarks",
+      "leaderboard",
+      "AI evaluation"
+    ],
+    "summary": "Stanford's open leaderboard and raw results comparing large language models across many tasks and metrics.",
+    "contents": "Scores for dozens of commercial and open language models on scenarios such as question answering, reasoning, summarization, safety, bias and efficiency, plus the raw prompts, model outputs and per-instance results behind every score. Several themed leaderboards (capabilities, safety, multimodal, MMLU).",
+    "use_cases": [
+      "Compare language models before choosing one for an app",
+      "Study how model rankings change with the metric",
+      "Reuse the raw outputs to build your own evaluations"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "JSON",
+        "web leaderboard"
+      ],
+      "api_docs": "https://crfm-helm.readthedocs.io/"
+    },
+    "update_frequency": "Several times a year as models are added",
+    "coverage": "Major LLMs from 2022 on",
+    "license": "Apache 2.0 (code); results free to use with citation",
+    "url": "https://crfm.stanford.edu/helm/",
+    "notes": "The open-source 'crfm-helm' Python package reruns the benchmarks.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "stanford-ai-index",
+    "name": "AI Index Report and Data",
+    "institution": "Stanford University (Institute for Human-Centered AI)",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "AI trends",
+      "policy",
+      "investment",
+      "research output"
+    ],
+    "summary": "Stanford's yearly report on the state of AI, with the underlying chart data released for free.",
+    "contents": "Data on AI research publications, notable models, training compute and cost, benchmark progress, private investment, jobs and skills, AI legislation, public opinion and education, gathered from many partners and cleaned into consistent series.",
+    "use_cases": [
+      "Chart AI investment or research trends by country",
+      "Back up a pitch or article with sourced AI statistics",
+      "Track how fast benchmarks are being saturated"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "PDF"
+      ]
+    },
+    "update_frequency": "Yearly (spring)",
+    "coverage": "Global, mostly 2010s to present",
+    "license": "Free to use with citation (CC BY-ND for the report)",
+    "url": "https://hai.stanford.edu/ai-index",
+    "notes": "Chart data is linked from each year's report page.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "swe-bench",
+    "name": "SWE-bench",
+    "institution": "Princeton University (Princeton NLP)",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "LLM",
+      "coding",
+      "benchmarks",
+      "software engineering",
+      "agents"
+    ],
+    "summary": "Benchmark of real GitHub issues that tests whether AI systems can fix bugs in real Python codebases.",
+    "contents": "About 2,300 task instances drawn from real issues and pull requests in 12 popular Python repositories, each with the issue text, the repository snapshot and the tests that must pass. Includes the human-checked 'Verified' and smaller 'Lite' subsets, plus a public leaderboard of agent results.",
+    "use_cases": [
+      "Evaluate a coding agent or model on realistic tasks",
+      "Compare published agent scores",
+      "Build training or evaluation data for code models"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Parquet",
+        "JSON",
+        "Docker harness"
+      ]
+    },
+    "update_frequency": "Leaderboard updated continuously; dataset versioned",
+    "coverage": "Python open-source projects",
+    "license": "MIT",
+    "url": "https://www.swebench.com/",
+    "notes": "Data is on Hugging Face (princeton-nlp/SWE-bench); evaluation needs Docker.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "mmlu",
+    "name": "MMLU (Massive Multitask Language Understanding)",
+    "institution": "University of California, Berkeley (Hendrycks et al.)",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "LLM",
+      "benchmarks",
+      "knowledge",
+      "multiple choice"
+    ],
+    "summary": "The widely cited 57-subject multiple-choice exam used to measure what language models know.",
+    "contents": "About 15,900 four-option questions across 57 subjects from elementary math and US history to law, medicine and computer science, split into dev, validation and test sets.",
+    "use_cases": [
+      "Benchmark a language model's general knowledge",
+      "Find which subjects a model is weak in",
+      "Teach how LLM evaluation works"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "57 academic and professional subjects",
+    "license": "MIT",
+    "url": "https://github.com/hendrycks/test",
+    "notes": "Also on Hugging Face as cais/mmlu. Top models now score near the ceiling; see MMLU-Pro for a harder version.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "math-benchmark",
+    "name": "MATH Competition Mathematics Dataset",
+    "institution": "University of California, Berkeley (Hendrycks et al.)",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "LLM",
+      "math",
+      "reasoning",
+      "benchmarks"
+    ],
+    "summary": "12,500 competition math problems with step-by-step solutions for testing math reasoning in AI models.",
+    "contents": "Problems from AMC, AIME and other competitions across seven subjects (algebra, geometry, number theory, counting and probability and more), each with a difficulty level from 1 to 5 and a full LaTeX worked solution.",
+    "use_cases": [
+      "Measure a model's math reasoning",
+      "Fine-tune a model on worked solutions",
+      "Build a math tutoring app"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "JSON"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "Five difficulty levels, seven subjects",
+    "license": "MIT",
+    "url": "https://github.com/hendrycks/math",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "ogb",
+    "name": "Open Graph Benchmark (OGB)",
+    "institution": "Stanford University (SNAP group) with partners",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "graphs",
+      "graph neural networks",
+      "benchmarks",
+      "leaderboard"
+    ],
+    "summary": "Standard large-scale graph datasets and leaderboards for machine learning on graphs.",
+    "contents": "Node, link and graph prediction datasets drawn from citation networks, product co-purchases, protein interactions, molecules, knowledge graphs and code, with fixed splits, evaluators and public leaderboards. Includes the OGB-LSC large-scale challenge sets.",
+    "use_cases": [
+      "Benchmark a graph neural network",
+      "Predict molecular properties or citation links",
+      "Compare against published leaderboard results"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "Python package (PyTorch Geometric, DGL)",
+        "CSV"
+      ],
+      "api_docs": "https://ogb.stanford.edu/docs/home/"
+    },
+    "update_frequency": "Occasional new versions",
+    "coverage": "Graphs from thousands to billions of edges",
+    "license": "MIT (code); dataset licenses vary",
+    "url": "https://ogb.stanford.edu",
+    "notes": "pip install ogb downloads datasets automatically.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "pmlb",
+    "name": "Penn Machine Learning Benchmarks (PMLB)",
+    "institution": "University of Pennsylvania (Epistasis Lab, now at Cedars-Sinai)",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "tabular",
+      "classification",
+      "regression",
+      "benchmarks"
+    ],
+    "summary": "A curated collection of hundreds of cleaned tabular datasets for benchmarking machine learning methods.",
+    "contents": "Roughly 400 classification and regression datasets in a single standardized format with metadata and summary statistics, gathered from UCI, OpenML, Kaggle and other sources.",
+    "use_cases": [
+      "Benchmark a new algorithm across many datasets at once",
+      "Teach machine learning with clean data",
+      "Run AutoML comparisons"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "TSV (gzipped)",
+        "Python package"
+      ]
+    },
+    "update_frequency": "Occasional",
+    "coverage": "Tabular datasets of many sizes",
+    "license": "MIT (individual datasets keep their source licenses)",
+    "url": "https://epistasislab.github.io/pmlb/",
+    "notes": "pip install pmlb, then fetch_data('name').",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "libsvm-datasets",
+    "name": "LIBSVM Data Sets",
+    "institution": "National Taiwan University (Chih-Jen Lin)",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "classification",
+      "regression",
+      "sparse data",
+      "benchmarks"
+    ],
+    "summary": "Ready-to-use classification, regression and multi-label datasets preprocessed in LIBSVM sparse format.",
+    "contents": "Hundreds of datasets including text (news20, rcv1), click-through (criteo, avazu, kdd2010), image and classic UCI sets, each already scaled and split, with source and size notes.",
+    "use_cases": [
+      "Test linear models and SVMs on large sparse data",
+      "Benchmark optimization algorithms",
+      "Quickly load standard datasets in scikit-learn (load_svmlight_file)"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "LIBSVM sparse text (bz2, xz)"
+      ]
+    },
+    "update_frequency": "Occasional",
+    "coverage": "Small to multi-gigabyte datasets",
+    "license": "Free; check each dataset's original source",
+    "url": "https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "csrankings",
+    "name": "CSRankings",
+    "institution": "University of Massachusetts Amherst (Emery Berger)",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "computer science",
+      "faculty",
+      "publications",
+      "rankings"
+    ],
+    "summary": "A metrics-based ranking of computer science departments built from faculty publications at top venues.",
+    "contents": "Publication counts at selective conferences in about 30 computer science areas for faculty at hundreds of institutions worldwide, with the full faculty list (names, affiliations, homepages) and the scripts that compute the rankings.",
+    "use_cases": [
+      "Find leading research groups in a computer science area",
+      "Analyze where research output is concentrated",
+      "Shortlist graduate programs or recruit faculty"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "web app"
+      ]
+    },
+    "update_frequency": "Continuous (community pull requests)",
+    "coverage": "Worldwide, 1970 to present",
+    "license": "Creative Commons BY-NC-ND",
+    "url": "https://csrankings.org",
+    "notes": "Raw data (csrankings.csv, generated author info) is in the GitHub repository emeryberger/CSrankings.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "dblp",
+    "name": "dblp Computer Science Bibliography",
+    "institution": "University of Trier and Schloss Dagstuhl",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "bibliography",
+      "publications",
+      "computer science",
+      "citations"
+    ],
+    "summary": "The open bibliographic database of computer science, covering millions of papers with a free API and full dumps.",
+    "contents": "Over 7 million publication records from journals, conferences and books in computer science, with disambiguated author profiles, venues, coauthor links and DOIs.",
+    "use_cases": [
+      "Build coauthor networks or venue statistics",
+      "Look up a researcher's publications programmatically",
+      "Enrich a paper-recommendation app"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "XML",
+        "JSON",
+        "RDF",
+        "BibTeX"
+      ],
+      "api_docs": "https://dblp.org/faq/How+to+use+the+dblp+search+API.html"
+    },
+    "update_frequency": "Daily",
+    "coverage": "Computer science, 1936 to present",
+    "license": "CC0",
+    "url": "https://dblp.org",
+    "notes": "Search API at dblp.org/search/publ/api; full XML dump and monthly releases available.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "citeseerx",
+    "name": "CiteSeerX",
+    "institution": "Pennsylvania State University (College of Information Sciences and Technology)",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "papers",
+      "citations",
+      "digital library",
+      "full text"
+    ],
+    "summary": "Penn State's digital library of scholarly papers, mostly in computer science, with citation indexing.",
+    "contents": "Millions of documents crawled from the open web with extracted metadata, citations, author names and full text, plus periodic data dumps for research.",
+    "use_cases": [
+      "Search and download open computer science papers",
+      "Build citation graphs",
+      "Train or test metadata extraction tools"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "Web",
+        "OAI-PMH",
+        "XML dumps"
+      ]
+    },
+    "update_frequency": "Continuous crawling",
+    "coverage": "Mainly computer science and information science",
+    "license": "Metadata free for research; papers belong to their authors",
+    "url": "https://citeseerx.ist.psu.edu",
+    "notes": "Data dumps are listed at csxstatic.ist.psu.edu/downloads/data.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "caida-datasets",
+    "name": "CAIDA Internet Datasets",
+    "institution": "University of California San Diego (San Diego Supercomputer Center)",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "internet",
+      "networking",
+      "BGP",
+      "topology",
+      "measurement"
+    ],
+    "summary": "UC San Diego's catalog of internet measurement data: topology, routing, traffic and outage signals.",
+    "contents": "Internet topology from active traceroute probes (Ark), AS relationships and rankings, prefix-to-AS mappings, darknet (telescope) traffic, anonymized backbone packet traces, and the IODA internet outage signals.",
+    "use_cases": [
+      "Map how networks connect and who peers with whom",
+      "Detect internet outages by country or network",
+      "Research DDoS and internet scanning"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None for public sets; free request form for restricted sets",
+      "formats": [
+        "Text",
+        "CSV",
+        "pcap",
+        "JSON"
+      ]
+    },
+    "update_frequency": "Daily for many sets",
+    "coverage": "Global internet, 1998 to present",
+    "license": "CAIDA Acceptable Use Agreement (free for research)",
+    "url": "https://www.caida.org/catalog/datasets/overview/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "routeviews",
+    "name": "University of Oregon Route Views",
+    "institution": "University of Oregon (Network Startup Resource Center)",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "BGP",
+      "routing",
+      "internet",
+      "networking"
+    ],
+    "summary": "A long-running public archive of internet routing tables (BGP) collected from routers around the world.",
+    "contents": "Raw BGP routing table snapshots and update messages collected every few minutes from collectors peering with hundreds of networks worldwide, archived since 1997.",
+    "use_cases": [
+      "Study internet routing changes and outages",
+      "Detect route hijacks or leaks",
+      "Map prefix ownership over time"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "MRT binary"
+      ]
+    },
+    "update_frequency": "Every 2 to 15 minutes",
+    "coverage": "Global, 1997 to present",
+    "license": "Free to use with acknowledgement",
+    "url": "https://www.routeviews.org",
+    "notes": "Read MRT files with bgpdump or the pybgpstream library.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "cic-datasets",
+    "name": "Canadian Institute for Cybersecurity Datasets",
+    "institution": "University of New Brunswick",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "cybersecurity",
+      "intrusion detection",
+      "malware",
+      "network traffic"
+    ],
+    "summary": "Widely used labeled cybersecurity datasets for intrusion, DDoS, malware and IoT attack detection.",
+    "contents": "Captured network traffic and extracted flow features labeled as benign or as specific attacks, including CIC-IDS2017, CSE-CIC-IDS2018, CIC-DDoS2019, Android malware and IoT attack sets.",
+    "use_cases": [
+      "Train and test intrusion detection models",
+      "Benchmark anomaly detection",
+      "Teach network security analysis"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free form (name and email) for some sets",
+      "formats": [
+        "pcap",
+        "CSV"
+      ]
+    },
+    "update_frequency": "New datasets most years",
+    "coverage": "Lab-generated traffic, 2012 to present",
+    "license": "Free for research; cite the paper",
+    "url": "https://www.unb.ca/cic/datasets/index.html",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "unsw-nb15",
+    "name": "UNSW-NB15 Network Intrusion Dataset",
+    "institution": "UNSW Canberra (University of New South Wales)",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "cybersecurity",
+      "intrusion detection",
+      "network traffic"
+    ],
+    "summary": "A labeled network traffic dataset mixing normal activity with nine families of modern attacks.",
+    "contents": "About 2.5 million records of network flows with 49 features and labels for nine attack types (such as exploits, fuzzers, DoS and reconnaissance), plus raw pcap files and ready-made training and testing splits.",
+    "use_cases": [
+      "Train intrusion detection classifiers",
+      "Compare with results in hundreds of published papers"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "pcap"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "Lab traffic from 2015",
+    "license": "Free for academic research with citation",
+    "url": "https://research.unsw.edu.au/projects/unsw-nb15-dataset",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "cert-insider-threat",
+    "name": "CERT Insider Threat Test Dataset",
+    "institution": "Carnegie Mellon University (Software Engineering Institute)",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "cybersecurity",
+      "insider threat",
+      "synthetic data",
+      "logs"
+    ],
+    "summary": "Synthetic company activity logs with planted insider-threat scenarios, used to test detection methods.",
+    "contents": "Simulated logon, device, file, email and web-browsing logs plus psychometric and HR data for thousands of fictional employees, with a few malicious insiders following defined scenarios. Several releases (r1 to r6.2).",
+    "use_cases": [
+      "Train user-behavior anomaly detectors",
+      "Test insider-threat analytics without real employee data"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "Synthetic organization",
+    "license": "Free to use; see terms in the release",
+    "url": "https://kilthub.cmu.edu/articles/dataset/Insider_Threat_Test_Dataset/12841247",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "umass-trace-repository",
+    "name": "UMass Trace Repository (including Smart*)",
+    "institution": "University of Massachusetts Amherst",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "energy",
+      "smart home",
+      "networking",
+      "traces",
+      "IoT"
+    ],
+    "summary": "UMass Amherst's archive of research traces, best known for the Smart* home energy datasets.",
+    "contents": "Smart* electricity, solar and weather data from instrumented homes and hundreds of anonymized apartments, plus wireless network, storage and mobile traces collected by UMass systems researchers.",
+    "use_cases": [
+      "Forecast household electricity demand",
+      "Test energy disaggregation (which appliance is on)",
+      "Research networks and storage with real traces"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free short form for some datasets",
+      "formats": [
+        "CSV",
+        "text"
+      ]
+    },
+    "update_frequency": "Occasional new traces",
+    "coverage": "Mostly western Massachusetts, 2012 onward",
+    "license": "Free for research with citation",
+    "url": "https://traces.cs.umass.edu",
+    "notes": "The Smart* page is at traces.cs.umass.edu/docs/traces/smartstar.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "tsplib",
+    "name": "TSPLIB",
+    "institution": "Heidelberg University (Gerhard Reinelt)",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "optimization",
+      "traveling salesman",
+      "operations research",
+      "benchmarks"
+    ],
+    "summary": "The classic library of traveling salesman and vehicle routing test problems with known best solutions.",
+    "contents": "Over 100 symmetric and asymmetric traveling salesman instances, Hamiltonian cycle, sequential ordering and capacitated vehicle routing problems, with optimal or best-known tour lengths.",
+    "use_cases": [
+      "Benchmark routing and optimization algorithms",
+      "Teach combinatorial optimization",
+      "Test heuristics for delivery routing"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "TSPLIB text format"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "Instances from 14 to 85,900 cities",
+    "license": "Free to use",
+    "url": "http://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "defects4j",
+    "name": "Defects4J",
+    "institution": "University of Washington and University of Massachusetts Amherst (René Just)",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "software engineering",
+      "bugs",
+      "program repair",
+      "testing"
+    ],
+    "summary": "A database of real, reproducible Java bugs used to evaluate testing, debugging and automatic repair tools.",
+    "contents": "Over 800 real bugs from 17 open-source Java projects, each with the buggy and fixed versions, the triggering tests and a command-line framework to check out, compile and test them.",
+    "use_cases": [
+      "Evaluate automated program repair or AI code fixes",
+      "Benchmark fault localization and test generation",
+      "Study real bug patterns"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Git repository",
+        "command-line tool"
+      ]
+    },
+    "update_frequency": "Occasional releases",
+    "coverage": "Java open-source projects",
+    "license": "MIT",
+    "url": "https://github.com/rjust/defects4j",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "cub-200-2011",
+    "name": "Caltech-UCSD Birds-200-2011 (CUB)",
+    "institution": "California Institute of Technology and UC San Diego",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "computer vision",
+      "fine-grained classification",
+      "birds",
+      "images"
+    ],
+    "summary": "The standard fine-grained image dataset of 200 bird species with part and attribute labels.",
+    "contents": "11,788 photos of 200 North American bird species with bounding boxes, 15 part locations, 312 binary attributes per image and species labels.",
+    "use_cases": [
+      "Train fine-grained image classifiers",
+      "Test zero-shot learning with attributes",
+      "Build a bird identification app"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "JPEG",
+        "text annotations"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "200 bird species",
+    "license": "Free for non-commercial research (images from Flickr)",
+    "url": "https://www.vision.caltech.edu/datasets/cub_200_2011/",
+    "notes": "Also archived in CaltechDATA.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "places365",
+    "name": "Places365 Scene Recognition Database",
+    "institution": "Massachusetts Institute of Technology (CSAIL)",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "computer vision",
+      "scenes",
+      "images",
+      "pretrained models"
+    ],
+    "summary": "MIT's database of millions of labeled scene images plus pretrained scene-recognition models.",
+    "contents": "About 1.8 million training images (10 million in the full Places database) labeled into 365 scene categories such as kitchen, beach or airport terminal, with validation and test sets and pretrained CNN weights.",
+    "use_cases": [
+      "Classify the setting of a photo",
+      "Pretrain vision models for scene understanding",
+      "Tag photo libraries by location type"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Short form for the full image set",
+      "formats": [
+        "JPEG",
+        "PyTorch and Caffe models"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "365 scene categories",
+    "license": "Free for non-commercial research and education",
+    "url": "https://github.com/CSAILVision/places365",
+    "notes": "The full Places dataset is linked from the repository README.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "ade20k",
+    "name": "ADE20K Scene Parsing Dataset",
+    "institution": "Massachusetts Institute of Technology (CSAIL)",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "computer vision",
+      "segmentation",
+      "scenes",
+      "images"
+    ],
+    "summary": "Densely annotated images used as a main benchmark for semantic segmentation.",
+    "contents": "About 27,000 images with pixel-level labels for thousands of object and part classes; the SceneParsing benchmark uses 150 classes with 20,000 training and 2,000 validation images.",
+    "use_cases": [
+      "Train semantic segmentation models",
+      "Benchmark scene parsing",
+      "Build robots or AR apps that understand rooms"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free registration for the full dataset",
+      "formats": [
+        "JPEG",
+        "PNG masks",
+        "JSON"
+      ]
+    },
+    "update_frequency": "Occasional",
+    "coverage": "Indoor and outdoor scenes",
+    "license": "Free for non-commercial research",
+    "url": "https://ade20k.csail.mit.edu/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "visual-genome",
+    "name": "Visual Genome",
+    "institution": "Stanford University (with University of Washington)",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "computer vision",
+      "vision-language",
+      "scene graphs",
+      "question answering"
+    ],
+    "summary": "Images annotated with objects, attributes, relationships and question-answer pairs to connect vision and language.",
+    "contents": "About 108,000 images with 3.8 million object instances, 2.3 million relationships, 5.4 million region descriptions and 1.7 million visual question-answer pairs, all mapped to WordNet.",
+    "use_cases": [
+      "Train scene-graph and image captioning models",
+      "Benchmark visual question answering",
+      "Ground language models in images"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "JSON",
+        "JPEG"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "Images from MS COCO and Flickr",
+    "license": "CC BY 4.0",
+    "url": "https://homes.cs.washington.edu/~ranjay/visualgenome/",
+    "notes": "Python API driver on GitHub.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "middlebury-stereo",
+    "name": "Middlebury Stereo Vision Datasets",
+    "institution": "Middlebury College",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "computer vision",
+      "stereo",
+      "depth",
+      "benchmarks"
+    ],
+    "summary": "High-accuracy stereo image pairs with ground-truth depth, plus an online benchmark.",
+    "contents": "Stereo image pairs from 2001 to 2021 with ground-truth disparity maps captured using structured light, calibration files and an online evaluation table; companion optical flow and multi-view sets.",
+    "use_cases": [
+      "Benchmark depth-from-stereo algorithms",
+      "Train stereo matching networks",
+      "Teach 3D computer vision"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "PNG",
+        "PFM",
+        "text"
+      ]
+    },
+    "update_frequency": "Occasional new sets",
+    "coverage": "Indoor scenes",
+    "license": "Free for research with citation",
+    "url": "https://vision.middlebury.edu/stereo/data/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "bsds500",
+    "name": "Berkeley Segmentation Dataset (BSDS500)",
+    "institution": "University of California, Berkeley",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "computer vision",
+      "segmentation",
+      "edge detection",
+      "benchmarks"
+    ],
+    "summary": "The classic benchmark of natural images with human-drawn segmentations and boundaries.",
+    "contents": "500 natural images, each segmented by several people, with benchmark code for contours and regions; split into 200 training, 100 validation and 200 test images.",
+    "use_cases": [
+      "Benchmark edge detection or segmentation",
+      "Test image denoising (common evaluation set)",
+      "Teach image processing"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "JPEG",
+        "MAT"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "500 natural images",
+    "license": "Free for non-commercial research",
+    "url": "https://www2.eecs.berkeley.edu/Research/Projects/CS/vision/grouping/resources.html",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "ucf101",
+    "name": "UCF101 Action Recognition Dataset",
+    "institution": "University of Central Florida (Center for Research in Computer Vision)",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "computer vision",
+      "video",
+      "action recognition"
+    ],
+    "summary": "A standard video dataset of 13,320 YouTube clips across 101 human action classes.",
+    "contents": "13,320 short realistic video clips labeled with 101 actions (sports, playing instruments, body motion, interacting with objects), with three official train and test splits; companion sets UCF50, UCF Sports and THUMOS.",
+    "use_cases": [
+      "Train and benchmark video action classifiers",
+      "Pretrain video models",
+      "Teach video understanding"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "AVI",
+        "text splits"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "101 action categories",
+    "license": "Free for research",
+    "url": "https://www.crcv.ucf.edu/research/data-sets/ucf101/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "tum-rgbd",
+    "name": "TUM RGB-D SLAM Benchmark",
+    "institution": "Technical University of Munich (Computer Vision Group)",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "robotics",
+      "SLAM",
+      "depth cameras",
+      "benchmarks"
+    ],
+    "summary": "Kinect color and depth sequences with motion-capture ground truth for evaluating visual SLAM and odometry.",
+    "contents": "39 sequences recorded with a Microsoft Kinect in offices and an industrial hall, with color and depth images at 30 Hz, accelerometer data and ground-truth camera poses from a motion-capture system, plus evaluation tools.",
+    "use_cases": [
+      "Benchmark visual SLAM or odometry algorithms",
+      "Test 3D reconstruction",
+      "Teach robot localization"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "PNG",
+        "ROS bag",
+        "text"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "Indoor scenes",
+    "license": "CC BY 4.0",
+    "url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "euroc-mav",
+    "name": "EuRoC MAV Dataset",
+    "institution": "ETH Zurich (Autonomous Systems Lab)",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "robotics",
+      "drones",
+      "SLAM",
+      "visual-inertial"
+    ],
+    "summary": "Stereo camera and IMU recordings from a micro aerial vehicle with precise ground truth, a standard SLAM test set.",
+    "contents": "11 flights in an industrial machine hall and a motion-capture room with synchronized stereo images, IMU readings, laser-tracker or motion-capture ground truth and 3D point clouds of the rooms.",
+    "use_cases": [
+      "Benchmark visual-inertial odometry for drones",
+      "Test SLAM pipelines",
+      "Teach state estimation"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "ROS bag",
+        "ASL folder format (CSV, PNG)"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "Indoor flights",
+    "license": "CC BY 4.0",
+    "url": "https://projects.asl.ethz.ch/datasets/euroc-mav/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "oxford-robotcar",
+    "name": "Oxford RobotCar Dataset",
+    "institution": "University of Oxford (Oxford Robotics Institute)",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "autonomous driving",
+      "transportation",
+      "lidar",
+      "cameras",
+      "radar"
+    ],
+    "summary": "Over 1,000 km of repeated driving through Oxford in all weather, recorded by a sensor-equipped car.",
+    "contents": "More than 100 traversals of the same route over a year with cameras, lidar, GPS and inertial data, including rain, snow, night and roadworks; the Radar RobotCar extension adds radar and ground-truth odometry.",
+    "use_cases": [
+      "Test self-driving localization across seasons and weather",
+      "Train perception models",
+      "Study long-term mapping"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free registration",
+      "formats": [
+        "PNG",
+        "binary sensor files",
+        "CSV"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "Central Oxford, UK, 2014 to 2015 (radar set 2019)",
+    "license": "CC BY-NC-SA 4.0",
+    "url": "https://robotcar-dataset.robots.ox.ac.uk/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "cityscapes",
+    "name": "Cityscapes Dataset",
+    "institution": "TU Darmstadt with Mercedes-Benz (Daimler) and the Max Planck Institute for Informatics",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "autonomous driving",
+      "transportation",
+      "segmentation",
+      "urban scenes"
+    ],
+    "summary": "Street-scene images from 50 cities with pixel-level labels, the main benchmark for urban scene segmentation.",
+    "contents": "5,000 finely annotated and 20,000 coarsely annotated frames from stereo video recorded in 50 mostly German cities, with 30 classes, instance labels, vehicle odometry and GPS, plus a benchmark server.",
+    "use_cases": [
+      "Train segmentation for self-driving perception",
+      "Benchmark panoptic and instance segmentation",
+      "Study urban scenes"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free registration (academic email)",
+      "formats": [
+        "PNG",
+        "JSON"
+      ]
+    },
+    "update_frequency": "Benchmark ongoing; data not updated",
+    "coverage": "50 cities, spring to fall",
+    "license": "Free for non-commercial use",
+    "url": "https://www.cityscapes-dataset.com/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "highd",
+    "name": "highD Dataset",
+    "institution": "RWTH Aachen University (Institute for Automotive Engineering, ika)",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "transportation",
+      "traffic",
+      "vehicle trajectories",
+      "autonomous driving"
+    ],
+    "summary": "Drone-recorded trajectories of over 110,000 vehicles on German highways for studying driving behavior.",
+    "contents": "Vehicle positions, speeds, accelerations, lane changes and vehicle types at 25 Hz from 60 drone recordings at six highway locations near Cologne, about 147 driving hours. Sister sets cover intersections (inD), roundabouts (rounD) and exits (exiD).",
+    "use_cases": [
+      "Model lane changes and car-following behavior",
+      "Validate automated driving functions",
+      "Study traffic flow"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free request form for non-commercial use",
+      "formats": [
+        "CSV",
+        "PNG"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "German highways, 2017 to 2018",
+    "license": "Free for non-commercial research; commercial license via levelXdata",
+    "url": "https://www.ika.rwth-aachen.de/en/competences/projects/automated-driving/highd-dataset.html",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "scannet",
+    "name": "ScanNet",
+    "institution": "Stanford University, Princeton University and Technical University of Munich",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "3D",
+      "computer vision",
+      "indoor scenes",
+      "RGB-D"
+    ],
+    "summary": "Richly annotated 3D scans of indoor rooms for training 3D scene understanding models.",
+    "contents": "About 2.5 million RGB-D views from over 1,500 scans of 707 indoor spaces, with 3D camera poses, surface reconstructions and instance-level semantic labels; ScanNet++ adds high-resolution laser scans.",
+    "use_cases": [
+      "Train 3D object detection and segmentation",
+      "Benchmark indoor scene understanding",
+      "Build AR or robotics perception"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Signed terms of use (email request)",
+      "formats": [
+        "PLY",
+        "sensor streams",
+        "JSON"
+      ]
+    },
+    "update_frequency": "Benchmark ongoing",
+    "coverage": "Indoor scenes",
+    "license": "Free for non-commercial research under the ScanNet terms",
+    "url": "https://github.com/ScanNet/ScanNet",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "modelnet",
+    "name": "Princeton ModelNet",
+    "institution": "Princeton University",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "3D",
+      "CAD models",
+      "shape classification",
+      "benchmarks"
+    ],
+    "summary": "Clean 3D CAD models in object categories, the standard benchmark for 3D shape classification.",
+    "contents": "ModelNet40 (12,311 models in 40 categories) and ModelNet10 (4,899 models in 10 categories), aligned and split for training and testing, with a leaderboard of published results.",
+    "use_cases": [
+      "Benchmark point-cloud or mesh classifiers",
+      "Teach 3D deep learning"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "OFF mesh"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "Common object categories",
+    "license": "Free for academic research",
+    "url": "https://modelnet.cs.princeton.edu/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "stanford-3d-scanning",
+    "name": "Stanford 3D Scanning Repository",
+    "institution": "Stanford University (Computer Graphics Laboratory)",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "3D",
+      "graphics",
+      "meshes",
+      "test models"
+    ],
+    "summary": "The source of the Stanford Bunny and other classic laser-scanned 3D models used to test graphics algorithms.",
+    "contents": "Range scans and reconstructed meshes of objects such as the Bunny, Happy Buddha, Dragon, Armadillo, Lucy and Thai Statue, from tens of thousands to hundreds of millions of triangles.",
+    "use_cases": [
+      "Test mesh processing, rendering or compression",
+      "Teach computer graphics",
+      "Benchmark 3D reconstruction"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "PLY"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "About a dozen scanned objects",
+    "license": "Free for research; commercial use of some models needs permission",
+    "url": "https://graphics.stanford.edu/data/3Dscanrep/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "freesound",
+    "name": "Freesound",
+    "institution": "Universitat Pompeu Fabra (Music Technology Group)",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "audio",
+      "sound effects",
+      "Creative Commons",
+      "API"
+    ],
+    "summary": "A collaborative database of over 600,000 Creative Commons sound clips with a full search and analysis API.",
+    "contents": "User-uploaded sound effects, field recordings, instrument samples and loops, each with tags, descriptions, license, and computed audio features (pitch, loudness, timbre, rhythm).",
+    "use_cases": [
+      "Find free sound effects for a game, video or app",
+      "Build audio datasets for machine learning",
+      "Search sounds by acoustic similarity"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "Free account; API key for API access",
+      "formats": [
+        "WAV",
+        "MP3",
+        "FLAC",
+        "JSON"
+      ],
+      "api_docs": "https://freesound.org/docs/api/"
+    },
+    "update_frequency": "Continuous",
+    "coverage": "Worldwide uploads since 2005",
+    "license": "Creative Commons (per sound: CC0, CC BY, CC BY-NC)",
+    "url": "https://freesound.org",
+    "notes": "Research datasets FSD50K and FSDKaggle are built from it.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "fma",
+    "name": "Free Music Archive Dataset (FMA)",
+    "institution": "EPFL (École Polytechnique Fédérale de Lausanne)",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "audio",
+      "music",
+      "genre classification",
+      "music information retrieval"
+    ],
+    "summary": "106,574 full-length, legally shareable music tracks with metadata and genre labels for music analysis research.",
+    "contents": "Audio from 16,341 artists and 14,854 albums in 161 genres, with track, artist and album metadata, user statistics and precomputed audio features; available in small, medium, large and full sizes.",
+    "use_cases": [
+      "Train music genre classifiers",
+      "Build music recommendation or tagging models",
+      "Teach audio machine learning"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "MP3",
+        "CSV"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "Free Music Archive tracks up to 2017",
+    "license": "Metadata CC BY 4.0; audio under each artist's Creative Commons license",
+    "url": "https://github.com/mdeff/fma",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "stanford-sst",
+    "name": "Stanford Sentiment Treebank (SST)",
+    "institution": "Stanford University (Stanford NLP Group)",
+    "category": "Language & Text",
+    "tags": [
+      "sentiment",
+      "NLP",
+      "movie reviews",
+      "treebank"
+    ],
+    "summary": "Movie review sentences with sentiment labels on every phrase, a core sentiment analysis benchmark.",
+    "contents": "11,855 sentences from Rotten Tomatoes reviews parsed into 215,154 unique phrases, each labeled with fine-grained sentiment from very negative to very positive (SST-5) or binary (SST-2).",
+    "use_cases": [
+      "Train and benchmark sentiment classifiers",
+      "Study how sentiment composes in sentences",
+      "Teach NLP"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Text",
+        "tree format",
+        "CSV"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "English movie reviews",
+    "license": "Free for research",
+    "url": "https://nlp.stanford.edu/sentiment/",
+    "notes": "Also on Hugging Face as stanfordnlp/sst and part of GLUE.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "snli",
+    "name": "Stanford Natural Language Inference (SNLI) Corpus",
+    "institution": "Stanford University (Stanford NLP Group)",
+    "category": "Language & Text",
+    "tags": [
+      "NLP",
+      "natural language inference",
+      "benchmarks"
+    ],
+    "summary": "570,000 human-written sentence pairs labeled as entailment, contradiction or neutral.",
+    "contents": "Sentence pairs written by crowdworkers from image captions, each labeled by annotators as entailment, contradiction or neutral, with train, dev and test splits.",
+    "use_cases": [
+      "Train models that judge whether one sentence implies another",
+      "Build fact-checking or semantic search components",
+      "Benchmark sentence encoders"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "JSONL",
+        "TXT"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "English",
+    "license": "CC BY-SA 4.0",
+    "url": "https://nlp.stanford.edu/projects/snli/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "multinli",
+    "name": "Multi-Genre NLI Corpus (MultiNLI)",
+    "institution": "New York University",
+    "category": "Language & Text",
+    "tags": [
+      "NLP",
+      "natural language inference",
+      "benchmarks"
+    ],
+    "summary": "433,000 sentence pairs across ten genres of spoken and written English for natural language inference.",
+    "contents": "Premise and hypothesis pairs labeled entailment, contradiction or neutral, drawn from fiction, government reports, telephone speech, travel guides, letters and more, with matched and mismatched test genres. XNLI extends it to 15 languages.",
+    "use_cases": [
+      "Train inference models that work across genres",
+      "Test cross-domain robustness",
+      "Benchmark sentence understanding"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "JSONL",
+        "TXT"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "English, 10 genres",
+    "license": "Mostly OANC (free); see data description for exceptions",
+    "url": "https://cims.nyu.edu/~sbowman/multinli/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "hotpotqa",
+    "name": "HotpotQA",
+    "institution": "Carnegie Mellon University, Stanford University and Université de Montréal",
+    "category": "Language & Text",
+    "tags": [
+      "question answering",
+      "NLP",
+      "multi-hop reasoning",
+      "Wikipedia"
+    ],
+    "summary": "113,000 Wikipedia question-answer pairs that require reasoning across several documents.",
+    "contents": "Questions whose answers need facts from two or more Wikipedia articles, with the supporting sentences marked, in 'distractor' and 'full wiki' settings, plus a public leaderboard.",
+    "use_cases": [
+      "Benchmark multi-hop question answering",
+      "Train retrieval-augmented (RAG) systems",
+      "Test explainable reasoning"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "JSON"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "English Wikipedia",
+    "license": "CC BY-SA 4.0",
+    "url": "https://hotpotqa.github.io/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "glove",
+    "name": "GloVe Pretrained Word Vectors",
+    "institution": "Stanford University (Stanford NLP Group)",
+    "category": "Language & Text",
+    "tags": [
+      "word embeddings",
+      "NLP",
+      "pretrained"
+    ],
+    "summary": "Stanford's pretrained word vectors that map words to numbers capturing meaning.",
+    "contents": "Word vectors of 25 to 300 dimensions trained on Wikipedia and Gigaword (6 billion tokens), Common Crawl (42 and 840 billion tokens) and Twitter (27 billion tokens), with vocabularies up to 2.2 million words, plus training code.",
+    "use_cases": [
+      "Add word meaning features to a text classifier",
+      "Find similar words or analogies",
+      "Teach how embeddings work"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "TXT (zipped)"
+      ]
+    },
+    "update_frequency": "Occasional (2024 update added newer vectors)",
+    "coverage": "English",
+    "license": "Public Domain Dedication and License (PDDL)",
+    "url": "https://nlp.stanford.edu/projects/glove/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "imdb-large-movie-review",
+    "name": "Large Movie Review Dataset (IMDb)",
+    "institution": "Stanford University (Andrew Maas et al.)",
+    "category": "Language & Text",
+    "tags": [
+      "sentiment",
+      "movie reviews",
+      "text classification"
+    ],
+    "summary": "50,000 polar IMDb movie reviews for binary sentiment classification, plus 50,000 unlabeled reviews.",
+    "contents": "25,000 training and 25,000 test reviews labeled positive or negative, with an extra 50,000 unlabeled reviews, raw text and bag-of-words versions.",
+    "use_cases": [
+      "Train a sentiment classifier",
+      "Teach text classification",
+      "Benchmark document-level NLP models"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "TXT (tar.gz)"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "English IMDb reviews",
+    "license": "Free for research with citation",
+    "url": "https://ai.stanford.edu/~amaas/data/sentiment/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "universal-dependencies",
+    "name": "Universal Dependencies",
+    "institution": "Charles University (hosting) with a global academic community",
+    "category": "Language & Text",
+    "tags": [
+      "treebanks",
+      "grammar",
+      "multilingual",
+      "NLP"
+    ],
+    "summary": "Consistently annotated grammar treebanks for over 150 languages.",
+    "contents": "More than 250 treebanks with sentences annotated for part of speech, morphological features and syntactic dependencies using one shared scheme, released twice a year.",
+    "use_cases": [
+      "Train parsers and taggers for many languages",
+      "Compare grammar across languages",
+      "Build multilingual NLP tools"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CoNLL-U"
+      ]
+    },
+    "update_frequency": "Twice a year",
+    "coverage": "150+ languages",
+    "license": "Varies by treebank (most Creative Commons)",
+    "url": "https://universaldependencies.org/",
+    "notes": "Releases are archived in the LINDAT/CLARIAH-CZ repository.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "lindat-clariah-cz",
+    "name": "LINDAT/CLARIAH-CZ Repository",
+    "institution": "Charles University (Institute of Formal and Applied Linguistics)",
+    "category": "Language & Text",
+    "tags": [
+      "corpora",
+      "language resources",
+      "multilingual",
+      "models"
+    ],
+    "summary": "Charles University's repository of language corpora, treebanks, lexicons and NLP models.",
+    "contents": "Thousands of language resources including Universal Dependencies releases, Prague Dependency Treebanks, parallel corpora, speech data and pretrained models, many with REST services for translation, parsing and named-entity recognition.",
+    "use_cases": [
+      "Find corpora for less-resourced languages",
+      "Use free NLP web services",
+      "Download treebanks and parallel text"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None for most items; sign-in for restricted licenses",
+      "formats": [
+        "Varies",
+        "OAI-PMH",
+        "REST"
+      ]
+    },
+    "update_frequency": "Continuous",
+    "coverage": "Many languages, strongest for Czech and Slavic",
+    "license": "Varies by item (many Creative Commons)",
+    "url": "https://lindat.mff.cuni.cz/repository/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "verbnet",
+    "name": "VerbNet",
+    "institution": "University of Colorado Boulder (Martha Palmer)",
+    "category": "Language & Text",
+    "tags": [
+      "lexicon",
+      "verbs",
+      "semantics",
+      "NLP"
+    ],
+    "summary": "The largest online English verb lexicon, grouping verbs by meaning and grammar.",
+    "contents": "Hierarchical classes covering over 6,000 English verb senses, each with thematic roles, allowed sentence frames and semantic predicates, linked to WordNet, FrameNet and PropBank.",
+    "use_cases": [
+      "Add verb semantics to an NLP pipeline",
+      "Generate or check sentence structures",
+      "Study verb meaning in linguistics"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "XML"
+      ]
+    },
+    "update_frequency": "Occasional releases",
+    "coverage": "English verbs",
+    "license": "Free with license notice",
+    "url": "https://verbs.colorado.edu/verbnet/",
+    "notes": "Also bundled with NLTK.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "perseus-digital-library",
+    "name": "Perseus Digital Library",
+    "institution": "Tufts University",
+    "category": "Language & Text",
+    "tags": [
+      "classics",
+      "Greek",
+      "Latin",
+      "digital humanities"
+    ],
+    "summary": "Tufts' open library of ancient Greek and Latin texts with translations and linguistic tools.",
+    "contents": "Thousands of classical texts in Greek, Latin and Arabic with English translations, morphological analysis, dictionaries and treebanks, published as open TEI XML through the canonical GitHub repositories.",
+    "use_cases": [
+      "Read and search classical texts with word-by-word help",
+      "Build classical language NLP tools",
+      "Study ancient literature computationally"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "TEI XML",
+        "CTS API"
+      ]
+    },
+    "update_frequency": "Occasional",
+    "coverage": "Ancient Greek, Latin and Arabic texts",
+    "license": "CC BY-SA (most texts)",
+    "url": "https://www.perseus.tufts.edu/hopper/",
+    "notes": "Source files at github.com/PerseusDL (canonical-greekLit, canonical-latinLit).",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "eebo-tcp",
+    "name": "Early English Books Online Text Creation Partnership (EEBO-TCP)",
+    "institution": "University of Michigan and University of Oxford",
+    "category": "Language & Text",
+    "tags": [
+      "historical texts",
+      "English",
+      "digital humanities",
+      "full text"
+    ],
+    "summary": "Hand-keyed, open full texts of about 60,000 early English books from 1473 to 1700.",
+    "contents": "Accurate transcriptions of books printed in England and its colonies before 1700, from sermons and plays to science and politics, marked up in TEI XML; companion ECCO-TCP and Evans-TCP cover the 18th century and early America.",
+    "use_cases": [
+      "Search early modern English at scale",
+      "Train historical language models",
+      "Study the history of ideas and spelling"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "TEI XML",
+        "HTML"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "England and colonies, 1473 to 1700",
+    "license": "Public domain (CC0) for released texts",
+    "url": "https://quod.lib.umich.edu/e/eebo/",
+    "notes": "Bulk files are on GitHub (textcreationpartnership) and in the Oxford Text Archive.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "oxford-text-archive",
+    "name": "Oxford Text Archive (LLDS)",
+    "institution": "University of Oxford (Bodleian Libraries)",
+    "category": "Language & Text",
+    "tags": [
+      "corpora",
+      "literature",
+      "linguistics",
+      "digital humanities"
+    ],
+    "summary": "One of the oldest digital text archives, holding thousands of literary and linguistic corpora.",
+    "contents": "Texts and corpora in many languages including the British National Corpus, EEBO-TCP, literary works and specialist linguistic corpora, with metadata and licenses per item.",
+    "use_cases": [
+      "Download the British National Corpus",
+      "Find historical or literary text collections",
+      "Locate corpora for linguistics research"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None for most; sign-in for restricted items",
+      "formats": [
+        "TEI XML",
+        "Text",
+        "Varies"
+      ]
+    },
+    "update_frequency": "Occasional",
+    "coverage": "Many languages, medieval to modern",
+    "license": "Varies by item",
+    "url": "https://ota.bodleian.ox.ac.uk/repository/xmlui/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "leipzig-corpora",
+    "name": "Leipzig Corpora Collection",
+    "institution": "Leipzig University",
+    "category": "Language & Text",
+    "tags": [
+      "corpora",
+      "multilingual",
+      "word frequencies",
+      "sentences"
+    ],
+    "summary": "Free sentence corpora and word frequency lists for over 290 languages.",
+    "contents": "Randomly ordered sentences collected from news, web and Wikipedia text in standard sizes (10,000 to 1 million sentences+), with word frequencies and co-occurrence statistics per language and year.",
+    "use_cases": [
+      "Build language identification or spellcheck tools",
+      "Get word frequency lists for many languages",
+      "Train models for low-resource languages"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "TXT (tar.gz)",
+        "REST"
+      ]
+    },
+    "update_frequency": "New corpora yearly",
+    "coverage": "290+ languages, 1990s to present",
+    "license": "CC BY",
+    "url": "https://wortschatz.uni-leipzig.de/en/download",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "talkbank",
+    "name": "TalkBank (including CHILDES)",
+    "institution": "Carnegie Mellon University (Brian MacWhinney)",
+    "category": "Language & Text",
+    "tags": [
+      "spoken language",
+      "child language",
+      "conversation",
+      "transcripts"
+    ],
+    "summary": "The world's largest open archive of transcribed spoken language, including the CHILDES child language database.",
+    "contents": "Transcripts linked to audio and video in a shared format covering child language (CHILDES), aphasia, dementia, bilingualism, conversation analysis and classroom talk across dozens of languages.",
+    "use_cases": [
+      "Study how children learn language",
+      "Train speech or dialogue models on real conversation",
+      "Research language disorders"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None for most banks; free password for clinical banks",
+      "formats": [
+        "CHAT text",
+        "MP3",
+        "MP4"
+      ]
+    },
+    "update_frequency": "Continuous",
+    "coverage": "40+ languages",
+    "license": "CC BY-NC-SA (most corpora)",
+    "url": "https://talkbank.org",
+    "notes": "The R package childesr and Python TalkBank-utils query CHILDES directly.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "sbcsae",
+    "name": "Santa Barbara Corpus of Spoken American English",
+    "institution": "University of California, Santa Barbara (Department of Linguistics)",
+    "category": "Language & Text",
+    "tags": [
+      "spoken language",
+      "American English",
+      "conversation",
+      "audio"
+    ],
+    "summary": "About 249,000 words of natural American conversation with time-aligned transcripts and audio.",
+    "contents": "60 recordings of everyday speech from across the US (conversations, meetings, lectures, storytelling) with detailed transcripts, speaker information and audio.",
+    "use_cases": [
+      "Study natural conversation and prosody",
+      "Test speech recognition on spontaneous speech",
+      "Teach discourse analysis"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "WAV",
+        "TXT"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "United States, 1988 to 1996",
+    "license": "CC BY-ND 3.0",
+    "url": "https://linguistics.ucsb.edu/research/santa-barbara-corpus-spoken-american-english",
+    "notes": "Also available through TalkBank (CABank).",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "speech-accent-archive",
+    "name": "Speech Accent Archive",
+    "institution": "George Mason University",
+    "category": "Language & Text",
+    "tags": [
+      "accents",
+      "speech",
+      "audio",
+      "phonetics"
+    ],
+    "summary": "Recordings of thousands of people from around the world reading the same English paragraph.",
+    "contents": "Over 3,000 recordings of native and non-native English speakers from hundreds of language backgrounds reading the 'Please call Stella' paragraph, with phonetic transcriptions and speaker details (birthplace, native language, age of English onset).",
+    "use_cases": [
+      "Compare accents across languages",
+      "Test accent-robust speech recognition",
+      "Teach phonetics"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "MP3",
+        "web"
+      ]
+    },
+    "update_frequency": "Continuous",
+    "coverage": "200+ native languages",
+    "license": "Free for non-commercial use",
+    "url": "https://accent.gmu.edu",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "micase",
+    "name": "Michigan Corpus of Academic Spoken English (MICASE)",
+    "institution": "University of Michigan (English Language Institute)",
+    "category": "Language & Text",
+    "tags": [
+      "spoken language",
+      "academic English",
+      "corpora"
+    ],
+    "summary": "About 1.8 million words of transcribed university speech: lectures, seminars, office hours and more.",
+    "contents": "152 transcripts of speech events recorded at the University of Michigan with speaker attributes (role, gender, age, native language) and event types, searchable online; companion MICUSP covers student papers.",
+    "use_cases": [
+      "Study how academic English is spoken",
+      "Build English for Academic Purposes teaching materials",
+      "Analyze spoken discourse"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Web search",
+        "XML"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "University of Michigan, 1997 to 2002",
+    "license": "Free for non-commercial research and teaching",
+    "url": "https://quod.lib.umich.edu/m/micase/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "cwru-bearing",
+    "name": "Case Western Reserve University Bearing Data Center",
+    "institution": "Case Western Reserve University",
+    "category": "Science & Research",
+    "tags": [
+      "engineering",
+      "vibration",
+      "fault diagnosis",
+      "predictive maintenance"
+    ],
+    "summary": "The classic vibration dataset for diagnosing ball bearing faults in motors.",
+    "contents": "Accelerometer vibration signals at 12 kHz and 48 kHz from a test rig with normal bearings and bearings with seeded inner-race, outer-race and ball faults of several sizes, at four motor loads.",
+    "use_cases": [
+      "Train machine fault-detection models",
+      "Benchmark predictive maintenance methods",
+      "Teach signal processing"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "MAT"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "Lab test rig",
+    "license": "Free to use with acknowledgement",
+    "url": "https://engineering.case.edu/bearingdatacenter",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "peer-ground-motion",
+    "name": "PEER Ground Motion Database (NGA-West2)",
+    "institution": "University of California, Berkeley (Pacific Earthquake Engineering Research Center)",
+    "category": "Science & Research",
+    "tags": [
+      "earthquakes",
+      "structural engineering",
+      "seismology",
+      "ground motion"
+    ],
+    "summary": "Thousands of recorded earthquake ground motions used to design and test buildings and bridges.",
+    "contents": "Over 21,000 three-component strong-motion records from 600+ shallow crustal earthquakes worldwide, with acceleration time series, response spectra and metadata (magnitude, distance, site conditions). Tools select and scale records to a target spectrum.",
+    "use_cases": [
+      "Choose earthquake records for structural analysis",
+      "Fit ground motion prediction models",
+      "Teach earthquake engineering"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free account",
+      "formats": [
+        "AT2 text",
+        "CSV"
+      ]
+    },
+    "update_frequency": "Occasional",
+    "coverage": "Worldwide, 1935 to 2011",
+    "license": "Free for research and engineering use",
+    "url": "https://ngawest2.berkeley.edu/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "designsafe",
+    "name": "DesignSafe Data Depot",
+    "institution": "University of Texas at Austin (Texas Advanced Computing Center), for the NSF NHERI network",
+    "category": "Science & Research",
+    "tags": [
+      "natural hazards",
+      "engineering",
+      "earthquakes",
+      "wind",
+      "storm surge"
+    ],
+    "summary": "The main repository for natural hazards engineering data: experiments, simulations and field reconnaissance.",
+    "contents": "Published datasets from shake-table, wind-tunnel, wave-flume and centrifuge experiments, hurricane and earthquake field reconnaissance, sensor data and simulations, each with DOIs, plus cloud tools to analyze them.",
+    "use_cases": [
+      "Get experimental data on how structures fail",
+      "Study damage after hurricanes or earthquakes",
+      "Calibrate engineering simulations"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None to browse published data; free account for tools",
+      "formats": [
+        "Varies",
+        "CSV",
+        "HDF5",
+        "images"
+      ]
+    },
+    "update_frequency": "Continuous",
+    "coverage": "US-led, global events",
+    "license": "Varies (mostly ODC-BY or CC BY)",
+    "url": "https://www.designsafe-ci.org/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "jhtdb",
+    "name": "Johns Hopkins Turbulence Databases (JHTDB)",
+    "institution": "Johns Hopkins University (IDIES)",
+    "category": "Science & Research",
+    "tags": [
+      "fluid dynamics",
+      "turbulence",
+      "simulation",
+      "API"
+    ],
+    "summary": "Petabyte-scale turbulence simulations you can query point-by-point through a web service.",
+    "contents": "Full space-time output of direct numerical simulations of isotropic, channel, boundary-layer, rotating and magnetohydrodynamic turbulence, with velocity, pressure and magnetic fields queryable with interpolation, gradients and particle tracking.",
+    "use_cases": [
+      "Test turbulence models or machine learning surrogates",
+      "Teach fluid dynamics with real simulation data",
+      "Sample flow fields without running a supercomputer"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "Free token for large queries",
+      "formats": [
+        "Python, MATLAB, C and Fortran clients",
+        "HDF5",
+        "VTK"
+      ]
+    },
+    "update_frequency": "New datasets occasionally",
+    "coverage": "Simulated flows",
+    "license": "Free with citation",
+    "url": "https://turbulence.idies.jhu.edu/",
+    "notes": "A test token works for small requests.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "calce-battery",
+    "name": "CALCE Battery Data",
+    "institution": "University of Maryland (Center for Advanced Life Cycle Engineering)",
+    "category": "Science & Research",
+    "tags": [
+      "batteries",
+      "lithium-ion",
+      "degradation",
+      "energy storage"
+    ],
+    "summary": "Lithium-ion battery cycling and aging data for studying degradation and state of health.",
+    "contents": "Charge and discharge cycling records (voltage, current, temperature, capacity, impedance) for several cell types and chemistries under constant and dynamic load profiles and temperatures.",
+    "use_cases": [
+      "Train battery health and remaining-life models",
+      "Test state-of-charge estimation",
+      "Study how battery chemistry ages"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "XLSX",
+        "MAT",
+        "TXT"
+      ]
+    },
+    "update_frequency": "Occasional",
+    "coverage": "Lab-tested commercial cells",
+    "license": "Free with citation",
+    "url": "https://calce.umd.edu/data",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "oxford-battery-degradation",
+    "name": "Oxford Battery Degradation Dataset",
+    "institution": "University of Oxford (Battery Intelligence Lab)",
+    "category": "Science & Research",
+    "tags": [
+      "batteries",
+      "lithium-ion",
+      "degradation",
+      "energy storage"
+    ],
+    "summary": "Long-term aging measurements of small lithium-ion pouch cells cycled under an urban drive profile.",
+    "contents": "Eight Kokam pouch cells cycled at 40°C with an Artemis urban drive profile, with characterization measurements every 100 cycles (capacity, OCV curves) over thousands of cycles.",
+    "use_cases": [
+      "Model battery capacity fade",
+      "Benchmark state-of-health estimation",
+      "Teach battery modeling"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "MAT"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "8 cells",
+    "license": "CC BY 4.0",
+    "url": "https://ora.ox.ac.uk/objects/uuid:03ba4b01-cfed-46d3-9b1a-7d4a7bdf6fac",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "uiuc-airfoil",
+    "name": "UIUC Airfoil Data Site",
+    "institution": "University of Illinois Urbana-Champaign (Applied Aerodynamics Group)",
+    "category": "Science & Research",
+    "tags": [
+      "aerospace",
+      "airfoils",
+      "aerodynamics",
+      "engineering"
+    ],
+    "summary": "Coordinates for about 1,600 airfoil shapes plus low-speed wind tunnel test data.",
+    "contents": "Airfoil coordinate files for roughly 1,600 sections (NACA, Eppler, Wortmann, Selig and many more) and lift, drag and pitching-moment measurements from the UIUC low-speed airfoil tests; a sister site has propeller performance data.",
+    "use_cases": [
+      "Design wings, drone props or wind turbine blades",
+      "Train surrogate aerodynamic models",
+      "Teach aerodynamics"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "DAT text"
+      ]
+    },
+    "update_frequency": "Occasional",
+    "coverage": "Low-speed airfoils",
+    "license": "Free (GNU GPL for the coordinate database)",
+    "url": "https://m-selig.ae.illinois.edu/ads.html",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "tamu-electric-grids",
+    "name": "Electric Grid Test Case Repository",
+    "institution": "Texas A&M University",
+    "category": "Science & Research",
+    "tags": [
+      "power systems",
+      "electric grid",
+      "energy",
+      "simulation"
+    ],
+    "summary": "Realistic but fictional synthetic power grids, from 200 to 82,000 buses, for research without security limits.",
+    "contents": "Synthetic transmission grid models with geographic footprints over real US states (Texas, the Eastern and Western interconnections), including generators, loads, lines, time-series scenarios and dynamics data.",
+    "use_cases": [
+      "Test power flow and grid optimization algorithms",
+      "Study renewable integration and blackouts",
+      "Teach power systems without confidential data"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "MATPOWER",
+        "PowerWorld",
+        "PSS/E RAW",
+        "CSV"
+      ]
+    },
+    "update_frequency": "Occasional new cases",
+    "coverage": "Synthetic grids over US geography",
+    "license": "CC BY 4.0",
+    "url": "https://electricgrids.engr.tamu.edu/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "stanford-open-policing",
+    "name": "Stanford Open Policing Project",
+    "institution": "Stanford University (Computational Policy Lab and Big Local News)",
+    "category": "Law & Courts",
+    "tags": [
+      "policing",
+      "traffic stops",
+      "transportation",
+      "race"
+    ],
+    "summary": "Standardized records of over 200 million police traffic stops across the United States.",
+    "contents": "Stop-level data from dozens of state patrols and city police departments with date, location, driver race, sex and age, reason for stop, searches and outcomes, cleaned into a common format.",
+    "use_cases": [
+      "Analyze racial disparities in traffic stops",
+      "Map enforcement patterns over time",
+      "Support journalism and policy research"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "RDS"
+      ]
+    },
+    "update_frequency": "No longer updated (data through about 2020)",
+    "coverage": "US states and cities, 2000s to about 2020",
+    "license": "ODC Attribution License",
+    "url": "https://openpolicing.stanford.edu/data/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "tti-urban-mobility",
+    "name": "Urban Mobility Report",
+    "institution": "Texas A&M Transportation Institute",
+    "category": "Maps & Geography",
+    "tags": [
+      "transportation",
+      "traffic congestion",
+      "commuting",
+      "cities"
+    ],
+    "summary": "Annual congestion statistics for every major US urban area, with yearly data back to 1982.",
+    "contents": "Hours of delay per commuter, congestion cost, excess fuel, travel time index and truck congestion for about 500 US urban areas, built from INRIX speed data and federal traffic counts.",
+    "use_cases": [
+      "Compare congestion between cities",
+      "Put a dollar cost on traffic delay",
+      "Support transportation planning or real estate analysis"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "XLSX",
+        "PDF"
+      ]
+    },
+    "update_frequency": "Roughly every one to two years",
+    "coverage": "US urban areas, 1982 to present",
+    "license": "Free with citation",
+    "url": "https://mobility.tamu.edu/umr/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "umn-access-across-america",
+    "name": "Access Across America",
+    "institution": "University of Minnesota (Accessibility Observatory)",
+    "category": "Maps & Geography",
+    "tags": [
+      "transportation",
+      "jobs access",
+      "transit",
+      "walking",
+      "cycling"
+    ],
+    "summary": "How many jobs people can reach by car, transit, walking or bike within set travel times, for US metro areas.",
+    "contents": "Job-accessibility counts by census block within 5 to 60 minute travel times for auto, transit, walking and bicycling across major US metropolitan areas, released yearly with methods reports.",
+    "use_cases": [
+      "Compare how well transit connects people to jobs",
+      "Evaluate housing locations",
+      "Support transportation equity studies"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "Shapefile"
+      ]
+    },
+    "update_frequency": "Yearly",
+    "coverage": "US metropolitan areas, 2014 to present",
+    "license": "Free with citation (some sets CC BY-NC)",
+    "url": "https://access.umn.edu/",
+    "notes": "Data files are in the University of Minnesota Digital Conservancy.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "tims-berkeley",
+    "name": "Transportation Injury Mapping System (TIMS)",
+    "institution": "University of California, Berkeley (SafeTREC)",
+    "category": "Maps & Geography",
+    "tags": [
+      "transportation",
+      "traffic safety",
+      "crashes",
+      "California"
+    ],
+    "summary": "Free maps and downloads of every injury traffic crash reported in California.",
+    "contents": "Geocoded crash records from California's SWITRS database with party and victim details, collision type, pedestrian and bicycle involvement, plus summary and mapping tools.",
+    "use_cases": [
+      "Find dangerous intersections",
+      "Analyze pedestrian and bicycle crashes",
+      "Support grant applications for road safety"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free account",
+      "formats": [
+        "CSV",
+        "web maps"
+      ]
+    },
+    "update_frequency": "Several times a year",
+    "coverage": "California, 2000s to present",
+    "license": "Free for public use",
+    "url": "https://tims.berkeley.edu/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "deep-blue-data",
+    "name": "Deep Blue Data",
+    "institution": "University of Michigan Library",
+    "category": "Data Repositories",
+    "tags": [
+      "repository",
+      "research data",
+      "Michigan"
+    ],
+    "summary": "University of Michigan's open repository for research datasets from its faculty and students.",
+    "contents": "Curated datasets across disciplines from engineering and climate to health and social science, each with DOI, documentation and preservation.",
+    "use_cases": [
+      "Find data behind University of Michigan publications",
+      "Discover datasets in niche fields"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Varies"
+      ]
+    },
+    "update_frequency": "Continuous",
+    "coverage": "University of Michigan research",
+    "license": "Varies by item (often CC BY or CC0)",
+    "url": "https://deepblue.lib.umich.edu/data",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "purr",
+    "name": "Purdue University Research Repository (PURR)",
+    "institution": "Purdue University",
+    "category": "Data Repositories",
+    "tags": [
+      "repository",
+      "research data",
+      "engineering",
+      "agriculture"
+    ],
+    "summary": "Purdue's repository for publishing research datasets with DOIs.",
+    "contents": "Published datasets from Purdue research, strong in engineering, agriculture and the sciences, with documentation and citation info.",
+    "use_cases": [
+      "Find engineering and agriculture data from Purdue",
+      "Locate data behind Purdue papers"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Varies"
+      ]
+    },
+    "update_frequency": "Continuous",
+    "coverage": "Purdue research",
+    "license": "Varies by item",
+    "url": "https://purr.purdue.edu/publications/datasets",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "texas-data-repository",
+    "name": "Texas Data Repository",
+    "institution": "Texas Digital Library (consortium of Texas universities)",
+    "category": "Data Repositories",
+    "tags": [
+      "repository",
+      "research data",
+      "Dataverse",
+      "Texas"
+    ],
+    "summary": "A shared Dataverse repository for research data from Texas universities.",
+    "contents": "Datasets from UT Austin, Texas A&M, Texas Tech, Rice, Baylor and other member universities, searchable with a full Dataverse API.",
+    "use_cases": [
+      "Search research data across Texas universities",
+      "Pull datasets programmatically via the Dataverse API"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "Varies",
+        "Dataverse API"
+      ],
+      "api_docs": "https://guides.dataverse.org/en/latest/api/"
+    },
+    "update_frequency": "Continuous",
+    "coverage": "Texas university research",
+    "license": "Varies by item (default CC0)",
+    "url": "https://dataverse.tdl.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "borealis",
+    "name": "Borealis (The Canadian Dataverse Repository)",
+    "institution": "University of Toronto Libraries with Canadian university library consortia",
+    "category": "Data Repositories",
+    "tags": [
+      "repository",
+      "research data",
+      "Dataverse",
+      "Canada"
+    ],
+    "summary": "Canada's shared research data repository used by over 60 universities.",
+    "contents": "Datasets from Canadian universities and research institutions across all disciplines, with DOIs, versioning and a full Dataverse API.",
+    "use_cases": [
+      "Find research data from Canadian universities",
+      "Access Canadian survey and geospatial data"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None for open data",
+      "formats": [
+        "Varies",
+        "Dataverse API"
+      ],
+      "api_docs": "https://guides.dataverse.org/en/latest/api/"
+    },
+    "update_frequency": "Continuous",
+    "coverage": "Canadian research",
+    "license": "Varies by item",
+    "url": "https://borealisdata.ca",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "uk-data-service",
+    "name": "UK Data Service",
+    "institution": "University of Essex (UK Data Archive) with partner universities",
+    "category": "Data Repositories",
+    "tags": [
+      "social science",
+      "surveys",
+      "census",
+      "UK"
+    ],
+    "summary": "The UK's largest collection of social, economic and population data, mostly free for research and teaching.",
+    "contents": "Thousands of datasets including major UK surveys (Labour Force Survey, Understanding Society, British Social Attitudes), census data, international macro data from the OECD and IMF, and qualitative collections.",
+    "use_cases": [
+      "Analyze UK household and labor surveys",
+      "Get census tables for UK areas",
+      "Teach statistics with real survey data"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None for open data; free registration for most safeguarded data",
+      "formats": [
+        "SPSS",
+        "Stata",
+        "CSV",
+        "Tab"
+      ]
+    },
+    "update_frequency": "Continuous",
+    "coverage": "UK and international",
+    "license": "Open, safeguarded or controlled depending on dataset",
+    "url": "https://ukdataservice.ac.uk/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "4tu-researchdata",
+    "name": "4TU.ResearchData",
+    "institution": "Delft University of Technology, Eindhoven University of Technology, University of Twente and Wageningen University",
+    "category": "Data Repositories",
+    "tags": [
+      "repository",
+      "research data",
+      "engineering",
+      "Netherlands"
+    ],
+    "summary": "The Dutch technical universities' repository for science, engineering and design data.",
+    "contents": "Thousands of datasets in engineering, environmental science, water management, transport and design, with DOIs and an API.",
+    "use_cases": [
+      "Find engineering and water management data",
+      "Locate data behind Dutch technical research"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "Varies",
+        "REST API"
+      ]
+    },
+    "update_frequency": "Continuous",
+    "coverage": "Mainly Netherlands, global topics",
+    "license": "Varies by item (often CC BY or CC0)",
+    "url": "https://data.4tu.nl",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "illinois-data-bank",
+    "name": "Illinois Data Bank",
+    "institution": "University of Illinois Urbana-Champaign Library",
+    "category": "Data Repositories",
+    "tags": [
+      "repository",
+      "research data",
+      "Illinois"
+    ],
+    "summary": "UIUC's public repository for research data from its researchers.",
+    "contents": "Datasets across disciplines, strong in agriculture, engineering, computer science and the life sciences, each with DOI and documentation.",
+    "use_cases": [
+      "Find data behind University of Illinois publications",
+      "Discover agriculture and engineering data"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Varies"
+      ]
+    },
+    "update_frequency": "Continuous",
+    "coverage": "UIUC research",
+    "license": "Varies by item (CC0 or CC BY)",
+    "url": "https://databank.illinois.edu",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "drum",
+    "name": "Data Repository for the University of Minnesota (DRUM)",
+    "institution": "University of Minnesota Libraries",
+    "category": "Data Repositories",
+    "tags": [
+      "repository",
+      "research data",
+      "Minnesota"
+    ],
+    "summary": "University of Minnesota's curated research data repository.",
+    "contents": "Curated datasets from University of Minnesota research with documentation reviewed by data curators, hosted in the University Digital Conservancy.",
+    "use_cases": [
+      "Find well-documented University of Minnesota data",
+      "Locate transportation, ecology and health data"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Varies"
+      ]
+    },
+    "update_frequency": "Continuous",
+    "coverage": "University of Minnesota research",
+    "license": "Varies by item",
+    "url": "https://conservancy.umn.edu/collections/6c548d8b-0f3a-4f6b-b16e-4154c88136c0",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "duke-research-data-repository",
+    "name": "Duke Research Data Repository",
+    "institution": "Duke University Libraries",
+    "category": "Data Repositories",
+    "tags": [
+      "repository",
+      "research data",
+      "Duke"
+    ],
+    "summary": "Duke's curated repository for research data from its faculty and students.",
+    "contents": "Curated datasets across disciplines with DOIs, documentation and preservation.",
+    "use_cases": [
+      "Find data behind Duke research",
+      "Discover environmental, health and social science data"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Varies"
+      ]
+    },
+    "update_frequency": "Continuous",
+    "coverage": "Duke research",
+    "license": "Varies by item (often CC0)",
+    "url": "https://research.repository.duke.edu",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "caltechdata",
+    "name": "CaltechDATA",
+    "institution": "California Institute of Technology Library",
+    "category": "Data Repositories",
+    "tags": [
+      "repository",
+      "research data",
+      "Caltech"
+    ],
+    "summary": "Caltech's research data repository with a public API.",
+    "contents": "Datasets and software from Caltech research, including large earth science, astronomy and engineering collections, with DOIs.",
+    "use_cases": [
+      "Find data behind Caltech papers",
+      "Pull records programmatically with the API"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "Varies",
+        "REST API"
+      ],
+      "api_docs": "https://software.library.caltech.edu/caltechdata_api/"
+    },
+    "update_frequency": "Continuous",
+    "coverage": "Caltech research",
+    "license": "Varies by item",
+    "url": "https://data.caltech.edu",
+    "notes": "Python client: caltechdata_api.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "qdr",
+    "name": "Qualitative Data Repository (QDR)",
+    "institution": "Syracuse University (Center for Qualitative and Multi-Method Inquiry)",
+    "category": "Data Repositories",
+    "tags": [
+      "qualitative data",
+      "interviews",
+      "social science",
+      "repository"
+    ],
+    "summary": "A dedicated repository for qualitative research data such as interviews and archival documents.",
+    "contents": "Interview transcripts, field notes, archival documents, images and annotations from social science research projects, with documentation on how data were collected.",
+    "use_cases": [
+      "Reuse interview data for new research",
+      "Teach qualitative methods",
+      "Check sources behind published qualitative work"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "Free account for most downloads",
+      "formats": [
+        "PDF",
+        "DOCX",
+        "Text",
+        "Dataverse API"
+      ]
+    },
+    "update_frequency": "Continuous",
+    "coverage": "Social science, worldwide",
+    "license": "Varies by item; QDR standard terms",
+    "url": "https://qdr.syr.edu",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "edinburgh-datashare",
+    "name": "Edinburgh DataShare",
+    "institution": "University of Edinburgh",
+    "category": "Data Repositories",
+    "tags": [
+      "repository",
+      "research data",
+      "UK"
+    ],
+    "summary": "University of Edinburgh's open-access research data repository.",
+    "contents": "Datasets from Edinburgh research across all subjects, including speech and language, geosciences, informatics and medicine.",
+    "use_cases": [
+      "Find speech, informatics and geoscience data",
+      "Locate data behind Edinburgh research"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "Varies",
+        "OAI-PMH"
+      ]
+    },
+    "update_frequency": "Continuous",
+    "coverage": "University of Edinburgh research",
+    "license": "Varies by item (often CC BY)",
+    "url": "https://datashare.ed.ac.uk",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "jhu-data-archive",
+    "name": "Johns Hopkins Research Data Repository",
+    "institution": "Johns Hopkins University (Sheridan Libraries)",
+    "category": "Data Repositories",
+    "tags": [
+      "repository",
+      "research data",
+      "Dataverse"
+    ],
+    "summary": "Johns Hopkins' curated research data archive, built on Dataverse.",
+    "contents": "Datasets from Johns Hopkins research in medicine, public health, engineering and the sciences, with curator-reviewed documentation and DOIs.",
+    "use_cases": [
+      "Find data behind Johns Hopkins papers",
+      "Search via the Dataverse API"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None for open data",
+      "formats": [
+        "Varies",
+        "Dataverse API"
+      ],
+      "api_docs": "https://guides.dataverse.org/en/latest/api/"
+    },
+    "update_frequency": "Continuous",
+    "coverage": "Johns Hopkins research",
+    "license": "Varies by item",
+    "url": "https://archive.data.jhu.edu",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "stanford-digital-repository",
+    "name": "Stanford Digital Repository",
+    "institution": "Stanford University Libraries",
+    "category": "Data Repositories",
+    "tags": [
+      "repository",
+      "research data",
+      "Stanford"
+    ],
+    "summary": "Stanford's preservation repository that publishes datasets, theses and media with permanent links.",
+    "contents": "Research datasets, dissertations, software, images and audio-visual collections deposited by Stanford researchers, each with a permanent PURL and searchable in SearchWorks.",
+    "use_cases": [
+      "Find data behind Stanford research",
+      "Download Stanford theses and collections"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None for public items",
+      "formats": [
+        "Varies"
+      ]
+    },
+    "update_frequency": "Continuous",
+    "coverage": "Stanford research",
+    "license": "Varies by item",
+    "url": "https://sdr.library.stanford.edu/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "eth-research-collection",
+    "name": "ETH Zurich Research Collection",
+    "institution": "ETH Zurich",
+    "category": "Data Repositories",
+    "tags": [
+      "repository",
+      "research data",
+      "Switzerland"
+    ],
+    "summary": "ETH Zurich's repository for publications and research data.",
+    "contents": "Datasets, code and publications from ETH researchers across engineering, robotics, climate and natural sciences, with DOIs.",
+    "use_cases": [
+      "Find ETH robotics, climate and engineering data",
+      "Locate data behind ETH papers"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "Varies",
+        "OAI-PMH"
+      ]
+    },
+    "update_frequency": "Continuous",
+    "coverage": "ETH Zurich research",
+    "license": "Varies by item",
+    "url": "https://www.research-collection.ethz.ch",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  }
+]
