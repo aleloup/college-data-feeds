@@ -1,0 +1,2721 @@
+[
+  {
+    "id": "uah-satellite-temperature",
+    "name": "UAH Satellite Temperature Record",
+    "institution": "University of Alabama in Huntsville (Earth System Science Center)",
+    "category": "Climate & Environment",
+    "tags": [
+      "temperature",
+      "satellite",
+      "troposphere",
+      "climate change",
+      "global"
+    ],
+    "summary": "The long-running satellite record of global atmospheric temperature, updated every month.",
+    "contents": "Monthly temperature anomalies for the lower troposphere, mid troposphere, tropopause and lower stratosphere, built from microwave sounders on NOAA and other polar-orbiting satellites. Includes global, hemispheric, tropical, polar, land and ocean averages plus regional series for the US and Australia, and 2.5-degree gridded fields. Current version is 6.1.",
+    "use_cases": [
+      "Track global warming in the atmosphere independently of surface thermometers",
+      "Compare satellite and surface temperature records",
+      "Pull a ready-made monthly global temperature series into a chart or model"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "TXT"
+      ]
+    },
+    "update_frequency": "Monthly (early in each month)",
+    "coverage": "Global, December 1978 to present",
+    "license": "Free to use; cite Spencer and Christy",
+    "url": "https://www.nsstc.uah.edu/climate/",
+    "notes": "Plain-text series sit under nsstc.uah.edu/data/msu/v6.1/ (for example tlt/uahncdc_lt_6.1.txt for the lower troposphere).",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "climate-reanalyzer",
+    "name": "Climate Reanalyzer",
+    "institution": "University of Maine (Climate Change Institute)",
+    "category": "Climate & Environment",
+    "tags": [
+      "temperature",
+      "sea surface temperature",
+      "reanalysis",
+      "daily",
+      "climate change"
+    ],
+    "summary": "Daily global air and sea surface temperature tracker behind many 'hottest day on record' headlines.",
+    "contents": "Daily world and regional averages of 2-meter air temperature and sea surface temperature from reanalysis and satellite products (such as ERA5, NOAA CFS and OISST), with each year plotted against the climatology. Also has weather model maps, monthly reanalysis plotting and station-based climate tools.",
+    "use_cases": [
+      "Show how this year's global temperature compares with every year since the 1940s",
+      "Pull daily sea surface temperature series for marine heatwave analysis",
+      "Make quick climate charts for teaching or articles"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "JSON",
+        "PNG"
+      ]
+    },
+    "update_frequency": "Daily",
+    "coverage": "Global; 1940 to present for ERA5-based series, 1981 to present for sea surface temperature",
+    "license": "Free to use; credit Climate Reanalyzer, University of Maine",
+    "url": "https://climatereanalyzer.org",
+    "notes": "Each daily chart has a JSON link with the full series by year (for example under climatereanalyzer.org/clim/t2_daily/json/).",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "hadcrut5",
+    "name": "HadCRUT5 Global Temperature",
+    "institution": "University of East Anglia (Climatic Research Unit) with the UK Met Office",
+    "category": "Climate & Environment",
+    "tags": [
+      "temperature",
+      "climate change",
+      "global",
+      "gridded",
+      "historical"
+    ],
+    "summary": "One of the main global surface temperature records used by the IPCC, going back to 1850.",
+    "contents": "Monthly land and sea surface temperature anomalies on a 5-degree global grid, plus global, hemispheric and tropical average time series. Comes as a 200-member ensemble that expresses uncertainty. The land-only part (CRUTEM5) is available separately.",
+    "use_cases": [
+      "Plot global warming since the 1800s",
+      "Compare surface temperature datasets or test climate models against observations",
+      "Add uncertainty ranges to a temperature trend"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "NetCDF",
+        "CSV",
+        "TXT"
+      ]
+    },
+    "update_frequency": "Monthly",
+    "coverage": "Global, 1850 to present",
+    "license": "Open Government Licence; cite Morice et al. (2021)",
+    "url": "https://crudata.uea.ac.uk/cru/data/temperature/",
+    "notes": "Different from the CRU TS gridded land climate data already in this catalog.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "piomas",
+    "name": "PIOMAS Arctic Sea Ice Volume",
+    "institution": "University of Washington (Polar Science Center, Applied Physics Laboratory)",
+    "category": "Climate & Environment",
+    "tags": [
+      "sea ice",
+      "Arctic",
+      "ice volume",
+      "reanalysis"
+    ],
+    "summary": "The standard estimate of how much Arctic sea ice there is by volume, not just area.",
+    "contents": "Daily and monthly Arctic sea ice volume and volume anomaly from the PIOMAS ice-ocean model, which assimilates satellite ice concentration and sea surface temperature. Also gridded ice thickness, ice velocity, snow depth and model grid files.",
+    "use_cases": [
+      "Track the long-term loss of Arctic sea ice volume",
+      "Compare ice thickness with satellite products such as CryoSat-2",
+      "Feed sea ice thickness into shipping or ecology studies"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "TXT",
+        "Binary grids"
+      ]
+    },
+    "update_frequency": "Monthly",
+    "coverage": "Arctic, 1979 to present",
+    "license": "Free for research; cite Zhang and Rothrock (2003)",
+    "url": "https://psc.apl.uw.edu/research/projects/arctic-sea-ice-volume-anomaly/data/",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "nsidc-daac",
+    "name": "NSIDC DAAC (NASA Snow and Ice Data)",
+    "institution": "University of Colorado Boulder (National Snow and Ice Data Center, CIRES)",
+    "category": "Climate & Environment",
+    "tags": [
+      "snow",
+      "ice sheets",
+      "sea ice",
+      "soil moisture",
+      "satellite",
+      "NASA"
+    ],
+    "summary": "NASA's archive for snow, ice, frozen ground and soil moisture satellite data, run at CU Boulder.",
+    "contents": "Hundreds of datasets including ICESat-2 and ICESat elevation, MODIS and VIIRS snow cover, SMAP soil moisture, AMSR sea ice and snow water equivalent, Greenland and Antarctic ice sheet velocity, and Operation IceBridge airborne data.",
+    "use_cases": [
+      "Measure ice sheet thinning or glacier change with laser altimetry",
+      "Map snow cover or soil moisture for water supply and drought work",
+      "Build training data for remote sensing models"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "Free NASA Earthdata login",
+      "formats": [
+        "HDF5",
+        "NetCDF",
+        "GeoTIFF"
+      ],
+      "api_docs": "https://earthaccess.readthedocs.io"
+    },
+    "update_frequency": "Continuous (varies by dataset)",
+    "coverage": "Global and polar, 1970s to present depending on dataset",
+    "license": "Free; NASA data have no restrictions on use",
+    "url": "https://nsidc.org/data/data-access-tools",
+    "notes": "Separate from the Sea Ice Index entry, which is one NSIDC product. Use the earthaccess Python library or NASA CMR search to script downloads.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "gridmet",
+    "name": "gridMET Daily Surface Weather",
+    "institution": "University of California, Merced (Climatology Lab)",
+    "category": "Climate & Environment",
+    "tags": [
+      "weather",
+      "gridded",
+      "daily",
+      "drought",
+      "fire danger",
+      "US"
+    ],
+    "summary": "Daily 4 km weather grids for the contiguous US, updated every day, with fire and drought indices.",
+    "contents": "Daily maximum and minimum temperature, precipitation, humidity, wind, solar radiation, reference evapotranspiration, vapor pressure deficit, and fire danger indices (energy release component, burning index), plus drought indices such as SPI, EDDI and PDSI. Built by blending PRISM with regional reanalysis.",
+    "use_cases": [
+      "Drive crop, wildfire or hydrology models with daily weather",
+      "Link weather to health, energy or sales data by county or point",
+      "Track drought and fire danger"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "NetCDF",
+        "OPeNDAP"
+      ]
+    },
+    "update_frequency": "Daily",
+    "coverage": "Contiguous US, 1979 to present (4 km)",
+    "license": "Free to use; cite Abatzoglou (2013)",
+    "url": "https://www.climatologylab.org/gridmet.html",
+    "notes": "Served through a THREDDS server, so you can subset by point or area without downloading whole files.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "terraclimate",
+    "name": "TerraClimate",
+    "institution": "University of California, Merced and University of Idaho (Climatology Lab)",
+    "category": "Climate & Environment",
+    "tags": [
+      "climate",
+      "water balance",
+      "drought",
+      "gridded",
+      "monthly",
+      "global"
+    ],
+    "summary": "Monthly global climate and water balance at about 4 km, from 1958 to the present.",
+    "contents": "Monthly temperature, precipitation, vapor pressure, wind, radiation, plus derived water balance variables: actual and potential evapotranspiration, climate water deficit, runoff, soil moisture, snow water equivalent and the Palmer Drought Severity Index. Also 2 and 4 degree warming scenarios.",
+    "use_cases": [
+      "Study drought, water stress and land use anywhere in the world",
+      "Add climate variables to ecology or agriculture models",
+      "Map climate change impacts on water availability"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "NetCDF",
+        "OPeNDAP"
+      ]
+    },
+    "update_frequency": "Yearly",
+    "coverage": "Global land, 1958 to present (about 4 km)",
+    "license": "Free to use; cite Abatzoglou et al. (2018)",
+    "url": "https://www.climatologylab.org/terraclimate.html",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "maca-downscaled-climate",
+    "name": "MACA Downscaled Climate Projections",
+    "institution": "University of California, Merced (Climatology Lab)",
+    "category": "Climate & Environment",
+    "tags": [
+      "climate projections",
+      "downscaling",
+      "CMIP",
+      "US",
+      "future climate"
+    ],
+    "summary": "Future climate projections for the US at 4 km, downscaled from 20 global climate models.",
+    "contents": "Daily and monthly temperature, precipitation, humidity, wind and radiation from 20 CMIP5 global models, statistically downscaled with the MACA method for historical (1950 to 2005) and future (2006 to 2100) periods under RCP4.5 and RCP8.5.",
+    "use_cases": [
+      "Estimate local future heat, rainfall or growing seasons",
+      "Run climate change scenarios through crop, water or ecology models",
+      "Show a range of possible futures from multiple models"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "NetCDF",
+        "OPeNDAP"
+      ]
+    },
+    "update_frequency": "Static",
+    "coverage": "Contiguous US, 1950 to 2100",
+    "license": "Free to use; cite Abatzoglou and Brown (2012)",
+    "url": "https://www.climatologylab.org/maca.html",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "worldclim",
+    "name": "WorldClim",
+    "institution": "University of California, Davis (Robert Hijmans) with Stephen Fick",
+    "category": "Climate & Environment",
+    "tags": [
+      "climate",
+      "gridded",
+      "bioclimatic",
+      "climate projections",
+      "global"
+    ],
+    "summary": "The go-to set of global climate maps for ecology and species distribution modeling.",
+    "contents": "Monthly climate normals (1970 to 2000) for temperature, precipitation, solar radiation, wind and vapor pressure at resolutions from 30 arc-seconds (about 1 km) to 10 minutes, 19 bioclimatic variables, historical monthly weather, and downscaled CMIP6 future projections for many models and scenarios.",
+    "use_cases": [
+      "Model where species can live now and under future climate",
+      "Add climate layers to maps and GIS analysis",
+      "Compare agricultural suitability across regions"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "GeoTIFF (zipped)"
+      ]
+    },
+    "update_frequency": "Occasional new versions (currently 2.1)",
+    "coverage": "Global land",
+    "license": "Free for research and non-commercial use; cite Fick and Hijmans (2017)",
+    "url": "https://www.worldclim.org/data/index.html",
+    "notes": "The R package geodata (same author) downloads WorldClim layers directly.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "amrdc-antarctic-weather",
+    "name": "Antarctic Meteorological Research and Data Center",
+    "institution": "University of Wisconsin-Madison (Space Science and Engineering Center)",
+    "category": "Climate & Environment",
+    "tags": [
+      "Antarctica",
+      "weather stations",
+      "polar",
+      "satellite imagery"
+    ],
+    "summary": "Weather data from Antarctica's network of automatic weather stations, going back to 1980.",
+    "contents": "Observations from the University of Wisconsin Antarctic Automatic Weather Station network (temperature, pressure, wind, humidity), quality-controlled 10-minute, hourly and 3-hourly files, daily values, real-time surface observations, and Antarctic satellite composite imagery.",
+    "use_cases": [
+      "Study Antarctic climate and extreme events",
+      "Check weather models over Antarctica against observations",
+      "Plan or review field operations"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "TXT",
+        "CSV",
+        "NetCDF"
+      ]
+    },
+    "update_frequency": "Real time and ongoing",
+    "coverage": "Antarctica and Southern Ocean, 1980 to present",
+    "license": "Free; acknowledge AMRDC and NSF",
+    "url": "https://amrdcdata.ssec.wisc.edu",
+    "notes": "The data repository runs on CKAN, which has a standard JSON API for search and download.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "cocorahs",
+    "name": "CoCoRaHS Precipitation Reports",
+    "institution": "Colorado State University (Colorado Climate Center)",
+    "category": "Climate & Environment",
+    "tags": [
+      "precipitation",
+      "snow",
+      "hail",
+      "citizen science",
+      "US"
+    ],
+    "summary": "Daily rain, hail and snow reports from tens of thousands of volunteers across North America.",
+    "contents": "Daily precipitation totals, snowfall, snow depth and water content, hail reports and drought impact reports from a volunteer network of backyard observers in all 50 US states, Canada and the Bahamas, with station metadata.",
+    "use_cases": [
+      "Get far denser local rainfall data than official stations provide",
+      "Check flood, hail or snow events at the neighborhood level",
+      "Validate radar rainfall estimates"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "XML"
+      ]
+    },
+    "update_frequency": "Daily",
+    "coverage": "US, Canada and the Bahamas, 1998 to present",
+    "license": "Free to use; credit CoCoRaHS",
+    "url": "https://dex.cocorahs.org",
+    "notes": "The Data Explorer (dex.cocorahs.org) gives station charts and exports. CoCoRaHS data also flow into NOAA's GHCN-Daily and the ACIS web services.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "rcc-acis",
+    "name": "Applied Climate Information System (ACIS) Web Services",
+    "institution": "NOAA Regional Climate Centers, built by Cornell University (Northeast RCC) and the University of Nebraska-Lincoln (High Plains RCC)",
+    "category": "Climate & Environment",
+    "tags": [
+      "weather stations",
+      "climate normals",
+      "daily data",
+      "US"
+    ],
+    "summary": "A free JSON API for US weather station history, used behind many state climate tools.",
+    "contents": "Daily and summarized temperature, precipitation, snowfall and snow depth for tens of thousands of NWS Cooperative, ASOS and other stations, plus station metadata and gridded climate data. Calls include single-station data, multi-station queries by area, gridded data and general metadata.",
+    "use_cases": [
+      "Pull a century of daily weather for any US town in one request",
+      "Compute records, normals, growing degree days or heating and cooling days",
+      "Power a weather or agriculture app without an API key"
+    ],
+    "access": {
+      "type": "API",
+      "auth": "None",
+      "formats": [
+        "JSON",
+        "CSV"
+      ],
+      "api_docs": "https://www.rcc-acis.org/docs_webservices.html"
+    },
+    "update_frequency": "Daily",
+    "coverage": "US, late 1800s to present depending on station",
+    "license": "Free to use",
+    "url": "https://www.rcc-acis.org/docs_webservices.html",
+    "notes": "Several Regional Climate Centers briefly went offline in April 2025 when federal funding lapsed, then came back. Worth watching.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "mrcc-cli-mate",
+    "name": "Midwestern Regional Climate Center (cli-MATE)",
+    "institution": "Purdue University (Midwestern Regional Climate Center)",
+    "category": "Climate & Environment",
+    "tags": [
+      "weather stations",
+      "climate",
+      "agriculture",
+      "Midwest",
+      "US"
+    ],
+    "summary": "Station climate data and ready-made climate summaries for the nine Midwestern states.",
+    "contents": "The cli-MATE tool gives daily, monthly and annual temperature, precipitation and snow data, climate normals, extremes, freeze dates, growing degree days and drought summaries for thousands of stations. MRCC also publishes Midwest climate watches and agricultural tools.",
+    "use_cases": [
+      "Look up frost dates and growing seasons for farm planning",
+      "Pull long station records for Midwest climate studies",
+      "Build quick climate summaries for local reports"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free login for some cli-MATE tools",
+      "formats": [
+        "CSV",
+        "TXT"
+      ]
+    },
+    "update_frequency": "Daily",
+    "coverage": "Midwest US (IL, IN, IA, KY, MI, MN, MO, OH, WI), late 1800s to present",
+    "license": "Free to use; credit MRCC",
+    "url": "https://mrcc.purdue.edu",
+    "notes": "MRCC moved from the University of Illinois to Purdue. Like other Regional Climate Centers it depends on NOAA funding.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "nc-state-climate-office",
+    "name": "North Carolina State Climate Office (ECONet and CLOUDS API)",
+    "institution": "North Carolina State University",
+    "category": "Climate & Environment",
+    "tags": [
+      "weather stations",
+      "agriculture",
+      "soil moisture",
+      "North Carolina",
+      "API"
+    ],
+    "summary": "Research-grade weather network and an API covering North Carolina and the Southeast.",
+    "contents": "Minute-to-daily observations from the ECONet research network (air and soil temperature, soil moisture, wind, solar radiation, rainfall, leaf wetness) plus data from ASOS, AWOS, COOP, USCRN, RAWS and coastal buoys, served through the Cardinal data tool and the CLOUDS API.",
+    "use_cases": [
+      "Pull hourly weather and soil data for crop and pest models",
+      "Analyze hurricane and storm impacts in the Southeast",
+      "Feed local observations into an app via API"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "Free account (API user code)",
+      "formats": [
+        "CSV",
+        "JSON",
+        "Excel"
+      ],
+      "api_docs": "https://api.climate.ncsu.edu"
+    },
+    "update_frequency": "Real time",
+    "coverage": "North Carolina and the Southeast US",
+    "license": "Free; the office only guarantees its own ECONet stations",
+    "url": "https://climate.ncsu.edu",
+    "notes": "Check the office's terms before heavy commercial use.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "fawn",
+    "name": "Florida Automated Weather Network (FAWN)",
+    "institution": "University of Florida (Institute of Food and Agricultural Sciences)",
+    "category": "Climate & Environment",
+    "tags": [
+      "weather stations",
+      "agriculture",
+      "Florida",
+      "frost",
+      "soil temperature"
+    ],
+    "summary": "15-minute weather data from research stations across Florida, built for growers.",
+    "contents": "Air temperature at 60 cm, 2 m and 10 m, soil temperature, humidity, rainfall, wind, solar radiation and evapotranspiration every 15 minutes from about 40 stations, with daily summaries, quality-control flags and frost tools.",
+    "use_cases": [
+      "Make freeze-protection and irrigation decisions",
+      "Study Florida microclimates and heat",
+      "Feed live station data into dashboards"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "JSON",
+        "XHTML"
+      ]
+    },
+    "update_frequency": "Every 15 minutes",
+    "coverage": "Florida, 1997 to present",
+    "license": "Free to use; credit FAWN",
+    "url": "https://fawn.ifas.ufl.edu/data/",
+    "notes": "Has continuously updated JSON and CSV data feeds plus yearly CSV files on FTP.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "wsu-agweathernet",
+    "name": "AgWeatherNet",
+    "institution": "Washington State University",
+    "category": "Climate & Environment",
+    "tags": [
+      "weather stations",
+      "agriculture",
+      "Washington State",
+      "frost",
+      "irrigation"
+    ],
+    "summary": "Washington State's agricultural weather network with hundreds of stations.",
+    "contents": "15-minute, hourly and daily air temperature, humidity, dew point, rainfall, wind, solar radiation, soil temperature and leaf wetness, plus derived products such as evapotranspiration, degree days, chill hours and crop and pest models.",
+    "use_cases": [
+      "Time frost protection, irrigation and spraying",
+      "Study microclimates in orchards and vineyards",
+      "Pull local weather into research or farm apps"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free account for some downloads",
+      "formats": [
+        "CSV"
+      ]
+    },
+    "update_frequency": "Every 15 minutes",
+    "coverage": "Washington State, 1989 to present",
+    "license": "Free to use; credit WSU AgWeatherNet",
+    "url": "https://weather.wsu.edu",
+    "notes": "WSU launched a free mobile app for the network in May 2026.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "cira-slider",
+    "name": "SLIDER Satellite Imagery Viewer",
+    "institution": "Colorado State University (Cooperative Institute for Research in the Atmosphere)",
+    "category": "Climate & Environment",
+    "tags": [
+      "satellite imagery",
+      "weather",
+      "GOES",
+      "real time",
+      "hurricanes"
+    ],
+    "summary": "Full-resolution, real-time weather satellite imagery for the whole planet in a browser.",
+    "contents": "Every band and many derived products from GOES-East and GOES-West, Himawari, Meteosat and JPSS polar orbiters, updated as images arrive (as often as every minute), with looping, zoom, map overlays and image or animation export. A separate archive service lets you order past imagery.",
+    "use_cases": [
+      "Watch hurricanes, wildfire smoke and storms in real time",
+      "Grab satellite loops for teaching, news or reports",
+      "Look back at a past weather event"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "PNG",
+        "GIF",
+        "MP4"
+      ]
+    },
+    "update_frequency": "Real time (minutes)",
+    "coverage": "Global (geostationary and polar satellites); recent days online, older imagery by archive request",
+    "license": "Free; credit CIRA and NOAA (Meteosat imagery includes EUMETSAT data)",
+    "url": "https://slider.cira.colostate.edu",
+    "notes": "Built for viewing. The image tiles are not a documented API. Archive orders go through slider-archive.cira.colostate.edu.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "unidata-thredds",
+    "name": "Unidata THREDDS Data Server",
+    "institution": "University Corporation for Atmospheric Research (Unidata Program, consortium of 120+ universities)",
+    "category": "Climate & Environment",
+    "tags": [
+      "weather models",
+      "radar",
+      "satellite",
+      "real time",
+      "API"
+    ],
+    "summary": "Free real-time feed of US weather model output, radar and satellite data for universities.",
+    "contents": "Rolling archives of NOAA weather model output (GFS, NAM, HRRR, RAP and others), NEXRAD radar, GOES satellite imagery and surface and upper-air observations (METAR, buoys, soundings), served through OPeNDAP, the NetCDF Subset Service and other protocols.",
+    "use_cases": [
+      "Build a weather app or classroom forecast tool on live model data",
+      "Subset model output for a point or region without downloading whole files",
+      "Script weather data access with Python (Siphon, MetPy)"
+    ],
+    "access": {
+      "type": "API",
+      "auth": "None",
+      "formats": [
+        "NetCDF",
+        "GRIB",
+        "OPeNDAP",
+        "CSV"
+      ],
+      "api_docs": "https://unidata.github.io/siphon/"
+    },
+    "update_frequency": "Real time",
+    "coverage": "US and global models; rolling recent archive (about the last two weeks)",
+    "license": "Free; data are from NOAA",
+    "url": "https://thredds.ucar.edu",
+    "notes": "Different from the NCAR Research Data Archive entry: this is a live feed, not a long-term archive.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "cosmic-radio-occultation",
+    "name": "COSMIC GNSS Radio Occultation Data (CDAAC)",
+    "institution": "University Corporation for Atmospheric Research (COSMIC Program)",
+    "category": "Climate & Environment",
+    "tags": [
+      "atmosphere",
+      "satellite",
+      "temperature profiles",
+      "humidity",
+      "ionosphere"
+    ],
+    "summary": "High-precision atmospheric temperature and moisture profiles from GPS signals bending through the air.",
+    "contents": "Profiles of refractivity, temperature, pressure and water vapor in the atmosphere, plus ionospheric electron density, from the COSMIC-1 and COSMIC-2 satellite missions and other radio occultation missions, at several processing levels.",
+    "use_cases": [
+      "Study upper-air climate trends and tropopause changes",
+      "Check weather model and reanalysis temperatures",
+      "Research the ionosphere and space weather"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "NetCDF",
+        "TAR archives"
+      ]
+    },
+    "update_frequency": "Near real time and reprocessed releases",
+    "coverage": "Global; COSMIC-1 2006 to 2020, COSMIC-2 2019 to present",
+    "license": "Free for research; acknowledge UCAR/COSMIC",
+    "url": "https://cdaac-www.cosmic.ucar.edu",
+    "notes": "Files are browsable without login at data.cosmic.ucar.edu/gnss-ro/.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "scripps-o2",
+    "name": "Scripps O2 Program (Atmospheric Oxygen)",
+    "institution": "University of California San Diego (Scripps Institution of Oceanography)",
+    "category": "Climate & Environment",
+    "tags": [
+      "oxygen",
+      "carbon cycle",
+      "greenhouse gases",
+      "atmosphere"
+    ],
+    "summary": "The long-term record of falling oxygen in the air, the companion to the Keeling Curve.",
+    "contents": "Atmospheric O2/N2 ratios and CO2 from flask samples at stations from Alert (Canada) to the South Pole, plus Atmospheric Potential Oxygen (APO), with monthly averages and fitted seasonal curves.",
+    "use_cases": [
+      "Separate how much fossil CO2 is absorbed by oceans versus land",
+      "Teach the fossil fuel fingerprint in the atmosphere",
+      "Check carbon cycle models"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "TXT"
+      ]
+    },
+    "update_frequency": "Several times a year",
+    "coverage": "About 10 stations worldwide, 1989 to present",
+    "license": "Free; cite the Scripps O2 Program",
+    "url": "https://scrippso2.ucsd.edu",
+    "notes": "Separate from the Scripps CO2 Program (Keeling Curve) entry already in the catalog.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "agage",
+    "name": "AGAGE Greenhouse and Ozone-Depleting Gases",
+    "institution": "Massachusetts Institute of Technology (Center for Global Change Science) with international partners",
+    "category": "Climate & Environment",
+    "tags": [
+      "greenhouse gases",
+      "methane",
+      "ozone layer",
+      "CFCs",
+      "atmosphere"
+    ],
+    "summary": "High-frequency measurements of 50+ greenhouse and ozone-depleting gases since 1978.",
+    "contents": "In-situ measurements of methane, nitrous oxide, CFCs, HCFCs, HFCs, sulfur hexafluoride and other gases from about 15 coastal and mountain stations worldwide, plus monthly means and global trend estimates from the ALE, GAGE and AGAGE networks.",
+    "use_cases": [
+      "Track emissions of banned or controlled gases under the Montreal Protocol",
+      "Estimate methane and nitrous oxide trends",
+      "Detect rogue emissions with inverse modeling"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "NetCDF",
+        "TXT"
+      ]
+    },
+    "update_frequency": "Regular updates (several times a year)",
+    "coverage": "Global stations, 1978 to present",
+    "license": "Free; acknowledge AGAGE and its funders",
+    "url": "https://agage.mit.edu/data",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "carbon-monitor",
+    "name": "Carbon Monitor",
+    "institution": "Tsinghua University with international research partners",
+    "category": "Climate & Environment",
+    "tags": [
+      "CO2 emissions",
+      "daily",
+      "fossil fuels",
+      "energy",
+      "countries"
+    ],
+    "summary": "Near-real-time daily CO2 emissions by country and sector.",
+    "contents": "Daily fossil fuel and cement CO2 emissions for the world and major countries and regions, split into power, industry, ground transport, domestic and international aviation, shipping and residential sectors, with separate city and US state products.",
+    "use_cases": [
+      "Track emissions changes within weeks instead of waiting for annual inventories",
+      "Measure the effect of events like lockdowns, heat waves or economic shocks",
+      "Compare sector emissions between countries"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV"
+      ]
+    },
+    "update_frequency": "Daily to monthly",
+    "coverage": "Global and about 13 countries or regions, 2019 to present",
+    "license": "Free; cite Liu et al. (2020)",
+    "url": "https://carbonmonitor.org",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "global-carbon-budget",
+    "name": "Global Carbon Budget",
+    "institution": "University of Exeter and partners (Global Carbon Project)",
+    "category": "Climate & Environment",
+    "tags": [
+      "CO2 emissions",
+      "carbon cycle",
+      "countries",
+      "climate change"
+    ],
+    "summary": "The annual scientific tally of where CO2 comes from and where it goes.",
+    "contents": "Fossil CO2 emissions by country since 1750 (territorial and consumption-based), emissions from land use change, ocean and land carbon sinks, atmospheric CO2 growth and the remaining carbon budget, released with an annual peer-reviewed paper.",
+    "use_cases": [
+      "Compare national emissions over centuries",
+      "Chart the global carbon budget for teaching or reports",
+      "Analyze consumption-based versus production-based emissions"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel",
+        "CSV"
+      ]
+    },
+    "update_frequency": "Yearly (November or December)",
+    "coverage": "Global and about 220 countries, 1750 to present",
+    "license": "Free; most files CC BY 4.0",
+    "url": "https://globalcarbonbudget.org/datahub/",
+    "notes": "International consortium led from the University of Exeter. Fossil emissions by country are also on Zenodo and in Our World in Data.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "gfed",
+    "name": "Global Fire Emissions Database (GFED)",
+    "institution": "Vrije Universiteit Amsterdam and Wageningen University with UC Irvine and NASA",
+    "category": "Climate & Environment",
+    "tags": [
+      "wildfire",
+      "burned area",
+      "emissions",
+      "carbon",
+      "satellite"
+    ],
+    "summary": "The standard global dataset of how much land burns and what the fires emit.",
+    "contents": "Monthly and daily burned area and fire emissions of carbon, CO2, CH4, CO, aerosols and other trace gases on a 0.25-degree grid, split by fire type (forest, savanna, peat, agricultural, deforestation). GFED5 is the current version.",
+    "use_cases": [
+      "Track wildfire trends and their carbon emissions",
+      "Feed fire emissions into air quality or climate models",
+      "Study deforestation fires in the tropics"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "HDF5",
+        "NetCDF"
+      ]
+    },
+    "update_frequency": "Yearly, with near-real-time beta updates",
+    "coverage": "Global, 1997 to present",
+    "license": "Free; cite the GFED paper for the version used",
+    "url": "https://globalfiredata.org",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "acag-surface-pm25",
+    "name": "Satellite-Derived PM2.5 (ACAG)",
+    "institution": "Washington University in St. Louis (Atmospheric Composition Analysis Group)",
+    "category": "Climate & Environment",
+    "tags": [
+      "air quality",
+      "PM2.5",
+      "pollution",
+      "satellite",
+      "health"
+    ],
+    "summary": "Global maps of fine particle air pollution at about 1 km, widely used in health studies.",
+    "contents": "Annual and monthly surface PM2.5 concentrations estimated from satellite aerosol optical depth, the GEOS-Chem model and ground monitors, for the world and a higher-detail North America product, plus composition (sulfate, nitrate, dust and more) for some regions.",
+    "use_cases": [
+      "Estimate pollution exposure for health or equity research",
+      "Track air quality trends where there are no ground monitors",
+      "Map pollution by country, city or neighborhood"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "NetCDF",
+        "GeoTIFF"
+      ]
+    },
+    "update_frequency": "Yearly",
+    "coverage": "Global and North America, 1998 to recent years (about 0.01 degree)",
+    "license": "Free; cite the dataset paper",
+    "url": "https://sites.wustl.edu/acag/datasets/surface-pm2-5/",
+    "notes": "Also mirrored on the AWS Open Data registry.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "nd-gain",
+    "name": "ND-GAIN Country Index",
+    "institution": "University of Notre Dame (Notre Dame Global Adaptation Initiative)",
+    "category": "Climate & Environment",
+    "tags": [
+      "climate vulnerability",
+      "adaptation",
+      "countries",
+      "index"
+    ],
+    "summary": "A yearly score of how vulnerable each country is to climate change and how ready it is to adapt.",
+    "contents": "Scores for about 185 countries on climate vulnerability (food, water, health, ecosystems, infrastructure, habitat) and readiness (economic, governance, social), built from 45 underlying indicators, all downloadable.",
+    "use_cases": [
+      "Rank countries for climate risk in investment or aid decisions",
+      "Add climate vulnerability to economics or political science models",
+      "Track adaptation progress over time"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV (zipped)"
+      ]
+    },
+    "update_frequency": "Yearly",
+    "coverage": "About 185 countries, 1995 to present",
+    "license": "Free; cite ND-GAIN",
+    "url": "https://gain.nd.edu/our-work/country-index/download-data/",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "cu-sea-level",
+    "name": "CU Global Mean Sea Level",
+    "institution": "University of Colorado Boulder (Sea Level Research Group)",
+    "category": "Climate & Environment",
+    "tags": [
+      "sea level",
+      "satellite altimetry",
+      "climate change",
+      "oceans"
+    ],
+    "summary": "Satellite-measured global sea level rise since 1993.",
+    "contents": "Global mean sea level from TOPEX/Poseidon, Jason-1, -2, -3 and Sentinel-6 satellite altimetry, with and without seasonal signals and corrected for glacial isostatic adjustment, plus regional sea level trend maps and per-ocean series.",
+    "use_cases": [
+      "Chart sea level rise and its acceleration",
+      "Compare regional sea level trends",
+      "Teach or report on climate change with official satellite data"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "TXT",
+        "CSV",
+        "NetCDF"
+      ]
+    },
+    "update_frequency": "Several releases a year",
+    "coverage": "Global oceans, 1993 to present",
+    "license": "Free; cite the CU Sea Level Research Group release",
+    "url": "https://sealevel.colorado.edu",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "rutgers-snow-lab",
+    "name": "Rutgers Global Snow Lab",
+    "institution": "Rutgers University (Department of Geography)",
+    "category": "Climate & Environment",
+    "tags": [
+      "snow cover",
+      "climate change",
+      "Northern Hemisphere",
+      "satellite"
+    ],
+    "summary": "The longest satellite record of Northern Hemisphere snow cover, back to 1966.",
+    "contents": "Weekly, monthly and seasonal snow cover extent for the Northern Hemisphere, Eurasia and North America (including and excluding Greenland), with rankings, anomalies and maps, based on the NOAA snow cover climate data record.",
+    "use_cases": [
+      "Track how spring snow cover is shrinking",
+      "Link snow cover to weather patterns or water supply",
+      "Get a ready-made climate indicator for reports"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "HTML tables",
+        "TXT"
+      ]
+    },
+    "update_frequency": "Weekly and monthly",
+    "coverage": "Northern Hemisphere, 1966 to present",
+    "license": "Free; cite Robinson and Rutgers Global Snow Lab",
+    "url": "https://climate.rutgers.edu/snowcover/",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "bremen-sea-ice",
+    "name": "University of Bremen Sea Ice Concentration",
+    "institution": "University of Bremen (Institute of Environmental Physics)",
+    "category": "Climate & Environment",
+    "tags": [
+      "sea ice",
+      "Arctic",
+      "Antarctic",
+      "satellite",
+      "daily"
+    ],
+    "summary": "Daily high-resolution sea ice maps for both poles from microwave satellites.",
+    "contents": "Daily sea ice concentration from AMSR2 at 3.125 km and 6.25 km, earlier AMSR-E and SSMIS records, a 1 km MODIS-AMSR2 merged product, plus sea ice thickness and lead products, for the Arctic and Antarctic.",
+    "use_cases": [
+      "Track daily sea ice edges for shipping or field work",
+      "Study polar climate and ice-ocean interaction",
+      "Make maps of sea ice for teaching or news"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "GeoTIFF",
+        "NetCDF",
+        "HDF",
+        "PNG"
+      ]
+    },
+    "update_frequency": "Daily",
+    "coverage": "Arctic and Antarctic, 2002 to present (AMSR2 since 2012)",
+    "license": "Free; cite Spreen et al. (2008)",
+    "url": "https://seaice.uni-bremen.de/data-archive/",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "cdip-waves",
+    "name": "Coastal Data Information Program (CDIP)",
+    "institution": "University of California San Diego (Scripps Institution of Oceanography)",
+    "category": "Climate & Environment",
+    "tags": [
+      "ocean waves",
+      "buoys",
+      "coastal",
+      "real time",
+      "surfing"
+    ],
+    "summary": "Real-time and historical wave buoy data from US coasts and the Pacific.",
+    "contents": "Wave height, period, direction and full wave spectra, plus sea surface temperature, from about 70 directional wave buoys, along with wave model nowcasts and forecasts for California and archives going back decades.",
+    "use_cases": [
+      "Build a surf or marine conditions app",
+      "Design coastal structures and study beach erosion",
+      "Study storms and extreme waves"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "NetCDF",
+        "OPeNDAP",
+        "TXT"
+      ]
+    },
+    "update_frequency": "Every 30 minutes",
+    "coverage": "US coasts, Hawaii, Pacific islands; 1975 to present",
+    "license": "Free; credit CDIP and its funders (US Army Corps of Engineers, California State Parks)",
+    "url": "https://cdip.ucsd.edu",
+    "notes": "Served through THREDDS, so you can query by buoy and time without downloading full files.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "calcofi",
+    "name": "California Cooperative Oceanic Fisheries Investigations (CalCOFI)",
+    "institution": "University of California San Diego (Scripps) with NOAA Fisheries and California Department of Fish and Wildlife",
+    "category": "Climate & Environment",
+    "tags": [
+      "oceanography",
+      "fisheries",
+      "plankton",
+      "California Current",
+      "long-term"
+    ],
+    "summary": "One of the world's longest ocean time series, from quarterly cruises off California since 1949.",
+    "contents": "Bottle and CTD measurements of temperature, salinity, oxygen, nutrients and chlorophyll, plus fish eggs and larvae, zooplankton, marine mammal and seabird observations from a fixed grid of stations.",
+    "use_cases": [
+      "Study ocean warming, oxygen loss and acidification off California",
+      "Link ocean conditions to fish stocks like sardine and anchovy",
+      "Train ocean ecosystem models"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV"
+      ]
+    },
+    "update_frequency": "After each quarterly cruise (processed with some lag)",
+    "coverage": "Southern and Central California coast, 1949 to present",
+    "license": "Free; cite CalCOFI",
+    "url": "https://calcofi.org/data/oceanographic-data/bottle-database/",
+    "notes": "Also available through NOAA ERDDAP servers.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "hawaii-ocean-time-series",
+    "name": "Hawaii Ocean Time-series (HOT)",
+    "institution": "University of Hawaii at Manoa (School of Ocean and Earth Science and Technology)",
+    "category": "Climate & Environment",
+    "tags": [
+      "oceanography",
+      "ocean acidification",
+      "carbon",
+      "Pacific",
+      "long-term"
+    ],
+    "summary": "Near-monthly ocean measurements at Station ALOHA north of Oahu since 1988.",
+    "contents": "CTD profiles and bottle data for temperature, salinity, oxygen, nutrients, dissolved inorganic carbon, alkalinity and pH, plus primary production, particle flux and plankton, with the HOT-DOGS tool for extracting data.",
+    "use_cases": [
+      "Show ocean acidification with one of the classic pH time series",
+      "Study open-ocean carbon uptake and ecosystem change",
+      "Validate ocean models and satellite products"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "TXT",
+        "CSV"
+      ]
+    },
+    "update_frequency": "Ongoing (after each cruise)",
+    "coverage": "Station ALOHA, North Pacific, 1988 to present",
+    "license": "Free; acknowledge HOT and NSF",
+    "url": "https://hahana.soest.hawaii.edu/hot/",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "bats",
+    "name": "Bermuda Atlantic Time-series Study (BATS)",
+    "institution": "Arizona State University (Bermuda Institute of Ocean Sciences)",
+    "category": "Climate & Environment",
+    "tags": [
+      "oceanography",
+      "carbon",
+      "Atlantic",
+      "ocean acidification",
+      "long-term"
+    ],
+    "summary": "Monthly measurements in the Sargasso Sea since 1988, the Atlantic twin of HOT.",
+    "contents": "CTD profiles, bottle chemistry (nutrients, oxygen, dissolved inorganic carbon, alkalinity), primary production, sediment trap particle flux and pigments from cruises near Bermuda.",
+    "use_cases": [
+      "Track ocean warming, deoxygenation and acidification in the North Atlantic",
+      "Study the ocean carbon pump",
+      "Compare Atlantic and Pacific time series"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "TXT"
+      ]
+    },
+    "update_frequency": "Ongoing (after each cruise)",
+    "coverage": "Sargasso Sea near Bermuda, 1988 to present",
+    "license": "Free; acknowledge BATS and NSF",
+    "url": "https://bios.asu.edu/bats",
+    "notes": "BIOS became part of Arizona State University in 2021.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "uhslc-sea-level",
+    "name": "University of Hawaii Sea Level Center",
+    "institution": "University of Hawaii at Manoa",
+    "category": "Climate & Environment",
+    "tags": [
+      "sea level",
+      "tide gauges",
+      "oceans",
+      "global"
+    ],
+    "summary": "Global tide gauge sea level data from about 500 stations.",
+    "contents": "Hourly and daily sea level from tide gauges worldwide in two versions: fast delivery (within weeks) and quality-controlled research quality, plus station metadata, plots and tsunami and storm-surge records.",
+    "use_cases": [
+      "Measure local sea level rise for a coastal city",
+      "Study storm surges, El Niño and tsunamis",
+      "Compare tide gauges with satellite sea level"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "NetCDF",
+        "CSV",
+        "OPeNDAP"
+      ],
+      "api_docs": "https://uhslc.soest.hawaii.edu/erddap/"
+    },
+    "update_frequency": "Fast delivery monthly; research quality yearly",
+    "coverage": "About 500 stations worldwide, some from the 1800s",
+    "license": "Free; cite UHSLC",
+    "url": "https://uhslc.soest.hawaii.edu/datainfo/",
+    "notes": "Has its own ERDDAP server for querying by station and time.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "pacioos",
+    "name": "Pacific Islands Ocean Observing System (PacIOOS)",
+    "institution": "University of Hawaii at Manoa (SOEST)",
+    "category": "Climate & Environment",
+    "tags": [
+      "oceans",
+      "buoys",
+      "ocean models",
+      "Pacific islands",
+      "coastal"
+    ],
+    "summary": "Ocean observations and forecasts for Hawaii and the US-affiliated Pacific islands.",
+    "contents": "Wave buoys, nearshore water quality sensors, gliders, high-frequency radar currents, ocean and wave model forecasts (ROMS, WaveWatch III), satellite products and coastal hazard maps.",
+    "use_cases": [
+      "Check ocean conditions for boating, diving or surfing",
+      "Study coastal water quality and coral reef stress",
+      "Feed ocean forecasts into apps"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "NetCDF",
+        "CSV",
+        "JSON",
+        "OPeNDAP"
+      ],
+      "api_docs": "https://pae-paha.pacioos.hawaii.edu/erddap/"
+    },
+    "update_frequency": "Real time",
+    "coverage": "Hawaii, Guam, Micronesia, American Samoa and nearby Pacific",
+    "license": "Free; credit PacIOOS",
+    "url": "https://www.pacioos.hawaii.edu",
+    "notes": "Part of the US Integrated Ocean Observing System (IOOS).",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "soccom-bgc-floats",
+    "name": "SOCCOM and GO-BGC Biogeochemical Float Data",
+    "institution": "Princeton University (lead) with Scripps, MBARI and the University of Washington",
+    "category": "Climate & Environment",
+    "tags": [
+      "oceans",
+      "Argo floats",
+      "carbon",
+      "oxygen",
+      "Southern Ocean"
+    ],
+    "summary": "Robotic floats measuring ocean chemistry, especially in the remote Southern Ocean.",
+    "contents": "Profiles from 0 to 2,000 m of temperature, salinity, oxygen, nitrate, pH, chlorophyll and particle backscatter from biogeochemical Argo floats, plus derived carbon variables, released as regular snapshots.",
+    "use_cases": [
+      "Estimate how much CO2 the Southern Ocean absorbs",
+      "Study ocean oxygen loss and productivity",
+      "Train or check ocean biogeochemistry models"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "NetCDF",
+        "TXT (Ocean Data View)"
+      ]
+    },
+    "update_frequency": "Quarterly snapshots plus real-time data",
+    "coverage": "Southern Ocean from 2014; global (GO-BGC) from 2020",
+    "license": "Free; cite the snapshot DOI",
+    "url": "https://soccom.princeton.edu",
+    "notes": "Archived snapshots with DOIs are in the UC San Diego Library Digital Collections; real-time profiles also go to the Argo data centers.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "argo-rg-climatology",
+    "name": "Roemmich-Gilson Argo Climatology",
+    "institution": "University of California San Diego (Scripps Institution of Oceanography)",
+    "category": "Climate & Environment",
+    "tags": [
+      "oceans",
+      "Argo floats",
+      "ocean heat",
+      "temperature",
+      "salinity"
+    ],
+    "summary": "Monthly gridded maps of global ocean temperature and salinity to 2,000 m from Argo floats.",
+    "contents": "Monthly 1-degree global fields of temperature and salinity on 58 pressure levels from the surface to 2,000 m, plus the long-term mean, built from Argo float profiles, with monthly extensions added as new data arrive.",
+    "use_cases": [
+      "Calculate ocean heat content and its trend",
+      "Study El Niño and ocean variability below the surface",
+      "Get gridded ocean data without processing raw floats"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "NetCDF"
+      ]
+    },
+    "update_frequency": "Monthly",
+    "coverage": "Global ice-free oceans, 2004 to present",
+    "license": "Free; cite Roemmich and Gilson (2009)",
+    "url": "https://sio-argo.ucsd.edu/RG_Climatology.html",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "ooi",
+    "name": "Ocean Observatories Initiative (OOI)",
+    "institution": "Woods Hole Oceanographic Institution, Oregon State University and University of Washington (NSF program)",
+    "category": "Climate & Environment",
+    "tags": [
+      "oceans",
+      "sensors",
+      "cabled observatory",
+      "real time",
+      "API"
+    ],
+    "summary": "Data from 800+ ocean instruments on moorings, gliders and a seafloor cable in the Atlantic and Pacific.",
+    "contents": "Physical, chemical, biological and geological measurements (CTD, currents, oxygen, pH, pCO2, nutrients, fluorometers, hydrophones, seafloor cameras and seismometers) from the Pioneer, Endurance, Irminger, Station Papa and Regional Cabled arrays, with live video and sound from the seafloor.",
+    "use_cases": [
+      "Study coastal upwelling, hypoxia and marine heatwaves",
+      "Listen to whales or undersea volcanoes",
+      "Teach oceanography with live data"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None for Data Explorer; free account for the M2M API",
+      "formats": [
+        "NetCDF",
+        "CSV",
+        "JSON",
+        "ERDDAP"
+      ]
+    },
+    "update_frequency": "Real time and near real time",
+    "coverage": "US Northeast and Northwest coasts, Irminger Sea, Gulf of Alaska; 2014 to present",
+    "license": "Free; acknowledge OOI and NSF",
+    "url": "https://dataexplorer.oceanobservatories.org",
+    "notes": "Funded by NSF; its future budget is uncertain, so check status before building on it.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "hycom",
+    "name": "HYCOM Ocean Model Data",
+    "institution": "Florida State University (Center for Ocean-Atmospheric Prediction Studies) for the HYCOM Consortium",
+    "category": "Climate & Environment",
+    "tags": [
+      "ocean models",
+      "currents",
+      "forecasts",
+      "reanalysis",
+      "global"
+    ],
+    "summary": "Free global ocean analyses and forecasts of currents, temperature and salinity at about 8 km.",
+    "contents": "Daily and 3-hourly 3D fields of temperature, salinity, currents and sea surface height from the US Navy's global HYCOM-based systems (now ESPC-D-V02, formerly GOFS 3.1), plus long reanalyses and regional runs.",
+    "use_cases": [
+      "Plan routes or search areas using ocean currents",
+      "Study eddies, the Gulf Stream and coastal upwelling",
+      "Use as boundary conditions for regional ocean models"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "NetCDF",
+        "OPeNDAP"
+      ]
+    },
+    "update_frequency": "Daily",
+    "coverage": "Global oceans, 1994 to present plus forecasts",
+    "license": "Free; acknowledge HYCOM",
+    "url": "https://www.hycom.org/dataserver",
+    "notes": "GOFS 3.1 is being retired in favor of ESPC-D-V02; check which product the server currently updates.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "osu-ocean-productivity",
+    "name": "Ocean Productivity (Net Primary Production)",
+    "institution": "Oregon State University",
+    "category": "Climate & Environment",
+    "tags": [
+      "oceans",
+      "phytoplankton",
+      "primary production",
+      "satellite",
+      "carbon"
+    ],
+    "summary": "Global satellite estimates of how much carbon ocean plankton fix each month.",
+    "contents": "8-day and monthly global ocean net primary production from several models (VGPM, Eppley-VGPM, CbPM, CAFE), built from SeaWiFS, MODIS and VIIRS chlorophyll and sea surface temperature, plus the input fields.",
+    "use_cases": [
+      "Study the ocean carbon cycle and fisheries productivity",
+      "Track how phytoplankton respond to warming",
+      "Add productivity layers to marine ecology models"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "HDF",
+        "XYZ text"
+      ]
+    },
+    "update_frequency": "Monthly",
+    "coverage": "Global oceans, 1997 to present",
+    "license": "Free; cite the model paper you use",
+    "url": "https://sites.science.oregonstate.edu/ocean.productivity/",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "podaac",
+    "name": "PO.DAAC (NASA Physical Oceanography Data)",
+    "institution": "NASA Jet Propulsion Laboratory (managed by Caltech)",
+    "category": "Climate & Environment",
+    "tags": [
+      "oceans",
+      "sea surface temperature",
+      "sea level",
+      "salinity",
+      "satellite"
+    ],
+    "summary": "NASA's archive for satellite ocean data: temperature, sea level, salinity, winds and gravity.",
+    "contents": "Sea surface temperature (including the 1 km MUR and GHRSST products), sea surface height from Jason, Sentinel-6 and SWOT, salinity from SMAP and Aquarius, ocean winds, ocean currents and GRACE gravity-based ocean mass data.",
+    "use_cases": [
+      "Map marine heatwaves at 1 km",
+      "Study sea level and ocean currents with SWOT data",
+      "Train ML models on long satellite ocean records"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "Free NASA Earthdata login",
+      "formats": [
+        "NetCDF",
+        "HDF5"
+      ],
+      "api_docs": "https://podaac.github.io/tutorials/"
+    },
+    "update_frequency": "Daily (varies by dataset)",
+    "coverage": "Global oceans, 1980s to present",
+    "license": "Free; NASA data have no restrictions on use",
+    "url": "https://podaac.jpl.nasa.gov",
+    "notes": "JPL is a NASA center run by Caltech. Many datasets are also in the cloud on AWS.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "hydroshare",
+    "name": "HydroShare",
+    "institution": "CUAHSI (Consortium of Universities for the Advancement of Hydrologic Science)",
+    "category": "Climate & Environment",
+    "tags": [
+      "hydrology",
+      "water",
+      "repository",
+      "models",
+      "API"
+    ],
+    "summary": "A shared repository for water data and models from the US hydrology research community.",
+    "contents": "Thousands of public datasets, model instances, time series, geographic data and notebooks on streamflow, groundwater, snow, water quality and watersheds, each with metadata and a DOI on publication.",
+    "use_cases": [
+      "Find watershed or streamflow datasets from published research",
+      "Share and reproduce hydrologic model runs",
+      "Script data access with the Python client"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None to download public resources; free account to upload",
+      "formats": [
+        "CSV",
+        "NetCDF",
+        "Shapefile",
+        "Varies"
+      ],
+      "api_docs": "https://hydroshare.github.io/hsclient/"
+    },
+    "update_frequency": "Continuous (new uploads)",
+    "coverage": "Mostly US, some global",
+    "license": "Free; license set per resource (often CC BY)",
+    "url": "https://www.hydroshare.org",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "earthscope",
+    "name": "EarthScope Consortium Data Services (formerly IRIS and UNAVCO)",
+    "institution": "EarthScope Consortium (100+ member universities)",
+    "category": "Climate & Environment",
+    "tags": [
+      "earthquakes",
+      "seismology",
+      "GPS",
+      "geodesy",
+      "API"
+    ],
+    "summary": "The main US source of seismic waveforms and GPS data, with standard web APIs.",
+    "contents": "Seismic waveforms and station metadata from thousands of stations worldwide, earthquake event catalogs, GNSS station positions and time series, borehole strainmeter data and InSAR products, through FDSN web services and other APIs.",
+    "use_cases": [
+      "Download seismograms for any earthquake with ObsPy",
+      "Measure ground motion from tectonics or volcanoes with GPS",
+      "Teach seismology with real data"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None for seismic web services; free account for some GNSS downloads",
+      "formats": [
+        "miniSEED",
+        "StationXML",
+        "QuakeML",
+        "CSV",
+        "RINEX"
+      ],
+      "api_docs": "https://service.earthscope.org"
+    },
+    "update_frequency": "Real time",
+    "coverage": "Global, 1970s to present",
+    "license": "Free; most data open, cite network DOIs",
+    "url": "https://www.earthscope.org/data/",
+    "notes": "IRIS and UNAVCO merged into EarthScope in 2023. Some services are moving to service.earthscope.org.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "global-cmt",
+    "name": "Global CMT Catalog",
+    "institution": "Columbia University (Lamont-Doherty Earth Observatory)",
+    "category": "Climate & Environment",
+    "tags": [
+      "earthquakes",
+      "seismology",
+      "moment tensors",
+      "catalog"
+    ],
+    "summary": "The standard catalog of earthquake source mechanisms since 1976.",
+    "contents": "Centroid moment tensor solutions (location, depth, magnitude, fault orientation and slip) for tens of thousands of earthquakes of about magnitude 5 and larger worldwide, with quick solutions for new large events.",
+    "use_cases": [
+      "Map fault types and tectonic stress",
+      "Make beach ball maps of earthquake mechanisms",
+      "Build earthquake hazard or ML datasets"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "NDK text",
+        "HTML"
+      ]
+    },
+    "update_frequency": "Monthly, with quick solutions within hours",
+    "coverage": "Global, 1976 to present",
+    "license": "Free; cite Dziewonski et al. (1981) and Ekstrom et al. (2012)",
+    "url": "https://www.globalcmt.org",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "unr-ngl-gps",
+    "name": "Nevada Geodetic Laboratory GPS Time Series",
+    "institution": "University of Nevada, Reno",
+    "category": "Climate & Environment",
+    "tags": [
+      "GPS",
+      "geodesy",
+      "tectonics",
+      "ground motion",
+      "global"
+    ],
+    "summary": "Ready-made position time series for over 20,000 GPS stations worldwide.",
+    "contents": "Daily and 5-minute positions (east, north, up) for GPS and GNSS stations worldwide, processed consistently, plus station velocities, plots, tropospheric delay and steps from earthquakes and equipment changes.",
+    "use_cases": [
+      "Measure plate motion, land subsidence or uplift",
+      "Track ground deformation after earthquakes",
+      "Study water loading and drought from GPS"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "TXT (tenv3)"
+      ]
+    },
+    "update_frequency": "Weekly",
+    "coverage": "Global, 1990s to present",
+    "license": "Free; cite Blewitt et al. (2018)",
+    "url": "https://geodesy.unr.edu",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "macrostrat",
+    "name": "Macrostrat",
+    "institution": "University of Wisconsin-Madison",
+    "category": "Climate & Environment",
+    "tags": [
+      "geology",
+      "geologic maps",
+      "stratigraphy",
+      "rocks",
+      "API"
+    ],
+    "summary": "A free API for geologic maps and rock layers worldwide.",
+    "contents": "A merged geologic map built from 200+ source maps at several scales, plus stratigraphic columns, rock units, lithologies, ages and fossils for North America and beyond, available as JSON, GeoJSON and map tiles.",
+    "use_cases": [
+      "Show the rock type under any point in an app",
+      "Study the history of sedimentation and Earth's surface",
+      "Combine geology with fossil (Paleobiology Database) data"
+    ],
+    "access": {
+      "type": "API",
+      "auth": "None",
+      "formats": [
+        "JSON",
+        "GeoJSON",
+        "CSV",
+        "Vector tiles"
+      ],
+      "api_docs": "https://macrostrat.org/api/v2"
+    },
+    "update_frequency": "Continuous",
+    "coverage": "Global geologic maps; detailed columns for North America",
+    "license": "Free with attribution; source maps keep their own terms",
+    "url": "https://macrostrat.org",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "earthchem",
+    "name": "EarthChem",
+    "institution": "Columbia University (Lamont-Doherty Earth Observatory)",
+    "category": "Climate & Environment",
+    "tags": [
+      "geochemistry",
+      "rocks",
+      "minerals",
+      "volcanoes",
+      "repository"
+    ],
+    "summary": "Searchable geochemistry data for rocks, minerals and sediments from published studies.",
+    "contents": "Major and trace element, isotope and age data for igneous, metamorphic and sedimentary samples, including the PetDB database of ocean floor rocks, the EarthChem Portal that searches several databases at once, and the EarthChem Library repository.",
+    "use_cases": [
+      "Compare the chemistry of volcanic rocks across the world",
+      "Build geochemical datasets for ML or mineral exploration research",
+      "Find data behind published geology papers"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "Excel"
+      ]
+    },
+    "update_frequency": "Continuous",
+    "coverage": "Global",
+    "license": "Free; most datasets CC BY 4.0",
+    "url": "https://www.earthchem.org",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "lbnl-tracking-the-sun",
+    "name": "Tracking the Sun (Distributed Solar Data)",
+    "institution": "Lawrence Berkeley National Laboratory (managed by the University of California)",
+    "category": "Climate & Environment",
+    "tags": [
+      "solar",
+      "energy",
+      "prices",
+      "installations",
+      "US"
+    ],
+    "summary": "Project-level data on millions of US rooftop and small solar installations.",
+    "contents": "Installed price, system size, module and inverter type, installer, customer segment, battery pairing, location (ZIP code) and install date for most US residential and small commercial solar systems.",
+    "use_cases": [
+      "Analyze how solar prices have fallen over time and by state",
+      "Study installer market share or equipment trends",
+      "Size the solar market for a business plan"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "Parquet"
+      ]
+    },
+    "update_frequency": "Yearly",
+    "coverage": "US, 1998 to the latest full year",
+    "license": "Free; cite Berkeley Lab",
+    "url": "https://emp.lbl.gov/tracking-the-sun",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "lbnl-queued-up",
+    "name": "Queued Up (Interconnection Queue Data)",
+    "institution": "Lawrence Berkeley National Laboratory (managed by the University of California)",
+    "category": "Climate & Environment",
+    "tags": [
+      "energy",
+      "power grid",
+      "renewables",
+      "batteries",
+      "US"
+    ],
+    "summary": "Every power plant and battery project waiting to connect to the US grid.",
+    "contents": "Project-level data from all major US grid operators and many utilities: technology (solar, wind, storage, gas), capacity, location, request date, status, withdrawal and completion, plus summary workbooks and the annual Queued Up report.",
+    "use_cases": [
+      "Forecast where new solar, wind and storage are coming",
+      "Study interconnection delays and completion rates",
+      "Size energy markets by region for investment research"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel"
+      ]
+    },
+    "update_frequency": "Yearly",
+    "coverage": "US, projects through the end of the prior year",
+    "license": "Free; cite Berkeley Lab",
+    "url": "https://emp.lbl.gov/queues",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "global-wind-atlas",
+    "name": "Global Wind Atlas",
+    "institution": "Technical University of Denmark (DTU Wind and Energy Systems) with the World Bank",
+    "category": "Climate & Environment",
+    "tags": [
+      "wind energy",
+      "renewables",
+      "wind speed",
+      "global",
+      "GIS"
+    ],
+    "summary": "High-resolution global wind resource maps for wind farm siting.",
+    "contents": "Mean wind speed, power density, air density and capacity factors at heights from 10 to 200 m on a 250 m grid worldwide, plus generalized wind climate files. Version 4 came out in 2025.",
+    "use_cases": [
+      "Screen sites for wind projects",
+      "Estimate country wind potential for energy planning",
+      "Add wind layers to GIS analysis"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "GeoTIFF",
+        "CSV"
+      ]
+    },
+    "update_frequency": "Occasional new versions",
+    "coverage": "Global land and coastal waters",
+    "license": "Free; CC BY 4.0",
+    "url": "https://globalwindatlas.info",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "renewables-ninja",
+    "name": "Renewables.ninja",
+    "institution": "TU Delft and Imperial College London",
+    "category": "Climate & Environment",
+    "tags": [
+      "solar",
+      "wind energy",
+      "simulation",
+      "hourly",
+      "API"
+    ],
+    "summary": "Simulate hourly solar and wind power output for any location on Earth.",
+    "contents": "Hourly simulated output for solar PV and wind turbines anywhere, based on decades of weather reanalysis, plus ready-made country and regional time series of solar and wind capacity factors, heating and cooling demand.",
+    "use_cases": [
+      "Estimate how much a solar panel or wind turbine would produce in a given place",
+      "Build energy system models with realistic hourly renewables",
+      "Compare renewable resources across countries"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "Free account for the API",
+      "formats": [
+        "CSV",
+        "JSON"
+      ],
+      "api_docs": "https://www.renewables.ninja/documentation/api"
+    },
+    "update_frequency": "Occasional updates",
+    "coverage": "Global, 1980 to recent years",
+    "license": "Free; CC BY-NC 4.0 (contact for commercial use)",
+    "url": "https://www.renewables.ninja",
+    "notes": "The API has rate limits per account.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "opentopography",
+    "name": "OpenTopography",
+    "institution": "University of California San Diego (San Diego Supercomputer Center) with Arizona State University and EarthScope",
+    "category": "Maps & Geography",
+    "tags": [
+      "lidar",
+      "elevation",
+      "DEM",
+      "topography",
+      "API"
+    ],
+    "summary": "Free high-resolution lidar and global elevation data, with an API.",
+    "contents": "Lidar point clouds and high-resolution terrain models from research, USGS 3DEP and NOAA, plus global elevation models (SRTM, Copernicus, ALOS, NASADEM) and on-demand processing such as hillshades and DEM generation.",
+    "use_cases": [
+      "Map faults, landslides or river channels in detail",
+      "Get elevation data for a GIS or 3D project",
+      "Script DEM downloads for any area via API"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "Free API key for global datasets",
+      "formats": [
+        "LAZ",
+        "GeoTIFF"
+      ],
+      "api_docs": "https://portal.opentopography.org/apidocs/"
+    },
+    "update_frequency": "Continuous (new datasets)",
+    "coverage": "Global DEMs; high-resolution lidar mostly US",
+    "license": "Free for academic and non-commercial use (heavy users may need OT+)",
+    "url": "https://opentopography.org",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "pgc-arcticdem-rema",
+    "name": "ArcticDEM, REMA and EarthDEM",
+    "institution": "University of Minnesota (Polar Geospatial Center)",
+    "category": "Maps & Geography",
+    "tags": [
+      "elevation",
+      "DEM",
+      "Arctic",
+      "Antarctica",
+      "satellite"
+    ],
+    "summary": "2-meter elevation models for the whole Arctic and Antarctica.",
+    "contents": "High-resolution digital elevation models made from commercial stereo satellite imagery: ArcticDEM (land above 60 degrees north), REMA (Antarctica) and EarthDEM (other regions), as repeat strips over time and as seamless mosaics.",
+    "use_cases": [
+      "Measure glacier and ice sheet change",
+      "Map permafrost thaw, landslides or coastal erosion",
+      "Build polar basemaps"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "GeoTIFF (COG)"
+      ]
+    },
+    "update_frequency": "New releases periodically",
+    "coverage": "Arctic, Antarctica and selected global areas",
+    "license": "Free; credit PGC, NSF and the imagery provider",
+    "url": "https://www.pgc.umn.edu/data/",
+    "notes": "Also served through a STAC catalog on AWS and through OpenTopography.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "gmrt",
+    "name": "Global Multi-Resolution Topography (GMRT)",
+    "institution": "Columbia University (Lamont-Doherty Earth Observatory)",
+    "category": "Maps & Geography",
+    "tags": [
+      "bathymetry",
+      "seafloor",
+      "elevation",
+      "oceans",
+      "API"
+    ],
+    "summary": "Seafloor and land elevation that merges high-resolution ship sonar with global data.",
+    "contents": "A global elevation grid that blends ship-based multibeam sonar (down to about 100 m resolution) with GEBCO and land elevation, plus a map tool, image service and grid service.",
+    "use_cases": [
+      "Make detailed seafloor maps",
+      "Get bathymetry for ocean models or cable planning",
+      "Teach plate tectonics with real seafloor shapes"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "GeoTIFF",
+        "NetCDF",
+        "ESRI ASCII",
+        "PNG"
+      ],
+      "api_docs": "https://www.gmrt.org/services/"
+    },
+    "update_frequency": "About twice a year",
+    "coverage": "Global, with high-resolution coverage where ships have surveyed",
+    "license": "Free; CC BY 4.0",
+    "url": "https://www.gmrt.org",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "hydroatlas",
+    "name": "HydroSHEDS, HydroATLAS and HydroLAKES",
+    "institution": "McGill University (with WWF)",
+    "category": "Maps & Geography",
+    "tags": [
+      "rivers",
+      "lakes",
+      "watersheds",
+      "hydrology",
+      "global"
+    ],
+    "summary": "Global maps of every river, lake and watershed, with dozens of attributes each.",
+    "contents": "Vector river networks (8.5 million reaches), lake polygons (1.4 million lakes) and nested watershed boundaries, each linked to 50+ attributes on hydrology, climate, land cover, soils, population and human impacts.",
+    "use_cases": [
+      "Map river networks for a country or basin",
+      "Study human pressure on freshwater ecosystems",
+      "Add watershed attributes to environmental models"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Shapefile",
+        "File geodatabase",
+        "GeoTIFF"
+      ]
+    },
+    "update_frequency": "Occasional new versions",
+    "coverage": "Global",
+    "license": "Free; CC BY 4.0",
+    "url": "https://www.hydrosheds.org",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "merit-hydro",
+    "name": "MERIT Hydro",
+    "institution": "University of Tokyo (Yamazaki Lab, Institute of Industrial Science)",
+    "category": "Maps & Geography",
+    "tags": [
+      "rivers",
+      "elevation",
+      "hydrology",
+      "flow direction",
+      "global"
+    ],
+    "summary": "Global 90 m flow direction and river maps used in flood and hydrology models.",
+    "contents": "Flow direction, flow accumulation, adjusted elevation, river width and height above nearest drainage at 3 arc-seconds (about 90 m) worldwide, built from the MERIT DEM and water body maps.",
+    "use_cases": [
+      "Delineate watersheds anywhere",
+      "Build flood or river models",
+      "Map river widths and floodplains"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free registration (password by email)",
+      "formats": [
+        "GeoTIFF"
+      ]
+    },
+    "update_frequency": "Static (occasional updates)",
+    "coverage": "Global land, 90 S to 85 N",
+    "license": "Free; dual CC BY-NC 4.0 or ODbL 1.0",
+    "url": "http://hydro.iis.u-tokyo.ac.jp/~yamadai/MERIT_Hydro/",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "geoboundaries",
+    "name": "geoBoundaries",
+    "institution": "William & Mary (geoLab)",
+    "category": "Maps & Geography",
+    "tags": [
+      "boundaries",
+      "administrative areas",
+      "GIS",
+      "open data",
+      "API"
+    ],
+    "summary": "Open, freely licensed boundaries for every country's states, districts and more.",
+    "contents": "Administrative boundaries for 200+ countries from national level down to ADM5 where available, with simplified versions, a global composite (CGAZ) and source and license metadata for each file.",
+    "use_cases": [
+      "Make choropleth maps by state, province or district",
+      "Join survey or aid data to administrative areas",
+      "Use boundaries with a license that allows commercial use"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "TopoJSON"
+      ],
+      "api_docs": "https://www.geoboundaries.org/api.html"
+    },
+    "update_frequency": "Several releases a year",
+    "coverage": "Global",
+    "license": "Free; gbOpen release CC BY 4.0 (other releases vary)",
+    "url": "https://www.geoboundaries.org",
+    "notes": "An openly licensed alternative to GADM (already in this catalog), which limits commercial use.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "mapping-inequality",
+    "name": "Mapping Inequality (Redlining Maps)",
+    "institution": "University of Richmond (Digital Scholarship Lab) with Virginia Tech, University of Maryland and Johns Hopkins",
+    "category": "Maps & Geography",
+    "tags": [
+      "redlining",
+      "history",
+      "housing",
+      "cities",
+      "US"
+    ],
+    "summary": "Digitized 1930s federal redlining maps for 200+ US cities.",
+    "contents": "Georeferenced Home Owners' Loan Corporation (HOLC) maps with neighborhood polygons, their A to D grades and the original area description texts, plus scanned map images.",
+    "use_cases": [
+      "Study how redlining relates to today's health, wealth or heat",
+      "Join historical grades to census tracts",
+      "Teach the history of housing discrimination"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "GeoTIFF"
+      ]
+    },
+    "update_frequency": "Occasional updates",
+    "coverage": "About 200+ US cities, 1935 to 1940",
+    "license": "Free; CC BY-NC-SA 4.0",
+    "url": "https://dsl.richmond.edu/panorama/redlining/data",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "pcl-map-collection",
+    "name": "Perry-Castañeda Library Map Collection",
+    "institution": "University of Texas at Austin (UT Libraries)",
+    "category": "Maps & Geography",
+    "tags": [
+      "maps",
+      "historical maps",
+      "scans",
+      "countries",
+      "cities"
+    ],
+    "summary": "Thousands of free scanned maps of every country, US states and historical periods.",
+    "contents": "Scanned current and historical maps including CIA country and regional maps, city plans, historical atlases, US topographic and county maps, and war and exploration maps.",
+    "use_cases": [
+      "Find a public-domain map for a report, class or article",
+      "Trace historical borders and city growth",
+      "Georeference old maps for GIS projects"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "JPG",
+        "PDF"
+      ]
+    },
+    "update_frequency": "Irregular",
+    "coverage": "Worldwide, many periods",
+    "license": "Most maps public domain; check each map's credit line",
+    "url": "https://maps.lib.utexas.edu/maps/",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "jpl-horizons",
+    "name": "JPL Horizons",
+    "institution": "NASA Jet Propulsion Laboratory (managed by Caltech)",
+    "category": "Space & Astronomy",
+    "tags": [
+      "ephemerides",
+      "planets",
+      "asteroids",
+      "spacecraft",
+      "API"
+    ],
+    "summary": "Precise positions of planets, moons, asteroids, comets and spacecraft at any time.",
+    "contents": "Ephemerides for over a million solar system objects and many spacecraft: positions, velocities, rise and set times, distances, brightness and observing geometry for any place on Earth or in space.",
+    "use_cases": [
+      "Find where a planet, comet or spacecraft is for observing or an app",
+      "Plan telescope observations",
+      "Compute orbits for teaching or games"
+    ],
+    "access": {
+      "type": "API",
+      "auth": "None",
+      "formats": [
+        "JSON",
+        "Text"
+      ],
+      "api_docs": "https://ssd-api.jpl.nasa.gov/doc/horizons.html"
+    },
+    "update_frequency": "Continuous",
+    "coverage": "Solar system, thousands of years past and future",
+    "license": "Free; NASA data have no restrictions on use",
+    "url": "https://ssd.jpl.nasa.gov/horizons/",
+    "notes": "The astroquery Python package has a Horizons module.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "jpl-ssd-apis",
+    "name": "JPL Small-Body Database and CNEOS APIs",
+    "institution": "NASA Jet Propulsion Laboratory (managed by Caltech)",
+    "category": "Space & Astronomy",
+    "tags": [
+      "asteroids",
+      "comets",
+      "near-Earth objects",
+      "impacts",
+      "API"
+    ],
+    "summary": "Free APIs for asteroid orbits, close approaches, fireballs and impact risk.",
+    "contents": "The Small-Body Database (orbits and physical data for over a million asteroids and comets), close approach data, fireball events detected by US government sensors, Sentry impact risk monitoring, Scout for new objects, and mission design tools.",
+    "use_cases": [
+      "Build an 'asteroids passing Earth this week' app",
+      "Study the size and orbit distribution of asteroids",
+      "Analyze fireball and meteor events"
+    ],
+    "access": {
+      "type": "API",
+      "auth": "None",
+      "formats": [
+        "JSON"
+      ],
+      "api_docs": "https://ssd-api.jpl.nasa.gov"
+    },
+    "update_frequency": "Daily",
+    "coverage": "Solar system small bodies; fireballs 1988 to present",
+    "license": "Free; NASA data have no restrictions on use",
+    "url": "https://ssd-api.jpl.nasa.gov",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "chandra-data-archive",
+    "name": "Chandra Data Archive and Source Catalog",
+    "institution": "Smithsonian Astrophysical Observatory (part of the Harvard-Smithsonian Center for Astrophysics)",
+    "category": "Space & Astronomy",
+    "tags": [
+      "X-ray astronomy",
+      "telescope",
+      "black holes",
+      "catalog"
+    ],
+    "summary": "Every public observation from NASA's Chandra X-ray Observatory, plus a catalog of X-ray sources.",
+    "contents": "Event files, images, spectra and calibration data for all public Chandra observations since 1999, and the Chandra Source Catalog with properties of over 400,000 X-ray sources.",
+    "use_cases": [
+      "Study black holes, supernova remnants and galaxy clusters",
+      "Cross-match X-ray sources with optical or infrared catalogs",
+      "Make X-ray images for outreach"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "FITS"
+      ]
+    },
+    "update_frequency": "Continuous (data become public after the proprietary period)",
+    "coverage": "All sky, 1999 to present",
+    "license": "Free; acknowledge the Chandra X-ray Center",
+    "url": "https://cxc.harvard.edu/cda/",
+    "notes": "Same CfA partnership as the ADS and Minor Planet Center entries in this catalog.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "desi",
+    "name": "DESI Public Data Releases",
+    "institution": "Lawrence Berkeley National Laboratory (managed by the University of California) for the DESI collaboration",
+    "category": "Space & Astronomy",
+    "tags": [
+      "cosmology",
+      "galaxies",
+      "spectra",
+      "redshifts",
+      "dark energy"
+    ],
+    "summary": "The largest 3D map of the universe: spectra and redshifts for millions of galaxies and quasars.",
+    "contents": "Data Release 1 contains spectra, redshifts and catalogs for about 18 million galaxies, quasars and stars from the Dark Energy Spectroscopic Instrument, plus value-added catalogs and the earlier Legacy Imaging Surveys.",
+    "use_cases": [
+      "Study the large-scale structure of the universe and dark energy",
+      "Train ML models on galaxy spectra",
+      "Find quasars or unusual stars"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "FITS",
+        "HDF5"
+      ],
+      "api_docs": "https://data.desi.lbl.gov/doc/access/"
+    },
+    "update_frequency": "Periodic releases (DR1 in 2025)",
+    "coverage": "About 14,000 square degrees of sky",
+    "license": "Free; cite the DESI DR1 paper",
+    "url": "https://data.desi.lbl.gov/doc/releases/",
+    "notes": "Also accessible through NOIRLab's Astro Data Lab and SPARCL services.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "gwosc",
+    "name": "Gravitational Wave Open Science Center (GWOSC)",
+    "institution": "LIGO Laboratory (Caltech and MIT) with Virgo and KAGRA",
+    "category": "Space & Astronomy",
+    "tags": [
+      "gravitational waves",
+      "black holes",
+      "neutron stars",
+      "LIGO",
+      "API"
+    ],
+    "summary": "Open data from LIGO, Virgo and KAGRA, including every detected gravitational wave event.",
+    "contents": "Strain data from the detectors, event catalogs (GWTC releases up to GWTC-4.0) with masses, distances and sky locations of black hole and neutron star mergers, data quality information, and tutorials.",
+    "use_cases": [
+      "Analyze a black hole merger signal yourself",
+      "Study the population of black holes",
+      "Teach signal processing with real detector data"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "HDF5",
+        "GWF",
+        "JSON"
+      ],
+      "api_docs": "https://gwosc.org/apidocs/"
+    },
+    "update_frequency": "With each observing run release",
+    "coverage": "2015 to present",
+    "license": "Free; CC BY 4.0",
+    "url": "https://gwosc.org",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "icecube-open-data",
+    "name": "IceCube Neutrino Observatory Data Releases",
+    "institution": "University of Wisconsin-Madison (Wisconsin IceCube Particle Astrophysics Center)",
+    "category": "Space & Astronomy",
+    "tags": [
+      "neutrinos",
+      "particle astrophysics",
+      "Antarctica",
+      "catalog"
+    ],
+    "summary": "Public neutrino event data from the detector buried in the South Pole ice.",
+    "contents": "Event lists for neutrino source searches (including the 14-year IceTracks DR2 release), the IceCat catalog of alert tracks, effective areas and detector responses, plus other releases tied to papers.",
+    "use_cases": [
+      "Search for neutrino sources in the sky",
+      "Cross-match neutrinos with gamma-ray or optical transients",
+      "Learn particle astrophysics with real data"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "TXT",
+        "FITS",
+        "HDF5"
+      ]
+    },
+    "update_frequency": "Periodic releases",
+    "coverage": "Whole sky, 2008 to recent years",
+    "license": "Free; cite the release paper",
+    "url": "https://icecube.wisc.edu/science/data/",
+    "notes": "Real-time alerts are sent through NASA's GCN.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "kyoto-wdc-geomagnetism",
+    "name": "World Data Center for Geomagnetism, Kyoto",
+    "institution": "Kyoto University (Data Analysis Center for Geomagnetism and Space Magnetism)",
+    "category": "Space & Astronomy",
+    "tags": [
+      "space weather",
+      "geomagnetic storms",
+      "Dst index",
+      "magnetosphere"
+    ],
+    "summary": "The official home of the Dst and AE geomagnetic indices used to measure space weather.",
+    "contents": "Hourly Dst, minute AE (AU, AL, AO), SYM-H and ASY indices in real-time, provisional and final versions, plus geomagnetic observatory data and storm plots.",
+    "use_cases": [
+      "Measure the strength of geomagnetic storms",
+      "Study links between solar activity and power grid or satellite problems",
+      "Build space weather forecasting models"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "TXT (WDC and IAGA-2002 formats)"
+      ]
+    },
+    "update_frequency": "Real time to yearly (depending on version)",
+    "coverage": "Global indices; Dst 1957 to present",
+    "license": "Free for research; cite the index and WDC Kyoto",
+    "url": "https://wdc.kugi.kyoto-u.ac.jp/wdc/Sec3.html",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "supermag",
+    "name": "SuperMAG",
+    "institution": "Johns Hopkins University (Applied Physics Laboratory)",
+    "category": "Space & Astronomy",
+    "tags": [
+      "space weather",
+      "magnetometers",
+      "aurora",
+      "geomagnetic storms",
+      "API"
+    ],
+    "summary": "Ground magnetometer data from 300+ stations worldwide, processed the same way.",
+    "contents": "1-minute (and some 1-second) magnetic field data from about 300 ground stations, plus SuperMAG indices (SME auroral electrojet, SMR ring current), polar plots and movies.",
+    "use_cases": [
+      "Study geomagnetic storms and auroras",
+      "Estimate risk to power grids from induced currents",
+      "Train ML models for space weather"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "Free username for the API",
+      "formats": [
+        "CSV",
+        "NetCDF",
+        "ASCII"
+      ],
+      "api_docs": "https://supermag.jhuapl.edu/mag/?tab=api"
+    },
+    "update_frequency": "Near real time and reprocessed",
+    "coverage": "Global, 1970s to present",
+    "license": "Free; follow the SuperMAG rules of the road and acknowledge station providers",
+    "url": "https://supermag.jhuapl.edu",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "oulu-neutron-monitor",
+    "name": "Oulu Cosmic Ray Station",
+    "institution": "University of Oulu (Sodankylä Geophysical Observatory)",
+    "category": "Space & Astronomy",
+    "tags": [
+      "cosmic rays",
+      "space weather",
+      "solar activity",
+      "neutron monitor"
+    ],
+    "summary": "One of the longest continuous cosmic ray records, from northern Finland since 1964.",
+    "contents": "Neutron monitor count rates at 1-minute, hourly, daily and monthly resolution, corrected for pressure, plus the Ground Level Enhancement (GLE) database of solar particle events.",
+    "use_cases": [
+      "Track the 11-year solar cycle in cosmic rays",
+      "Study solar energetic particle events",
+      "Estimate radiation for aviation or climate research"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "TXT"
+      ]
+    },
+    "update_frequency": "Real time",
+    "coverage": "1964 to present",
+    "license": "Free; cite the Oulu station",
+    "url": "https://cosmicrays.oulu.fi",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "stanford-jsoc",
+    "name": "Joint Science Operations Center (SDO HMI and AIA)",
+    "institution": "Stanford University with Lockheed Martin Solar and Astrophysics Lab",
+    "category": "Space & Astronomy",
+    "tags": [
+      "Sun",
+      "solar physics",
+      "space weather",
+      "images",
+      "magnetograms"
+    ],
+    "summary": "The full data archive of NASA's Solar Dynamics Observatory, the Sun watched every few seconds.",
+    "contents": "Full-disk solar images in many ultraviolet wavelengths (AIA), magnetograms, Dopplergrams and continuum images (HMI), and derived products like SHARP active region parameters used for flare prediction.",
+    "use_cases": [
+      "Predict solar flares with machine learning",
+      "Study sunspots and solar magnetic fields",
+      "Make solar images and movies"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "Email registration for exports",
+      "formats": [
+        "FITS",
+        "JPG",
+        "MP4"
+      ],
+      "api_docs": "https://docs.sunpy.org/projects/drms/"
+    },
+    "update_frequency": "Near real time",
+    "coverage": "2010 to present",
+    "license": "Free; NASA data have no restrictions on use",
+    "url": "http://jsoc.stanford.edu",
+    "notes": "The Python drms and SunPy packages query JSOC directly.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "dasch",
+    "name": "DASCH (Digital Access to a Sky Century at Harvard)",
+    "institution": "Harvard University (Harvard College Observatory and Center for Astrophysics)",
+    "category": "Space & Astronomy",
+    "tags": [
+      "historical astronomy",
+      "light curves",
+      "photographic plates",
+      "variable stars"
+    ],
+    "summary": "A century of the sky from Harvard's glass photographic plates, digitized.",
+    "contents": "Scans and calibrated photometry from Harvard's collection of hundreds of thousands of glass plates taken from the 1880s to 1990s, giving 100-year brightness histories (light curves) for millions of stars and other objects, plus plate images and mosaics.",
+    "use_cases": [
+      "Look for long-term changes in stars, such as dimming or outbursts",
+      "Study variable stars and historical novae",
+      "Teach the history of astronomy with real plates"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "FITS"
+      ],
+      "api_docs": "https://dasch.cfa.harvard.edu/dr7/data-products/"
+    },
+    "update_frequency": "No longer updated (final release DR7, 2025)",
+    "coverage": "Whole sky, about 1885 to 1992",
+    "license": "Free; cite DASCH",
+    "url": "https://dasch.cfa.harvard.edu/dr7/",
+    "notes": "DR7 is the project's final data release. Access is through the daschlab Python package and web tools.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "pds-geosciences",
+    "name": "PDS Geosciences Node and Orbital Data Explorer",
+    "institution": "Washington University in St. Louis",
+    "category": "Space & Astronomy",
+    "tags": [
+      "Mars",
+      "Moon",
+      "planetary science",
+      "rovers",
+      "NASA"
+    ],
+    "summary": "NASA's archive for planetary surface data from Mars, the Moon, Mercury and Venus.",
+    "contents": "Data from Mars rovers and landers (Curiosity, Perseverance, InSight), orbiters (MRO, Mars Odyssey, LRO, MESSENGER) and older missions: spectra, gravity, topography, radar and imagery, searchable by location through the Orbital Data Explorer and the Analyst's Notebook.",
+    "use_cases": [
+      "Pull rover or orbiter data for a Mars research project",
+      "Map lunar or Martian minerals and topography",
+      "Build planetary science teaching material"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "PDS formats",
+        "IMG",
+        "CSV",
+        "GeoTIFF"
+      ],
+      "api_docs": "https://oderest.rsl.wustl.edu"
+    },
+    "update_frequency": "As missions deliver data",
+    "coverage": "Mars, Moon, Mercury, Venus and other bodies",
+    "license": "Free; NASA data have no restrictions on use",
+    "url": "https://pds-geosciences.wustl.edu",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "hirise",
+    "name": "HiRISE Mars Images",
+    "institution": "University of Arizona (Lunar and Planetary Laboratory)",
+    "category": "Space & Astronomy",
+    "tags": [
+      "Mars",
+      "images",
+      "planetary science",
+      "elevation"
+    ],
+    "summary": "The sharpest images of Mars from orbit, with detail down to about 25 cm per pixel.",
+    "contents": "Over 80,000 high-resolution color and black-and-white images from the Mars Reconnaissance Orbiter's HiRISE camera, plus stereo digital terrain models and anaglyphs.",
+    "use_cases": [
+      "Study Martian landforms, dunes and seasonal changes",
+      "Make 3D terrain models of Mars",
+      "Train image models or use striking images for outreach"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "JP2",
+        "JPG",
+        "IMG (PDS)"
+      ]
+    },
+    "update_frequency": "Ongoing",
+    "coverage": "Mars, 2006 to present",
+    "license": "Free; NASA/JPL/University of Arizona credit",
+    "url": "https://www.uahirise.org",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "lroc",
+    "name": "Lunar Reconnaissance Orbiter Camera (LROC)",
+    "institution": "Arizona State University",
+    "category": "Space & Astronomy",
+    "tags": [
+      "Moon",
+      "images",
+      "planetary science",
+      "elevation"
+    ],
+    "summary": "Detailed images and maps of the Moon from NASA's Lunar Reconnaissance Orbiter.",
+    "contents": "Narrow Angle Camera images down to about 0.5 m per pixel, Wide Angle Camera global mosaics, digital terrain models, and the QuickMap interactive map, including landing site imagery.",
+    "use_cases": [
+      "Plan or study lunar landing sites",
+      "Map lunar craters and topography",
+      "Make Moon maps for teaching"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "PDS IMG",
+        "GeoTIFF",
+        "JPG"
+      ]
+    },
+    "update_frequency": "Ongoing",
+    "coverage": "Moon, 2009 to present",
+    "license": "Free; NASA/GSFC/Arizona State University credit",
+    "url": "https://www.lroc.asu.edu",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "alerce",
+    "name": "ALeRCE Alert Broker",
+    "institution": "Millennium Institute of Astrophysics (led by Universidad de Chile with other Chilean universities)",
+    "category": "Space & Astronomy",
+    "tags": [
+      "transients",
+      "supernovae",
+      "variable stars",
+      "machine learning",
+      "API"
+    ],
+    "summary": "Machine-learning classifications of everything that changes in the night sky.",
+    "contents": "Real-time alerts from the Zwicky Transient Facility and the Rubin Observatory, with light curves, image stamps, cross-matches and ML classes such as supernova types, variable stars and active galaxies.",
+    "use_cases": [
+      "Find new supernovae to follow up",
+      "Build variable star or transient datasets",
+      "Pull light curves into ML projects"
+    ],
+    "access": {
+      "type": "API",
+      "auth": "None",
+      "formats": [
+        "JSON",
+        "CSV"
+      ],
+      "api_docs": "https://alerce.readthedocs.io"
+    },
+    "update_frequency": "Real time",
+    "coverage": "Northern and southern sky, 2019 to present",
+    "license": "Free; cite the ALeRCE papers",
+    "url": "https://alerce.science",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "lasair",
+    "name": "Lasair Alert Broker",
+    "institution": "University of Edinburgh and Queen's University Belfast (with the University of Oxford)",
+    "category": "Space & Astronomy",
+    "tags": [
+      "transients",
+      "supernovae",
+      "Rubin Observatory",
+      "real time",
+      "API"
+    ],
+    "summary": "The UK's broker for Rubin Observatory alerts, with SQL-style filters and streams.",
+    "contents": "Alerts on objects that change brightness or move, from the Rubin Observatory's LSST and the Zwicky Transient Facility, with light curves, cross-matches to galaxy catalogs, user-built filters and Kafka streams.",
+    "use_cases": [
+      "Get notified when a supernova or kilonova candidate appears",
+      "Build custom filters for a science project",
+      "Pull light curves programmatically"
+    ],
+    "access": {
+      "type": "API",
+      "auth": "Free account for API token",
+      "formats": [
+        "JSON",
+        "Kafka streams"
+      ],
+      "api_docs": "https://lasair.readthedocs.io"
+    },
+    "update_frequency": "Real time",
+    "coverage": "Southern sky (Rubin) and northern sky (ZTF)",
+    "license": "Free; acknowledge Lasair",
+    "url": "https://lasair.lsst.ac.uk",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "simbad",
+    "name": "SIMBAD Astronomical Database",
+    "institution": "Université de Strasbourg and CNRS (Strasbourg Astronomical Data Center, CDS)",
+    "category": "Space & Astronomy",
+    "tags": [
+      "stars",
+      "galaxies",
+      "catalog",
+      "identifiers",
+      "API"
+    ],
+    "summary": "The reference database of names, positions and bibliography for objects outside the solar system.",
+    "contents": "Basic data, cross-identifications, measurements (proper motion, parallax, radial velocity, spectral type, magnitudes) and literature references for over 18 million stars, galaxies and other objects.",
+    "use_cases": [
+      "Look up everything known about a star or galaxy",
+      "Resolve object names to coordinates in code",
+      "Build object lists for research or apps"
+    ],
+    "access": {
+      "type": "API",
+      "auth": "None",
+      "formats": [
+        "VOTable",
+        "JSON",
+        "CSV"
+      ],
+      "api_docs": "https://astroquery.readthedocs.io/en/latest/simbad/simbad.html"
+    },
+    "update_frequency": "Daily",
+    "coverage": "All sky",
+    "license": "Free; acknowledge CDS",
+    "url": "https://simbad.cds.unistra.fr/simbad/",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "vizier",
+    "name": "VizieR Catalogue Service",
+    "institution": "Université de Strasbourg and CNRS (Strasbourg Astronomical Data Center, CDS)",
+    "category": "Space & Astronomy",
+    "tags": [
+      "catalogs",
+      "tables",
+      "stars",
+      "API",
+      "astronomy"
+    ],
+    "summary": "Over 25,000 published astronomical catalogs and data tables in one searchable service.",
+    "contents": "Catalogs from surveys (Gaia, 2MASS, SDSS and many more) and tables from journal articles, queryable by position, object or column values, with cross-matching through the CDS X-Match service.",
+    "use_cases": [
+      "Pull a published catalog into your own analysis",
+      "Cross-match sources between surveys",
+      "Find the data table behind a paper"
+    ],
+    "access": {
+      "type": "API",
+      "auth": "None",
+      "formats": [
+        "VOTable",
+        "CSV",
+        "FITS"
+      ],
+      "api_docs": "https://astroquery.readthedocs.io/en/latest/vizier/vizier.html"
+    },
+    "update_frequency": "Continuous",
+    "coverage": "All sky",
+    "license": "Free; acknowledge CDS and cite original catalogs",
+    "url": "https://vizier.cds.unistra.fr",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "lisird",
+    "name": "LISIRD (Solar Irradiance Data)",
+    "institution": "University of Colorado Boulder (Laboratory for Atmospheric and Space Physics)",
+    "category": "Space & Astronomy",
+    "tags": [
+      "Sun",
+      "solar irradiance",
+      "space weather",
+      "climate",
+      "API"
+    ],
+    "summary": "One-stop access to measurements of how much energy the Sun sends to Earth.",
+    "contents": "Total and spectral solar irradiance from SORCE, TSIS-1 and other missions, solar ultraviolet and Lyman-alpha, solar indices (F10.7, Mg II) and reconstructed historical irradiance.",
+    "use_cases": [
+      "Add solar forcing to climate models",
+      "Study the solar cycle",
+      "Build space weather or satellite drag models"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "JSON",
+        "NetCDF"
+      ]
+    },
+    "update_frequency": "Daily",
+    "coverage": "1600s reconstructions; satellite data 1978 to present",
+    "license": "Free; cite the instrument team",
+    "url": "https://lasp.colorado.edu/lisird/",
+    "notes": "Data are served through LASP's LaTiS service and the space physics HAPI standard.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "breakthrough-listen",
+    "name": "Breakthrough Listen Open Data Archive",
+    "institution": "University of California, Berkeley (SETI Research Center)",
+    "category": "Space & Astronomy",
+    "tags": [
+      "SETI",
+      "radio astronomy",
+      "technosignatures"
+    ],
+    "summary": "Raw and reduced data from the largest search for signals from alien technology.",
+    "contents": "Radio observations from the Green Bank Telescope, Parkes and MeerKAT, and optical spectra from the Automated Planet Finder, covering nearby stars, galaxies and the galactic plane, released as filterbank and HDF5 files.",
+    "use_cases": [
+      "Search for narrowband signals with your own code",
+      "Study radio interference and signal processing",
+      "Teach radio astronomy with real telescope data"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Filterbank",
+        "HDF5",
+        "FITS"
+      ]
+    },
+    "update_frequency": "Irregular releases",
+    "coverage": "Nearby stars and galaxies, 2016 to present",
+    "license": "Free; acknowledge Breakthrough Listen",
+    "url": "https://seti.berkeley.edu/opendata",
+    "notes": "Files can be very large (gigabytes each).",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "pan-starrs",
+    "name": "Pan-STARRS1 Surveys",
+    "institution": "University of Hawaii (Institute for Astronomy)",
+    "category": "Space & Astronomy",
+    "tags": [
+      "sky survey",
+      "catalog",
+      "images",
+      "stars",
+      "galaxies"
+    ],
+    "summary": "Deep imaging and a catalog of about 3 billion objects covering three-quarters of the sky.",
+    "contents": "Stacked and single-epoch images in five filters (g, r, i, z, y) and catalog measurements (positions, magnitudes, shapes, detections over time) for objects north of declination -30 degrees.",
+    "use_cases": [
+      "Get images and photometry for any northern object",
+      "Find variable or moving objects",
+      "Train galaxy or star classifiers"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "FITS",
+        "CSV",
+        "JSON"
+      ],
+      "api_docs": "https://catalogs.mast.stsci.edu/docs/panstarrs.html"
+    },
+    "update_frequency": "Static (DR2 released 2019)",
+    "coverage": "Sky north of declination -30 degrees, 2010 to 2014",
+    "license": "Free; acknowledge PS1 and its funders",
+    "url": "https://panstarrs.stsci.edu",
+    "notes": "Data are hosted for the University of Hawaii by STScI's MAST archive.",
+    "last_checked": "2026-12-11"
+  }
+]
