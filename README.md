@@ -12,6 +12,7 @@ A catalog of free data feeds and APIs published by universities, sorted by topic
 | `site/template.html` | The page template. |
 | `scripts/build.py` | Validates the catalog and rebuilds the CSV and page. |
 | `scripts/check_links.py` | Reports source links that are broken or redirect. |
+| `scripts/merge_batches.py` | Folds `data/batches/*.json` into the catalog, skipping duplicate ids and URLs. |
 
 ## Add or change a source
 
