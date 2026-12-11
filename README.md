@@ -26,7 +26,7 @@ A catalog of free data feeds and APIs published by universities, sorted by topic
 | --- | --- |
 | `id` | Short unique name, lowercase with dashes |
 | `name`, `institution` | What it is and who publishes it |
-| `category` | One topic: Finance & Markets, Economics & Trade, Politics & Society, Health & Medicine, Climate & Environment, Science & Research, Machine Learning & Computing, Data Repositories |
+| `category` | One topic: Biology & Genomics, Climate & Environment, Data Repositories, Economics & Trade, Finance & Markets, Health & Medicine, Language & Text, Law & Courts, Machine Learning & Computing, Maps & Geography, Politics & Society, Science & Research, Space & Astronomy |
 | `tags` | Free-form labels for search |
 | `summary` | One sentence |
 | `contents` | What the data is made of: variables, granularity, history |
