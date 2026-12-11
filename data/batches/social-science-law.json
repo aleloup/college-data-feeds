@@ -1,0 +1,1737 @@
+[
+  {
+    "id": "ches",
+    "name": "Chapel Hill Expert Survey (CHES)",
+    "institution": "University of North Carolina at Chapel Hill and partner universities",
+    "category": "Politics & Society",
+    "tags": [
+      "political parties",
+      "ideology",
+      "Europe",
+      "expert survey"
+    ],
+    "summary": "Expert ratings of where every major European party stands on the left-right scale, the EU and key issues.",
+    "contents": "Party-level scores from hundreds of political scientists on general left-right position, economic and cultural (GAL-TAN) positions, EU integration, immigration, environment and other policies, plus issue salience. A trend file links waves from 1999 to 2024; spin-offs cover Latin America, Israel and Canada.",
+    "use_cases": [
+      "Track how parties have drifted on immigration or the EU",
+      "Measure populism and polarization across countries",
+      "Add party positions to election or coalition models"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Stata",
+        "CSV",
+        "SPSS"
+      ]
+    },
+    "update_frequency": "Every 4 to 5 years (latest wave 2024)",
+    "coverage": "EU member states plus several other European countries, 1999 onward",
+    "license": "Free for research; cite the survey",
+    "url": "https://www.chesdata.eu",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "cses",
+    "name": "Comparative Study of Electoral Systems (CSES)",
+    "institution": "University of Michigan (Center for Political Studies) with GESIS",
+    "category": "Politics & Society",
+    "tags": [
+      "elections",
+      "voting behavior",
+      "survey",
+      "international"
+    ],
+    "summary": "Matched post-election surveys from dozens of countries, linked to data about each country's electoral system.",
+    "contents": "Voter-level answers on vote choice, turnout, party feelings, democracy satisfaction and demographics from national election studies, harmonized across countries and joined with district and macro data on electoral rules. Organized in five-year modules plus an Integrated Module Dataset.",
+    "use_cases": [
+      "Compare how electoral rules shape turnout and vote choice",
+      "Study partisanship and democratic satisfaction across countries",
+      "Teach comparative politics with real survey data"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Stata",
+        "SPSS",
+        "SAS",
+        "R",
+        "CSV"
+      ]
+    },
+    "update_frequency": "Advance releases yearly; modules every 5 years",
+    "coverage": "60+ countries, 1996 onward",
+    "license": "Free; cite CSES",
+    "url": "https://cses.org/data-download/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "lapop-americasbarometer",
+    "name": "AmericasBarometer (LAPOP)",
+    "institution": "Vanderbilt University (LAPOP Lab)",
+    "category": "Politics & Society",
+    "tags": [
+      "public opinion",
+      "Latin America",
+      "democracy",
+      "survey"
+    ],
+    "summary": "The largest survey of democratic values and behavior across the Americas.",
+    "contents": "Nationally representative face-to-face and phone surveys on trust in institutions, support for democracy, corruption victimization, crime, migration intentions and political participation, with a common core questionnaire repeated every round.",
+    "use_cases": [
+      "Track trust in government and democracy by country",
+      "Study corruption and crime victimization",
+      "Build regional political-risk indicators"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free account; some recent or merged files are for subscribers",
+      "formats": [
+        "Stata",
+        "SPSS"
+      ]
+    },
+    "update_frequency": "Every 2 years",
+    "coverage": "30+ countries in the Americas, 2004 onward",
+    "license": "Free for non-commercial use; cite LAPOP",
+    "url": "https://www.vanderbilt.edu/lapop/free-access.php",
+    "notes": "Single-country files are free; the full multi-country merged files need an institutional subscription. An online Data Playground lets you chart results without downloading.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "arab-barometer",
+    "name": "Arab Barometer",
+    "institution": "Princeton University and the University of Michigan",
+    "category": "Politics & Society",
+    "tags": [
+      "public opinion",
+      "Middle East",
+      "North Africa",
+      "survey"
+    ],
+    "summary": "Nationally representative surveys of political and social attitudes across the Arab world.",
+    "contents": "Face-to-face and phone surveys on governance, corruption, religion, gender roles, economic conditions, migration and international relations, with comparable questions across eight waves.",
+    "use_cases": [
+      "Study public opinion on governance in the Middle East and North Africa",
+      "Track economic sentiment and migration intent",
+      "Add opinion data to country risk analysis"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Short form before download",
+      "formats": [
+        "Stata",
+        "SPSS",
+        "CSV"
+      ]
+    },
+    "update_frequency": "Every 2 to 3 years",
+    "coverage": "15+ Arab countries, 2006 onward",
+    "license": "Free for non-commercial research; cite Arab Barometer",
+    "url": "https://www.arabbarometer.org/survey-data/data-downloads/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "thea-clea",
+    "name": "The Elections Archive (THEA, formerly CLEA)",
+    "institution": "University of Michigan (Center for Political Studies)",
+    "category": "Politics & Society",
+    "tags": [
+      "elections",
+      "constituency results",
+      "international",
+      "legislatures"
+    ],
+    "summary": "District-level results for national legislative elections in countries around the world.",
+    "contents": "Votes and seats by party and candidate for each constituency in lower and upper chamber elections, plus European Parliament elections, with consistent party and district codes. Recent releases reach back to 1788.",
+    "use_cases": [
+      "Map vote shares by district across countries",
+      "Study party system fragmentation",
+      "Measure incumbency and regional swings"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free registration",
+      "formats": [
+        "CSV",
+        "Stata",
+        "R"
+      ]
+    },
+    "update_frequency": "New releases every year or two",
+    "coverage": "Global, 1788 to 2024 depending on country",
+    "license": "Free for research; cite the archive",
+    "url": "https://electiondataarchive.org",
+    "notes": "Earlier releases are also mirrored on ICPSR.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "dime",
+    "name": "Database on Ideology, Money in Politics, and Elections (DIME)",
+    "institution": "Stanford University (Adam Bonica)",
+    "category": "Politics & Society",
+    "tags": [
+      "campaign finance",
+      "ideology",
+      "US",
+      "donors"
+    ],
+    "summary": "Every recorded US political donation, linked to ideology scores for candidates, donors and organizations.",
+    "contents": "More than 500 million contribution records from federal and state elections with donor details, plus campaign-finance-based ideology (CFscores) for candidates, PACs, donors and committees. DIME+ adds Congressional votes, bills and Congressional Record text.",
+    "use_cases": [
+      "Place candidates and donors on a common left-right scale",
+      "Study how money flows in elections",
+      "Measure the political leanings of firms or professions"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV (zipped)"
+      ]
+    },
+    "update_frequency": "Irregular; new versions after major cycles",
+    "coverage": "US federal and state elections, 1979 onward",
+    "license": "Free; data use agreement (no re-identifying individuals, no resale); cite DIME",
+    "url": "https://data.stanford.edu/dime",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "crowd-counting-consortium",
+    "name": "Crowd Counting Consortium",
+    "institution": "Harvard University (Ash Center) and the University of Connecticut",
+    "category": "Politics & Society",
+    "tags": [
+      "protests",
+      "social movements",
+      "US",
+      "events"
+    ],
+    "summary": "A running record of protests, marches and rallies across the United States.",
+    "contents": "Event-level records with date, location, claims, organizers, size estimates, arrests, injuries and property damage, compiled from news, social media and organizer reports since 2017.",
+    "use_cases": [
+      "Track protest activity by issue or city",
+      "Study which movements grow or fade",
+      "Relate protest waves to elections or policy changes"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV"
+      ]
+    },
+    "update_frequency": "Monthly",
+    "coverage": "United States, 2017 onward",
+    "license": "Free; cite the Crowd Counting Consortium",
+    "url": "https://ash.harvard.edu/programs/crowd-counting-consortium",
+    "notes": "Data files are on GitHub (nonviolent-action-lab/crowd-counting-consortium) and Harvard Dataverse.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "legislative-effectiveness",
+    "name": "Legislative Effectiveness Scores",
+    "institution": "University of Virginia and Vanderbilt University (Center for Effective Lawmaking)",
+    "category": "Politics & Society",
+    "tags": [
+      "Congress",
+      "state legislatures",
+      "lawmaking",
+      "US"
+    ],
+    "summary": "Scores showing how effective each member of Congress and state legislator is at moving bills into law.",
+    "contents": "Member-level scores built from how many bills each lawmaker sponsors and how far they progress, weighted by significance, for the House and Senate from 1973 and for state legislatures through 2025, plus issue-area breakdowns.",
+    "use_cases": [
+      "Rank lawmakers by effectiveness",
+      "Study the effects of seniority, party or committee roles",
+      "Inform voter guides or journalism"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel",
+        "Stata",
+        "CSV"
+      ]
+    },
+    "update_frequency": "After each Congress",
+    "coverage": "US House and Senate 1973 to 2024; state legislatures",
+    "license": "Free; cite the Center for Effective Lawmaking",
+    "url": "https://thelawmakers.org/data-download",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "cspp",
+    "name": "Correlates of State Policy Project",
+    "institution": "Michigan State University (Institute for Public Policy and Social Research)",
+    "category": "Politics & Society",
+    "tags": [
+      "US states",
+      "policy",
+      "panel data",
+      "politics"
+    ],
+    "summary": "Nearly 3,000 variables on US state policy, politics and demographics in one state-year file.",
+    "contents": "State-by-year data on policy adoptions, ideology, partisan control, taxes and spending, demographics, economics and social conditions, merged from hundreds of sources with a searchable codebook.",
+    "use_cases": [
+      "Study policy diffusion between states",
+      "Build state-level control variables quickly",
+      "Compare red and blue state outcomes"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "Stata",
+        "R package"
+      ],
+      "api_docs": "https://github.com/IPPSR/csppData"
+    },
+    "update_frequency": "Periodic updates",
+    "coverage": "50 US states, 1900 to present (most variables 1970s onward)",
+    "license": "Free; cite the project",
+    "url": "https://ippsr.msu.edu/public-policy/correlates-state-policy",
+    "notes": "The csppData and cspp R packages pull the data directly.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "uf-election-lab",
+    "name": "University of Florida Election Lab",
+    "institution": "University of Florida (Michael McDonald)",
+    "category": "Politics & Society",
+    "tags": [
+      "turnout",
+      "elections",
+      "early voting",
+      "US"
+    ],
+    "summary": "The standard source for US voter turnout rates based on the eligible population.",
+    "contents": "National and state turnout rates for general and primary elections using voting-eligible population denominators, early and mail voting statistics, and precinct data for recent cycles.",
+    "use_cases": [
+      "Compare turnout across states and years",
+      "Track early and mail voting in real time",
+      "Normalize election results by eligible voters"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free account for some files",
+      "formats": [
+        "CSV",
+        "Excel"
+      ]
+    },
+    "update_frequency": "After each election; live during early voting",
+    "coverage": "United States, 1789 onward for national turnout; 1980 onward by state",
+    "license": "Free; cite the Election Lab",
+    "url": "https://election.lab.ufl.edu",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "lobbyview",
+    "name": "LobbyView",
+    "institution": "Massachusetts Institute of Technology (In Song Kim)",
+    "category": "Politics & Society",
+    "tags": [
+      "lobbying",
+      "Congress",
+      "firms",
+      "US"
+    ],
+    "summary": "Federal lobbying reports linked to companies and the bills they lobbied on.",
+    "contents": "Every Lobbying Disclosure Act report since 1999 with clients, lobbyists, issues and spending, matched to company identifiers and to the specific bills named in each report.",
+    "use_cases": [
+      "See which companies lobby on which bills",
+      "Link lobbying spend to stock or firm data",
+      "Study the revolving door between Congress and lobbying"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "Free account; API token with quota",
+      "formats": [
+        "CSV",
+        "JSON"
+      ],
+      "api_docs": "https://lobbyview.readthedocs.io"
+    },
+    "update_frequency": "Quarterly",
+    "coverage": "United States, 1999 onward",
+    "license": "Free for research; terms apply",
+    "url": "https://www.lobbyview.org",
+    "notes": "A Python client (pip install lobbyview) wraps the API.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "cawp-women-officeholders",
+    "name": "CAWP Women Elected Officials Database",
+    "institution": "Rutgers University (Center for American Women and Politics)",
+    "category": "Politics & Society",
+    "tags": [
+      "women in politics",
+      "elected officials",
+      "US",
+      "gender"
+    ],
+    "summary": "A searchable record of every woman who has served in Congress, statewide office or state legislatures.",
+    "contents": "Officeholder records with name, office, state, party, race and ethnicity, and years of service for women in federal, statewide, state legislative and major municipal offices.",
+    "use_cases": [
+      "Track women's representation over time",
+      "Compare parties and states on gender diversity",
+      "Study the pipeline from state to federal office"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV"
+      ]
+    },
+    "update_frequency": "Continuously",
+    "coverage": "United States, 1917 onward for Congress",
+    "license": "Free; cite CAWP",
+    "url": "https://cawp.rutgers.edu/women-elected-officials-database",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "american-presidency-project",
+    "name": "The American Presidency Project",
+    "institution": "University of California, Santa Barbara",
+    "category": "Politics & Society",
+    "tags": [
+      "presidents",
+      "speeches",
+      "executive orders",
+      "elections"
+    ],
+    "summary": "More than 150,000 presidential documents plus election results and presidential statistics.",
+    "contents": "Full text of speeches, press conferences, executive orders, proclamations, signing statements, party platforms and debates from Washington to today, plus election returns, approval ratings and other statistics.",
+    "use_cases": [
+      "Run text analysis on presidential rhetoric",
+      "Count executive orders by president",
+      "Pull party platforms and debate transcripts"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "HTML",
+        "Excel (statistics)"
+      ]
+    },
+    "update_frequency": "Daily",
+    "coverage": "US presidency, 1789 onward",
+    "license": "Free to read and quote; cite the project",
+    "url": "https://www.presidency.ucsb.edu",
+    "notes": "No official API; documents are web pages, so bulk use needs scraping within the site's terms.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "comparative-agendas",
+    "name": "Comparative Agendas Project",
+    "institution": "University of Texas at Austin and partner universities",
+    "category": "Politics & Society",
+    "tags": [
+      "policy agendas",
+      "legislation",
+      "media",
+      "international"
+    ],
+    "summary": "What governments, legislatures and media pay attention to, coded by policy topic across countries.",
+    "contents": "Bills, laws, hearings, executive speeches, budgets, court cases and news stories coded into a common set of about 20 major and 200 minor policy topics for the US and 20+ other countries.",
+    "use_cases": [
+      "Track which issues rise and fall on the agenda",
+      "Compare policy attention across countries",
+      "Link media coverage to legislative action"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV"
+      ]
+    },
+    "update_frequency": "Ongoing additions",
+    "coverage": "US 1946 onward; other countries vary",
+    "license": "Free; cite the project",
+    "url": "https://www.comparativeagendas.net",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "epr",
+    "name": "Ethnic Power Relations (EPR) Dataset Family",
+    "institution": "ETH Zurich (International Conflict Research)",
+    "category": "Politics & Society",
+    "tags": [
+      "ethnic groups",
+      "conflict",
+      "power sharing",
+      "global"
+    ],
+    "summary": "Which ethnic groups hold or are excluded from state power in every country, and where they live.",
+    "contents": "Group-year data on politically relevant ethnic groups and their access to executive power, with linked datasets on group settlement maps (GeoEPR), ethnic conflict (ACD2EPR), transnational ties and group organizations.",
+    "use_cases": [
+      "Study ethnic exclusion and civil war risk",
+      "Map group homelands",
+      "Add political inclusion measures to development or risk models"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "Shapefile",
+        "GeoJSON"
+      ]
+    },
+    "update_frequency": "Every few years",
+    "coverage": "Global, 1946 to 2021",
+    "license": "Free; cite the dataset",
+    "url": "https://icr.ethz.ch/data/epr/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "navco",
+    "name": "NAVCO Data Project",
+    "institution": "Harvard University (Ash Center, Erica Chenoweth)",
+    "category": "Politics & Society",
+    "tags": [
+      "nonviolent resistance",
+      "civil resistance",
+      "campaigns",
+      "global"
+    ],
+    "summary": "Data on nonviolent and violent mass campaigns to topple regimes, end occupations or win independence.",
+    "contents": "Campaign-level data (NAVCO 1), campaign-year data with tactics and state responses (NAVCO 2), and day-level event data (NAVCO 3), covering goals, participation, repression, defections and outcomes.",
+    "use_cases": [
+      "Compare success rates of nonviolent and violent campaigns",
+      "Study how repression affects movements",
+      "Teach civil resistance with data"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "Stata"
+      ]
+    },
+    "update_frequency": "Irregular",
+    "coverage": "Global, 1900 to 2019 depending on version",
+    "license": "Free; cite the project",
+    "url": "https://ash.harvard.edu/programs/nonviolent-and-violent-campaigns-and-outcomes-data-project",
+    "notes": "Files are on Harvard Dataverse.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "pa-x",
+    "name": "PA-X Peace Agreements Database",
+    "institution": "University of Edinburgh (PeaceRep)",
+    "category": "Politics & Society",
+    "tags": [
+      "peace agreements",
+      "conflict",
+      "global",
+      "text"
+    ],
+    "summary": "The full text and detailed coding of every peace agreement since 1990.",
+    "contents": "More than 2,000 agreements from 150+ peace processes, with full text and 200+ coded provisions on power sharing, human rights, gender, security, justice and local arrangements, plus a separate local agreements database.",
+    "use_cases": [
+      "Compare how peace deals handle power sharing or women's inclusion",
+      "Search agreement texts by provision",
+      "Study which provisions last"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "Excel",
+        "PDF texts"
+      ]
+    },
+    "update_frequency": "About yearly",
+    "coverage": "Global, 1990 onward",
+    "license": "Free; cite PA-X; terms of use apply",
+    "url": "https://www.peaceagreements.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "political-terror-scale",
+    "name": "Political Terror Scale (PTS)",
+    "institution": "University of North Carolina at Asheville",
+    "category": "Politics & Society",
+    "tags": [
+      "human rights",
+      "state violence",
+      "repression",
+      "global"
+    ],
+    "summary": "Yearly 1-to-5 ratings of state-sanctioned killing, torture and political imprisonment in every country.",
+    "contents": "Country-year scores coded separately from Amnesty International, Human Rights Watch and US State Department human rights reports, so you can compare sources.",
+    "use_cases": [
+      "Compare levels of state repression across countries",
+      "Add a repression measure to political-risk or ESG models",
+      "Study what drives human rights abuses"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel",
+        "CSV",
+        "Stata"
+      ]
+    },
+    "update_frequency": "Annually",
+    "coverage": "Nearly all countries, 1976 onward",
+    "license": "Free; cite the PTS",
+    "url": "https://www.politicalterrorscale.org/Data/Download.html",
+    "notes": "The project's contact address is at UNC Asheville; the site itself does not name a host institution.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "global-party-survey",
+    "name": "Global Party Survey",
+    "institution": "Harvard University (Kennedy School, Pippa Norris)",
+    "category": "Politics & Society",
+    "tags": [
+      "political parties",
+      "populism",
+      "ideology",
+      "expert survey"
+    ],
+    "summary": "Expert ratings of the ideology and populist rhetoric of over 1,000 parties in 163 countries.",
+    "contents": "Party-level scores from about 1,900 experts on left-right economic values, liberal-conservative social values, populist versus pluralist rhetoric and issue positions, with codes to merge with other party datasets.",
+    "use_cases": [
+      "Compare populist parties worldwide",
+      "Place parties outside Europe on ideology scales",
+      "Merge with election results to study populism's rise"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Stata",
+        "SPSS",
+        "CSV"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "163 countries, 2019",
+    "license": "Free; cite the survey",
+    "url": "https://www.globalpartysurvey.org",
+    "notes": "Files are on Harvard Dataverse (GlobalPartySurvey).",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "mxfls",
+    "name": "Mexican Family Life Survey (MxFLS)",
+    "institution": "Universidad Iberoamericana and CIDE, with Duke University and UCLA",
+    "category": "Politics & Society",
+    "tags": [
+      "Mexico",
+      "household survey",
+      "panel",
+      "migration"
+    ],
+    "summary": "A long-running panel survey that followed Mexican households, including those who moved to the US.",
+    "contents": "Household and individual data on income, consumption, assets, health, biomarkers, education, migration and family, for about 35,000 people in 8,400 households, with movers re-interviewed in the US.",
+    "use_cases": [
+      "Study Mexico-US migration and its effects",
+      "Research health and poverty dynamics",
+      "Build household panels for development economics"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free registration",
+      "formats": [
+        "Stata",
+        "SPSS"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "Mexico (and US movers), 2002 to 2012",
+    "license": "Free for research",
+    "url": "https://www.ennvih-mxfls.org/english/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "weldon-cooper-demographics",
+    "name": "Weldon Cooper Center Population Data",
+    "institution": "University of Virginia (Weldon Cooper Center for Public Service)",
+    "category": "Politics & Society",
+    "tags": [
+      "population estimates",
+      "projections",
+      "Virginia",
+      "demographics"
+    ],
+    "summary": "Official yearly population estimates and long-range projections for Virginia's localities.",
+    "contents": "Annual population estimates for every Virginia county and city, population projections by age and sex to 2050, school enrollment projections and the National Population Projections for all 50 states.",
+    "use_cases": [
+      "Plan for growth or decline in a county",
+      "Forecast school enrollment",
+      "Compare state population projections"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel",
+        "CSV"
+      ]
+    },
+    "update_frequency": "Annually",
+    "coverage": "Virginia localities; US states for national projections",
+    "license": "Free; cite the Weldon Cooper Center",
+    "url": "https://www.coopercenter.org/population-data",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "understanding-society",
+    "name": "Understanding Society (UK Household Longitudinal Study)",
+    "institution": "University of Essex (Institute for Social and Economic Research)",
+    "category": "Politics & Society",
+    "tags": [
+      "UK",
+      "household panel",
+      "longitudinal",
+      "survey"
+    ],
+    "summary": "The UK's largest household panel, following about 40,000 households every year since 2009.",
+    "contents": "Annual interviews with every adult and youth in sample households on income, jobs, family, health, wellbeing, politics and attitudes, linked to the British Household Panel Survey back to 1991, plus biomarkers and an innovation panel.",
+    "use_cases": [
+      "Study income and job changes over time",
+      "Research family, health and wellbeing",
+      "Track UK attitudes and political engagement"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free UK Data Service account; sensitive files need special licence",
+      "formats": [
+        "Stata",
+        "SPSS",
+        "TSV"
+      ]
+    },
+    "update_frequency": "Annually",
+    "coverage": "UK, 1991 onward (with BHPS)",
+    "license": "Free under UK Data Service end user licence",
+    "url": "https://www.understandingsociety.ac.uk",
+    "notes": "Downloads come through the UK Data Service.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "cline-coup-project",
+    "name": "Cline Center Coup d'État Project",
+    "institution": "University of Illinois Urbana-Champaign (Cline Center for Advanced Social Research)",
+    "category": "Politics & Society",
+    "tags": [
+      "coups",
+      "political instability",
+      "global",
+      "events"
+    ],
+    "summary": "Every realized, attempted and plotted coup worldwide since 1945, with who did it and what happened.",
+    "contents": "Event records for 1,000+ coups with date, country, type of instigator (military, palace, rebel, popular), outcome and fate of the deposed leader.",
+    "use_cases": [
+      "Measure coup risk by country",
+      "Study military involvement in politics",
+      "Add instability events to country risk models"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free registration on the Illinois Data Bank",
+      "formats": [
+        "CSV"
+      ]
+    },
+    "update_frequency": "About yearly",
+    "coverage": "Global, 1945 onward",
+    "license": "Free; CC BY-NC-SA; cite the dataset",
+    "url": "https://clinecenter.illinois.edu/project/research-themes/democracy-and-development/coup-detat-project",
+    "notes": "Files are on the Illinois Data Bank; the Cline Center also hosts other event datasets there.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "scad",
+    "name": "Social Conflict Analysis Database (SCAD)",
+    "institution": "University of Denver (Korbel School) and University of Texas at Austin",
+    "category": "Politics & Society",
+    "tags": [
+      "protests",
+      "riots",
+      "Africa",
+      "Latin America"
+    ],
+    "summary": "Protests, riots, strikes and other social unrest in Africa, Mexico, Central America and the Caribbean.",
+    "contents": "Event-level data on social conflict with dates, locations, actors, targets, issues, size and deaths, coded from news reports.",
+    "use_cases": [
+      "Track unrest trends by country",
+      "Study links between food prices or climate and unrest",
+      "Add unrest events to political-risk models"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "Excel"
+      ]
+    },
+    "update_frequency": "Periodic updates",
+    "coverage": "Africa, Mexico, Central America and the Caribbean, 1990 onward",
+    "license": "Free; cite SCAD",
+    "url": "https://korbel.du.edu/sie/social-conflict-analysis-database",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "electoral-integrity",
+    "name": "Perceptions of Electoral Integrity (PEI)",
+    "institution": "University of East Anglia (Electoral Integrity Project)",
+    "category": "Politics & Society",
+    "tags": [
+      "elections",
+      "election quality",
+      "expert survey",
+      "global"
+    ],
+    "summary": "Expert ratings of how free and fair national elections are around the world.",
+    "contents": "Election-level and country-level scores from expert surveys covering electoral laws, district boundaries, voter registration, campaign media and finance, voting process, counting and electoral authorities.",
+    "use_cases": [
+      "Compare election quality across countries",
+      "Flag elections with integrity problems",
+      "Add election-quality measures to democracy research"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Stata",
+        "CSV",
+        "SPSS"
+      ]
+    },
+    "update_frequency": "Annually",
+    "coverage": "170+ countries, 2012 onward",
+    "license": "Free; cite PEI",
+    "url": "https://www.electoralintegrityproject.com/pei",
+    "notes": "Started at Harvard and the University of Sydney; recent releases are archived at the University of East Anglia and Harvard Dataverse.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "cpds",
+    "name": "Comparative Political Data Set (CPDS)",
+    "institution": "University of Zurich and Leuphana University Lüneburg",
+    "category": "Politics & Society",
+    "tags": [
+      "OECD",
+      "governments",
+      "welfare state",
+      "panel data"
+    ],
+    "summary": "Yearly political, institutional and economic data for 36 democracies in one country-year file.",
+    "contents": "Government composition, election results, institutional features, and social and economic indicators such as spending, unemployment, debt and union density for OECD and EU countries.",
+    "use_cases": [
+      "Relate government ideology to spending or debt",
+      "Build controls for comparative political economy",
+      "Teach cross-country panel methods"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel",
+        "Stata",
+        "SPSS"
+      ]
+    },
+    "update_frequency": "Roughly every 2 years",
+    "coverage": "36 democracies, 1960 onward",
+    "license": "Free; cite CPDS",
+    "url": "https://cpds-data.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "congressional-bills-project",
+    "name": "Congressional Bills Project",
+    "institution": "University of Washington and University of Colorado Boulder",
+    "category": "Politics & Society",
+    "tags": [
+      "Congress",
+      "bills",
+      "legislation",
+      "US"
+    ],
+    "summary": "Every bill introduced in Congress since 1947, coded by topic and outcome.",
+    "contents": "Bill-level records with sponsor, cosponsors, committee, policy topic codes and how far each bill progressed, linked to member data.",
+    "use_cases": [
+      "Study what makes bills succeed",
+      "Track policy attention in Congress over time",
+      "Analyze sponsorship networks"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "Stata"
+      ]
+    },
+    "update_frequency": "Periodic updates",
+    "coverage": "US Congress, 1947 onward",
+    "license": "Free; cite the project",
+    "url": "http://www.congressionalbills.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "parlgov",
+    "name": "ParlGov",
+    "institution": "University of Bremen (Holger Döring and Philip Manow)",
+    "category": "Politics & Society",
+    "tags": [
+      "parliaments",
+      "cabinets",
+      "parties",
+      "Europe"
+    ],
+    "summary": "Parties, elections and cabinets for all EU and most OECD democracies in one clean database.",
+    "contents": "About 1,700 parties, 1,000 elections and 1,600 cabinets for 37 countries, with vote and seat shares, party families, left-right positions and cabinet compositions.",
+    "use_cases": [
+      "Build coalition and government-duration models",
+      "Compare party families across Europe",
+      "Merge with other datasets by party ID"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "SQLite"
+      ]
+    },
+    "update_frequency": "Irregular",
+    "coverage": "37 democracies, 1900 to 2023",
+    "license": "Free; CC BY-SA; cite ParlGov",
+    "url": "https://www.parlgov.org",
+    "notes": "Data archive is on Harvard Dataverse.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "mass-mobilization",
+    "name": "Mass Mobilization Project",
+    "institution": "Binghamton University",
+    "category": "Politics & Society",
+    "tags": [
+      "protests",
+      "state response",
+      "global",
+      "events"
+    ],
+    "summary": "Anti-government protests worldwide and how governments responded.",
+    "contents": "Event-level data on protests of 50+ people against governments, with demands, size, location and state responses such as accommodation, arrests or killings.",
+    "use_cases": [
+      "Study when governments repress or concede",
+      "Track protest waves across countries",
+      "Add protest activity to risk models"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "Stata"
+      ]
+    },
+    "update_frequency": "Irregular",
+    "coverage": "162 countries, 1990 to 2020",
+    "license": "Free; cite the project",
+    "url": "https://www.binghamton.edu/massmobilization/",
+    "notes": "Files are on Harvard Dataverse.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "martin-quinn-scores",
+    "name": "Martin-Quinn Scores",
+    "institution": "Emory University and Washington University in St. Louis",
+    "category": "Law & Courts",
+    "tags": [
+      "Supreme Court",
+      "judicial ideology",
+      "justices"
+    ],
+    "summary": "Year-by-year ideology estimates for every Supreme Court justice since 1937.",
+    "contents": "Justice-term estimates of ideal points on a liberal-conservative scale with uncertainty, plus median-justice estimates, built from voting in non-unanimous cases.",
+    "use_cases": [
+      "Track ideological drift of justices",
+      "Identify the median justice each term",
+      "Use as a control in judicial behavior research"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "R data"
+      ]
+    },
+    "update_frequency": "After each term",
+    "coverage": "US Supreme Court, 1937 onward",
+    "license": "Free; cite Martin and Quinn (2002)",
+    "url": "https://mqscores.quantitative.emory.edu",
+    "notes": "Previously hosted at Washington University and the University of Michigan.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "national-registry-exonerations",
+    "name": "National Registry of Exonerations",
+    "institution": "University of California, Irvine, University of Michigan Law School and Michigan State University College of Law",
+    "category": "Law & Courts",
+    "tags": [
+      "exonerations",
+      "wrongful convictions",
+      "criminal justice",
+      "US"
+    ],
+    "summary": "Every known US exoneration since 1989, with the causes of each wrongful conviction.",
+    "contents": "Case records with crime, state, sentence, years lost, and contributing factors such as mistaken witness ID, false confession, perjury, misconduct and faulty forensics.",
+    "use_cases": [
+      "Study causes of wrongful convictions",
+      "Compare exoneration rates by state or crime",
+      "Support journalism on official misconduct"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Request the full spreadsheet; browse online without sign-up",
+      "formats": [
+        "Excel",
+        "Web table"
+      ]
+    },
+    "update_frequency": "Continuously",
+    "coverage": "United States, 1989 onward",
+    "license": "Free for non-commercial research; cite the Registry",
+    "url": "https://www.exonerationregistry.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "civil-rights-clearinghouse",
+    "name": "Civil Rights Litigation Clearinghouse",
+    "institution": "University of Michigan Law School",
+    "category": "Law & Courts",
+    "tags": [
+      "civil rights",
+      "litigation",
+      "court documents",
+      "US"
+    ],
+    "summary": "Case summaries and documents for more than 10,000 civil rights lawsuits.",
+    "contents": "Case-level data on prison, policing, voting, disability, immigration and other civil rights cases, with summaries, parties, court, outcomes and full-text dockets, complaints, settlements and orders.",
+    "use_cases": [
+      "Research outcomes of police or prison litigation",
+      "Find settlement and consent decree terms",
+      "Track government policy challenges in court"
+    ],
+    "access": {
+      "type": "API",
+      "auth": "Free API token on request",
+      "formats": [
+        "JSON",
+        "PDF"
+      ],
+      "api_docs": "https://api.clearinghouse.net"
+    },
+    "update_frequency": "Continuously",
+    "coverage": "US federal and state courts, mostly 1970s onward",
+    "license": "Free for research and education",
+    "url": "https://clearinghouse.net",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "sabin-climate-litigation",
+    "name": "Climate Change Litigation Databases",
+    "institution": "Columbia University (Sabin Center for Climate Change Law)",
+    "category": "Law & Courts",
+    "tags": [
+      "climate",
+      "litigation",
+      "environmental law",
+      "global"
+    ],
+    "summary": "The most complete tracker of climate change lawsuits in the US and around the world.",
+    "contents": "Case entries with summaries, parties, court, legal claims, status and filings for 3,000+ climate cases, searchable by country, issue and type.",
+    "use_cases": [
+      "Track climate cases against companies or governments",
+      "Assess litigation risk for a sector",
+      "Research legal strategies in climate law"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "Web"
+      ]
+    },
+    "update_frequency": "Continuously",
+    "coverage": "US and 50+ other jurisdictions, 1980s onward",
+    "license": "Free; cite the Sabin Center",
+    "url": "https://climatecasechart.com",
+    "notes": "Relaunched in 2025 with Climate Policy Radar.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "duke-historical-gun-laws",
+    "name": "Repository of Historical Gun Laws",
+    "institution": "Duke University (Duke Center for Firearms Law)",
+    "category": "Law & Courts",
+    "tags": [
+      "firearms",
+      "legal history",
+      "statutes",
+      "US"
+    ],
+    "summary": "A searchable collection of US gun laws from colonial times to the 20th century.",
+    "contents": "Transcribed historical firearms statutes and ordinances tagged by jurisdiction, year and subject (carry, storage, sales, hunting, militia and more), with citations.",
+    "use_cases": [
+      "Find historical analogues for Second Amendment cases",
+      "Study how gun regulation evolved",
+      "Teach legal history"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Web",
+        "CSV export"
+      ]
+    },
+    "update_frequency": "Ongoing additions",
+    "coverage": "US and England, 1300s to 1930s",
+    "license": "Free; see the copyright and reuse page",
+    "url": "https://firearmslaw.duke.edu/repository-of-historical-gun-laws",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "lawatlas",
+    "name": "LawAtlas",
+    "institution": "Temple University (Center for Public Health Law Research)",
+    "category": "Law & Courts",
+    "tags": [
+      "state laws",
+      "public health law",
+      "policy surveillance",
+      "US"
+    ],
+    "summary": "Legal datasets that code state and local laws over time on health, housing, guns, drugs and more.",
+    "contents": "Dozens of datasets where each state or city law is coded question by question (for example, does the law allow X) with effective dates, covering topics such as opioids, abortion, fair housing, firearms and distracted driving.",
+    "use_cases": [
+      "Evaluate the effect of a law change",
+      "Compare state laws side by side",
+      "Build policy variables for research"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "Excel",
+        "PDF codebooks"
+      ]
+    },
+    "update_frequency": "Per dataset; many updated yearly",
+    "coverage": "US states and selected cities, varies by dataset",
+    "license": "Free; cite each dataset",
+    "url": "https://lawatlas.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "covid-behind-bars",
+    "name": "UCLA Law COVID Behind Bars Data Project",
+    "institution": "University of California, Los Angeles (School of Law)",
+    "category": "Law & Courts",
+    "tags": [
+      "prisons",
+      "COVID-19",
+      "incarceration",
+      "US"
+    ],
+    "summary": "Facility-level COVID-19 cases, deaths and vaccinations in US prisons, jails and detention centers.",
+    "contents": "Time series of infections, deaths, tests and vaccinations among incarcerated people and staff for state, federal, immigration and jail facilities, plus prison population and mortality data.",
+    "use_cases": [
+      "Study disease outbreaks in congregate settings",
+      "Compare prison mortality across states",
+      "Research incarceration policy during the pandemic"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "US facilities, 2020 to 2023",
+    "license": "Free; CC BY; cite the project",
+    "url": "https://uclacovidbehindbars.org",
+    "notes": "Data files are on GitHub (uclalawcovid19behindbars/data).",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "violence-project-mass-shooters",
+    "name": "Mass Shooter Database",
+    "institution": "Hamline University (Violence Prevention Project Research Center)",
+    "category": "Law & Courts",
+    "tags": [
+      "mass shootings",
+      "gun violence",
+      "US"
+    ],
+    "summary": "Detailed life histories of every US mass public shooter since 1966.",
+    "contents": "Case records with 200+ variables on each shooter's background, mental health, trauma, motives, warning signs, firearms and how they were obtained, and the incident itself.",
+    "use_cases": [
+      "Study warning signs and prevention points",
+      "Analyze firearm acquisition patterns",
+      "Support policy and threat assessment research"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free request form",
+      "formats": [
+        "Excel",
+        "SPSS"
+      ]
+    },
+    "update_frequency": "About yearly",
+    "coverage": "United States, 1966 onward",
+    "license": "Free for non-commercial use",
+    "url": "https://www.theviolenceproject.org/databases/mass-shooters",
+    "notes": "An earlier version is also on ICPSR (study 38400).",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "pirus",
+    "name": "Profiles of Individual Radicalization in the United States (PIRUS)",
+    "institution": "University of Maryland (START)",
+    "category": "Law & Courts",
+    "tags": [
+      "extremism",
+      "radicalization",
+      "terrorism",
+      "US"
+    ],
+    "summary": "Individual-level data on thousands of US extremists across the ideological spectrum.",
+    "contents": "Records for people who radicalized to violent or non-violent extremism, with demographics, ideology, group ties, radicalization pathways and criminal outcomes.",
+    "use_cases": [
+      "Study pathways into extremism",
+      "Compare far-right, far-left and Islamist extremists",
+      "Inform prevention programs"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free request",
+      "formats": [
+        "CSV",
+        "Excel"
+      ]
+    },
+    "update_frequency": "Periodic updates",
+    "coverage": "United States, 1948 onward",
+    "license": "Free for non-commercial research; terms apply",
+    "url": "https://start.umd.edu/data-tools/profiles-individual-radicalization-united-states-pirus",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "austlii",
+    "name": "AustLII and WorldLII",
+    "institution": "University of Technology Sydney and UNSW Sydney",
+    "category": "Law & Courts",
+    "tags": [
+      "case law",
+      "legislation",
+      "Australia",
+      "international"
+    ],
+    "summary": "Free full-text case law and legislation for Australia, plus a global legal information portal.",
+    "contents": "Hundreds of databases of court decisions, statutes, treaties, law reform reports and law journals for Australia and New Zealand, linked through WorldLII to sister institutes in other countries.",
+    "use_cases": [
+      "Research Australian and Commonwealth case law",
+      "Build legal text corpora",
+      "Compare legislation across jurisdictions"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "HTML",
+        "RTF",
+        "PDF"
+      ]
+    },
+    "update_frequency": "Daily",
+    "coverage": "Australia and New Zealand; 100+ jurisdictions via WorldLII",
+    "license": "Free to use; bulk scraping not permitted without permission",
+    "url": "https://www.austlii.edu.au",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "avalon-project",
+    "name": "The Avalon Project",
+    "institution": "Yale University (Lillian Goldman Law Library)",
+    "category": "Law & Courts",
+    "tags": [
+      "legal history",
+      "treaties",
+      "historical documents",
+      "diplomacy"
+    ],
+    "summary": "Full texts of key documents in law, history and diplomacy from ancient times to today.",
+    "contents": "Transcribed constitutions, treaties, charters, colonial records, presidential papers, Nuremberg trial records and other primary sources, organized by century.",
+    "use_cases": [
+      "Read and quote primary sources",
+      "Build historical text corpora",
+      "Teach legal and diplomatic history"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "HTML"
+      ]
+    },
+    "update_frequency": "Occasional additions",
+    "coverage": "Ancient world to 21st century",
+    "license": "Free for educational use",
+    "url": "https://avalon.law.yale.edu",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "oyez",
+    "name": "Oyez",
+    "institution": "Cornell University (Legal Information Institute) with Chicago-Kent College of Law and Justia",
+    "category": "Law & Courts",
+    "tags": [
+      "Supreme Court",
+      "oral arguments",
+      "audio",
+      "transcripts"
+    ],
+    "summary": "Supreme Court case summaries with synced oral argument audio and transcripts.",
+    "contents": "Case pages with facts, questions, conclusions, votes and opinions, plus oral argument and opinion announcement audio from 1955 onward with speaker-labeled transcripts.",
+    "use_cases": [
+      "Listen to or analyze oral arguments",
+      "Study how justices question advocates",
+      "Teach constitutional law"
+    ],
+    "access": {
+      "type": "API",
+      "auth": "None",
+      "formats": [
+        "JSON",
+        "MP3"
+      ],
+      "api_docs": "https://api.oyez.org/cases"
+    },
+    "update_frequency": "During each term",
+    "coverage": "US Supreme Court, 1955 onward",
+    "license": "Free for non-commercial use; audio is public domain",
+    "url": "https://www.oyez.org",
+    "notes": "The JSON API at api.oyez.org is undocumented but widely used.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "convokit-supreme-court",
+    "name": "Supreme Court Oral Arguments Corpus (ConvoKit)",
+    "institution": "Cornell University",
+    "category": "Law & Courts",
+    "tags": [
+      "Supreme Court",
+      "conversation analysis",
+      "NLP",
+      "transcripts"
+    ],
+    "summary": "Every Supreme Court oral argument transcript since 1955, packaged for conversation analysis.",
+    "contents": "Utterance-level transcripts with speaker, role (justice or advocate), side, case metadata and votes, in Cornell's ConvoKit format.",
+    "use_cases": [
+      "Predict case outcomes from argument language",
+      "Study interruptions and turn-taking",
+      "Train or test NLP models on legal speech"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "JSON (ConvoKit)"
+      ]
+    },
+    "update_frequency": "Occasional updates",
+    "coverage": "US Supreme Court, 1955 onward",
+    "license": "Free; cite ConvoKit and the source",
+    "url": "https://convokit.cornell.edu/documentation/supreme.html",
+    "notes": "Load in Python with convokit.download('supreme-corpus').",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "old-bailey-online",
+    "name": "Old Bailey Online",
+    "institution": "University of Sheffield and University of Hertfordshire",
+    "category": "Law & Courts",
+    "tags": [
+      "criminal trials",
+      "London",
+      "legal history",
+      "text"
+    ],
+    "summary": "Searchable text of nearly 200,000 criminal trials at London's central court from 1674 to 1913.",
+    "contents": "Tagged trial transcripts with defendants, victims, offences, verdicts and punishments, plus Ordinary's Accounts of executed criminals.",
+    "use_cases": [
+      "Study long-run crime and punishment trends",
+      "Analyze historical spoken English",
+      "Trace individuals through the records"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "JSON",
+        "XML"
+      ],
+      "api_docs": "https://www.oldbaileyonline.org/about/api"
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "London, 1674 to 1913",
+    "license": "Free; CC BY-NC",
+    "url": "https://www.oldbaileyonline.org",
+    "notes": "The API changed in 2023; an annotated XML corpus is in the University of Sheffield repository.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "cfps",
+    "name": "China Family Panel Studies (CFPS)",
+    "institution": "Peking University (Institute of Social Science Survey)",
+    "category": "Politics & Society",
+    "tags": [
+      "China",
+      "household survey",
+      "panel",
+      "income"
+    ],
+    "summary": "A nationally representative panel survey of Chinese communities, families and individuals.",
+    "contents": "Biennial data on income, wealth, consumption, education, health, migration, family relations and attitudes for about 15,000 households and all their members.",
+    "use_cases": [
+      "Study income and mobility in China",
+      "Research education and family change",
+      "Build household-level economic indicators"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free registration and data use agreement",
+      "formats": [
+        "Stata",
+        "SPSS"
+      ]
+    },
+    "update_frequency": "Every 2 years",
+    "coverage": "China (25 provinces), 2010 onward",
+    "license": "Free for academic research",
+    "url": "https://www.isss.pku.edu.cn/cfps/en/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "education-recovery-scorecard",
+    "name": "Education Recovery Scorecard",
+    "institution": "Harvard University (Center for Education Policy Research) and Stanford University (Educational Opportunity Project)",
+    "category": "Politics & Society",
+    "tags": [
+      "education",
+      "test scores",
+      "school districts",
+      "pandemic"
+    ],
+    "summary": "How much students in each US school district lost and regained in math and reading since 2019.",
+    "contents": "District-level achievement changes in grades 3 to 8, by race and poverty where available, plus chronic absenteeism, built on state tests linked to a national scale.",
+    "use_cases": [
+      "Compare pandemic learning loss and recovery by district",
+      "Evaluate recovery spending",
+      "Report local education trends"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "Excel"
+      ]
+    },
+    "update_frequency": "Yearly",
+    "coverage": "US school districts, 2019 onward",
+    "license": "Free; cite the scorecard",
+    "url": "https://educationscorecard.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "mapping-inequality",
+    "name": "Mapping Inequality: Redlining in New Deal America",
+    "institution": "University of Richmond (Digital Scholarship Lab) with partner universities",
+    "category": "Maps & Geography",
+    "tags": [
+      "redlining",
+      "housing",
+      "historical maps",
+      "GIS"
+    ],
+    "summary": "Digitized 1930s federal redlining maps for 200+ US cities, with neighborhood grades and descriptions.",
+    "contents": "Georeferenced HOLC map polygons with A to D grades and transcribed area descriptions of housing, residents and lending risk.",
+    "use_cases": [
+      "Study long-run effects of redlining on wealth, health and environment",
+      "Overlay historic grades with current data",
+      "Teach housing history"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "GeoTIFF"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "200+ US cities, 1935 to 1940",
+    "license": "CC BY-NC-SA",
+    "url": "https://dsl.richmond.edu/panorama/redlining/data",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "mapping-prejudice",
+    "name": "Mapping Prejudice Racial Covenants Data",
+    "institution": "University of Minnesota",
+    "category": "Politics & Society",
+    "tags": [
+      "racial covenants",
+      "housing",
+      "deeds",
+      "segregation"
+    ],
+    "summary": "Property deeds with racial covenants, mapped parcel by parcel.",
+    "contents": "Covenant records with deed date, covenant text, parties and mapped parcel locations, transcribed by volunteers, for Minnesota counties, Milwaukee County and Washington DC.",
+    "use_cases": [
+      "Map historic housing discrimination",
+      "Link covenants to today's home values or demographics",
+      "Support local history and repair efforts"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "GeoJSON",
+        "Shapefile"
+      ]
+    },
+    "update_frequency": "As new counties are finished",
+    "coverage": "Seven Minnesota counties, Milwaukee County, Washington DC; 1910s to 1950s",
+    "license": "CC BY-NC",
+    "url": "https://mappingprejudice.umn.edu/racial-covenants/maps-data",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "slave-voyages",
+    "name": "SlaveVoyages",
+    "institution": "Rice University with Emory University and partners",
+    "category": "Politics & Society",
+    "tags": [
+      "slave trade",
+      "history",
+      "Atlantic",
+      "voyages"
+    ],
+    "summary": "Records of 36,000+ slave trading voyages and the people they carried.",
+    "contents": "Voyage-level data for the trans-Atlantic and intra-American slave trades with ships, dates, ports, captives embarked and landed, mortality and owners, plus the African Origins and enslaved people name databases.",
+    "use_cases": [
+      "Map the scale and routes of the slave trade",
+      "Research family or regional histories",
+      "Teach Atlantic history with data"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "SPSS"
+      ]
+    },
+    "update_frequency": "Occasional updates",
+    "coverage": "Atlantic world, 1514 to 1866",
+    "license": "Free; cite SlaveVoyages",
+    "url": "https://www.slavevoyages.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "hathitrust",
+    "name": "HathiTrust Digital Library Data",
+    "institution": "University of Michigan and 60+ partner research libraries",
+    "category": "Language & Text",
+    "tags": [
+      "digitized books",
+      "metadata",
+      "text mining",
+      "libraries"
+    ],
+    "summary": "Metadata and text-mining data for more than 18 million digitized volumes from research libraries.",
+    "contents": "Bibliographic records for every volume (Hathifiles), a bibliographic API, an OAI feed, and HathiTrust Research Center derived datasets such as Extracted Features word counts for millions of volumes.",
+    "use_cases": [
+      "Find public domain books by subject",
+      "Run word-frequency studies across centuries",
+      "Link library records to your catalog"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None for metadata; free HTRC account for research datasets",
+      "formats": [
+        "TSV",
+        "JSON",
+        "MARC"
+      ],
+      "api_docs": "https://www.hathitrust.org/bib_api"
+    },
+    "update_frequency": "Daily (Hathifiles)",
+    "coverage": "Global, mostly 1500s onward",
+    "license": "Metadata CC0; text use depends on copyright",
+    "url": "https://www.hathitrust.org/data",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "pleiades",
+    "name": "Pleiades Gazetteer of Ancient Places",
+    "institution": "New York University (Institute for the Study of the Ancient World)",
+    "category": "Maps & Geography",
+    "tags": [
+      "ancient history",
+      "gazetteer",
+      "archaeology",
+      "GIS"
+    ],
+    "summary": "A community-built gazetteer of 40,000+ ancient places with coordinates and names.",
+    "contents": "Place records with locations, ancient and modern names, time periods, place types and references, mostly for the Greek and Roman world and beyond.",
+    "use_cases": [
+      "Geocode places in ancient texts",
+      "Map archaeological sites",
+      "Link historical datasets by place ID"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "JSON",
+        "CSV",
+        "KML",
+        "RDF"
+      ]
+    },
+    "update_frequency": "Daily exports",
+    "coverage": "Ancient Mediterranean, Near East and beyond",
+    "license": "CC BY",
+    "url": "https://pleiades.stoa.org",
+    "notes": "Daily JSON exports; versioned releases on GitHub (isawnyu/pleiades.datasets) and Zenodo.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "artfl",
+    "name": "ARTFL Project",
+    "institution": "University of Chicago",
+    "category": "Language & Text",
+    "tags": [
+      "French",
+      "literature",
+      "text corpus",
+      "Enlightenment"
+    ],
+    "summary": "Searchable French-language text databases, including Diderot's Encyclopédie.",
+    "contents": "Public databases such as the Encyclopédie, French dictionaries from the 17th to 20th centuries and other collections, searchable with the open-source PhiloLogic engine; ARTFL-Frantext is for subscribers.",
+    "use_cases": [
+      "Study French literary and intellectual history",
+      "Trace word usage over centuries",
+      "Build French NLP corpora"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None for public databases; Frantext needs a subscription",
+      "formats": [
+        "Web",
+        "TEI XML"
+      ]
+    },
+    "update_frequency": "Occasional",
+    "coverage": "French texts, 1500s to 1900s",
+    "license": "Free for public databases",
+    "url": "https://artfl-project.uchicago.edu",
+    "notes": "Only the public databases are free; ARTFL-Frantext requires an institutional subscription.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "papyri-info",
+    "name": "Papyri.info",
+    "institution": "Duke University and New York University",
+    "category": "Language & Text",
+    "tags": [
+      "papyri",
+      "ancient Greek",
+      "epigraphy",
+      "text corpus"
+    ],
+    "summary": "Searchable texts, translations and metadata for tens of thousands of ancient papyri.",
+    "contents": "Duke Databank of Documentary Papyri texts, Heidelberg metadata, Advanced Papyrological Information System images and records, and a bibliography, all in EpiDoc XML.",
+    "use_cases": [
+      "Study daily life in ancient Egypt",
+      "Build Greek NLP training data",
+      "Link papyri to places and people"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "EpiDoc XML",
+        "JSON"
+      ],
+      "api_docs": "https://papyri.info/docs/apis"
+    },
+    "update_frequency": "Continuously",
+    "coverage": "Ancient Egypt and the Mediterranean, about 300 BCE to 800 CE",
+    "license": "CC BY",
+    "url": "https://papyri.info",
+    "notes": "All source data is on GitHub (papyri/idp.data).",
+    "last_checked": "2026-12-11"
+  }
+]
