@@ -4,132 +4,190 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>College Data Feeds</title>
-<meta name="claude:search" content="A searchable directory of free data feeds and APIs published by universities. Filter by topic or access type and expand each card to see what the data contains and how to use it. A clean card grid in the style of a public data catalog.">
+<meta name="claude:search" content="A searchable directory of free data feeds and APIs published by universities. Search, sort or filter by topic and access, then click a card to open a side drawer with what the data contains, how to use it and how to access it. Dark header with a large search box over a grid of slim cards, like a public data catalog.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
-  :root { color-scheme: light dark;
-    --bg: light-dark(#f6f4ef, #151513); --card: light-dark(#ffffff, #1f1f1c); --ink: light-dark(#1d1d1b, #ecebe6);
-    --muted: light-dark(#6b6860, #a09d94); --line: light-dark(#e2ded4, #34332e);
-    --accent: light-dark(#0f5c4d, #6fc2ab); --accent-soft: light-dark(#e3efe9, #1e3530);
-    --warn: light-dark(#8a4b0f, #e6b07a); --warn-soft: light-dark(#f6ead9, #3a2c1c); }
-  :root[data-theme=light] { color-scheme: light; } :root[data-theme=dark] { color-scheme: dark; }
-  * { box-sizing: border-box; min-width: 0; }
-  body { margin: 0; background: var(--bg); color: var(--ink);
-    font: 15px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
-  header { padding: 40px 24px 16px; max-width: 1100px; margin: 0 auto; }
-  h1 { font: 600 32px/1.15 Georgia, "Times New Roman", serif; margin: 0 0 6px; letter-spacing: -0.01em; }
-  header p { margin: 0; color: var(--muted); max-width: 640px; }
-  .controls { max-width: 1100px; margin: 0 auto; padding: 8px 24px 4px; position: sticky; top: 0;
-    background: var(--bg); z-index: 2; border-bottom: 1px solid var(--line); }
-  input[type=search] { width: 100%; padding: 10px 14px; font-size: 16px; border: 1px solid var(--line);
-    border-radius: 8px; background: var(--card); color: var(--ink); }
-  .row { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; align-items: center; }
-  .row .label { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-right: 4px; }
-  .chip { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px;
-    padding: 4px 11px; font-size: 13px; cursor: pointer; }
-  .chip[aria-pressed=true] { background: var(--accent); border-color: var(--accent); color: var(--bg); }
-  .count { color: var(--muted); font-size: 13px; margin: 6px 0 8px; }
-  main { max-width: 1100px; margin: 0 auto; padding: 16px 24px 60px;
-    display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px;
-    display: flex; flex-direction: column; gap: 8px; }
-  .cat { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); }
-  .card h2 { font-size: 17px; margin: 0; line-height: 1.3; }
-  .card h2 a { color: inherit; text-decoration: none; }
-  .card h2 a:hover { text-decoration: underline; }
-  .inst { color: var(--muted); font-size: 13px; }
-  .badges { display: flex; flex-wrap: wrap; gap: 5px; }
-  .b { font-size: 12px; padding: 2px 8px; border-radius: 4px; background: var(--accent-soft); color: var(--accent); }
-  .b.warn { background: var(--warn-soft); color: var(--warn); }
-  .tags { font-size: 12px; color: var(--muted); }
-  details { border-top: 1px solid var(--line); padding-top: 6px; }
-  summary { cursor: pointer; font-size: 13px; font-weight: 600; }
-  details p, details ul { font-size: 14px; margin: 6px 0; }
-  details ul { padding-left: 18px; }
-  dl { display: grid; grid-template-columns: max-content 1fr; gap: 2px 10px; font-size: 13px; margin: 6px 0; }
-  dt { color: var(--muted); }
-  dd { margin: 0; }
-  .links a { font-size: 13px; color: var(--accent); margin-right: 12px; }
-  .empty { grid-column: 1 / -1; color: var(--muted); text-align: center; padding: 40px; }
-  footer { max-width: 1100px; margin: 0 auto; padding: 0 24px 40px; color: var(--muted); font-size: 13px; }
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--paper:light-dark(#fff,#0c2f3d);--ink:light-dark(#06222e,#e6f3f8);
+  --muted:light-dark(#4a6470,#93b3c0);--line:light-dark(#bfdde8,#1d4757);--soft:light-dark(#eef8fb,#0f3746);
+  --hero:#06222e;--hero-ink:#e6f3f8;--hot:#ff2e7e;--hot-ink:light-dark(#d1135e,#ff6fa5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700;letter-spacing:-.01em}
+a{color:inherit}
+input,select,button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.hero{background:var(--hero);color:var(--hero-ink);padding:clamp(32px,5vw,72px) max(5vw,16px) 32px;border-bottom:1px solid #1d4757}
+.hero h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 12px;max-width:16ch}
+.hero p{margin:0 0 24px;max-width:60ch;color:#b7d3de}
+#q{width:100%;max-width:720px;font-size:18px;padding:14px 18px;border:0;border-radius:12px;background:#fff;color:#06222e;min-height:52px}
+.tb{position:sticky;top:0;z-index:2;background:var(--bg);display:flex;gap:8px 18px;flex-wrap:wrap;align-items:center;padding:10px max(5vw,16px);border-bottom:1px solid var(--line)}
+select{font-size:16px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);min-height:44px;max-width:100%}
+.tb label{display:flex;gap:8px;align-items:center;font-size:15px;min-height:44px;cursor:pointer}
+.tb input[type=checkbox]{width:18px;height:18px;accent-color:var(--hot)}
+#count{margin-left:auto;color:var(--muted);font-size:14px}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:14px;padding:20px max(5vw,16px) 48px;max-width:1440px;margin:0 auto}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 18px;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:6px;transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--ink);transform:translateY(-1px)}
+.cat{font-size:13px;color:var(--hot-ink);font-weight:600}
+.card h2{font-size:19px;line-height:1.2;margin:0}
+.inst{color:var(--muted);font-size:14px}
+.card p{margin:2px 0 6px;font-size:15px}
+.pills{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.pill{display:inline-block;font-size:13px;padding:1px 9px;border-radius:999px;background:var(--soft);border:1px solid var(--line);white-space:nowrap}
+.pill.warn{border-color:var(--hot-ink);color:var(--hot-ink)}
+.empty{grid-column:1/-1;color:var(--muted);text-align:center;padding:48px 16px}
+dialog{border:0;padding:24px clamp(20px,4vw,36px) 40px;margin:0 0 0 auto;height:100%;max-height:none;width:min(580px,100%);max-width:100%;background:var(--paper);color:var(--ink);overflow:auto}
+dialog::backdrop{background:#06222ea6}
+dialog[open]{animation:slide .2s ease-out}
+@keyframes slide{from{transform:translateX(40px);opacity:0}}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}
+dialog h2{font-size:clamp(26px,4vw,32px);line-height:1.1;margin:4px 0}
+.lead{font-size:17px;margin:10px 0 0}
+dialog h3{font-size:14px;margin:22px 0 4px}
+dialog h3+p{margin:0}
+dialog ul{padding-left:20px;margin:4px 0}
+.tags{color:var(--muted);font-size:14px;margin-top:8px}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;font-size:14px;margin:6px 0}
+dt{color:var(--muted)}dd{margin:0;overflow-wrap:anywhere}
+.go{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--hot);color:#fff;text-decoration:none;font-weight:600;border:0;cursor:pointer}
+.btn.ghost{background:none;color:var(--ink);border:1px solid var(--line)}
+footer{max-width:1440px;margin:0 auto;padding:0 max(5vw,16px) 40px;color:var(--muted);font-size:14px}
+@media (max-width:700px){.tb{position:static;gap:4px 16px}.tb select{flex:1 1 150px}#count{margin-left:0;width:100%}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<header>
-  <h1>College Data Feeds</h1>
-  <p>Free data feeds and APIs published by universities, sorted by topic, with what each one contains and how you can use it.</p>
-</header>
-<div class="controls">
-  <input type="search" id="q" placeholder="Search by name, school, topic or use (for example: stocks, drought, elections)" aria-label="Search">
-  <div class="row" id="cats"><span class="label">Topic</span></div>
-  <div class="row" id="access"><span class="label">Access</span></div>
-  <div class="count" id="count"></div>
+<section class="hero">
+  <h1>Free data from universities, in one place</h1>
+  <p id="intro">Datasets and APIs from Harvard, MIT, Dartmouth and hundreds more, with what each one contains and how you can use it.</p>
+  <input type="search" id="q" placeholder="Try stocks, drought, elections" aria-label="Search sources">
+</section>
+<div class="tb">
+  <select id="cat" aria-label="Topic"><option value="">All topics</option></select>
+  <select id="sort" aria-label="Sort by">
+    <option value="best">Sort: best match</option><option value="name">Sort: name</option>
+    <option value="inst">Sort: university</option><option value="cat">Sort: topic</option>
+    <option value="freq">Sort: most often updated</option><option value="api">Sort: APIs first</option>
+  </select>
+  <label><input type="checkbox" id="api"> Has an API</label>
+  <label><input type="checkbox" id="open"> No sign-up</label>
+  <label><input type="checkbox" id="fresh"> Updated daily or weekly</label>
+  <span id="count"></span>
 </div>
 <main id="list"></main>
-<footer>Details were checked on the date shown on each card. Licenses and access rules change, so confirm on the source before building on it.</footer>
+<dialog id="drawer" aria-label="Source details"></dialog>
+<footer>Details were checked on the date shown for each source. Licenses and access rules change, so confirm on the source before building on it.</footer>
 <script>
 const SOURCES = /*DATA*/[];
-const state = { q: "", cat: null, access: null };
-const accessFilters = {
-  "Has an API": s => s.access.type.includes("API"),
-  "No sign-up needed": s => /^none/i.test(s.access.auth),
-  "Updated daily or weekly": s => /daily|weekly|real time|hourly/i.test(s.update_frequency)
-};
+{
+const $ = id => document.getElementById(id);
 const esc = t => String(t ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
 const safeUrl = u => /^https?:\/\//.test(u || "") ? u : "#";
-
-function chip(container, label, key) {
-  const b = document.createElement("button");
-  b.className = "chip"; b.textContent = label; b.setAttribute("aria-pressed", "false");
-  b.onclick = () => { state[key] = state[key] === label ? null : label; render(); };
-  container.appendChild(b);
+const noKey = s => /^none/i.test(s.access.auth);
+const fresh = s => /daily|weekly|real time|hourly/i.test(s.update_frequency);
+const stale = s => /no longer updated/i.test(s.update_frequency);
+// Search fields, most telling first. A word found in a heavier field ranks the source higher.
+const FIELDS = [[s => s.name, 10], [s => s.tags.join(" ") + " " + s.category, 6], [s => s.summary, 4],
+  [s => s.use_cases.join(" "), 3], [s => s.institution, 3], [s => s.contents, 1], [s => s.access.type + " " + s.access.auth, 1]];
+const idx = SOURCES.map(s => FIELDS.map(([f, wt]) => [f(s).toLowerCase(), wt]));
+const wordRe = w => new RegExp("(^|[^a-z0-9])" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+function score(i, words, res) {
+  let total = 0;
+  for (let k = 0; k < words.length; k++) {
+    let best = 0;
+    for (const [text, wt] of idx[i]) {
+      if (!text.includes(words[k])) continue;
+      const v = res[k].test(text) ? wt : wt / 2; // word start beats a match inside another word
+      if (v > best) best = v;
+      total += v / 10;                           // small bonus for matching in several fields
+    }
+    if (!best) return 0;
+    total += best;
+  }
+  return total;
 }
-[...new Set(SOURCES.map(s => s.category))].sort().forEach(c => chip(document.getElementById("cats"), c, "cat"));
-Object.keys(accessFilters).forEach(a => chip(document.getElementById("access"), a, "access"));
+const cats = [...new Set(SOURCES.map(s => s.category))].sort();
 
-function haystack(s) {
-  return [s.name, s.institution, s.category, s.summary, s.contents, s.tags.join(" "), s.use_cases.join(" "), s.access.type, s.access.auth].join(" ").toLowerCase();
+$("intro").textContent = `${SOURCES.length} datasets and APIs from Harvard, MIT, Dartmouth and hundreds more, with what each one contains and how you can use it.`;
+$("cat").innerHTML += cats.map(c => `<option value="${esc(c)}">${esc(c)} (${SOURCES.filter(s => s.category === c).length})</option>`).join("");
+
+function card(s, i) {
+  return `<button class="card" data-i="${i}"><span class="cat">${esc(s.category)}</span><h2>${esc(s.name)}</h2>
+    <span class="inst">${esc(s.institution)}</span><p>${esc(s.summary)}</p>
+    <span class="pills"><span class="pill">${esc(s.access.type)}</span>
+    <span class="pill ${noKey(s) ? "" : "warn"}">${noKey(s) ? "No sign-up" : "Needs sign-up"}</span>
+    ${fresh(s) ? `<span class="pill">Updated often</span>` : ""}${stale(s) ? `<span class="pill warn">No longer updated</span>` : ""}</span></button>`;
 }
 
-function card(s) {
-  const needsKey = !/^none/i.test(s.access.auth);
-  const stale = /no longer updated/i.test(s.update_frequency);
-  return `<article class="card">
-    <div class="cat">${esc(s.category)}</div>
-    <h2><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a></h2>
-    <div class="inst">${esc(s.institution)}</div>
-    <div>${esc(s.summary)}</div>
-    <div class="badges">
-      <span class="b">${esc(s.access.type)}</span>
-      <span class="b ${needsKey ? "warn" : ""}">${needsKey ? esc(s.access.auth) : "No sign-up"}</span>
-      <span class="b ${stale ? "warn" : ""}">${esc(s.update_frequency)}</span>
-    </div>
-    <div class="tags">${s.tags.map(esc).join(" · ")}</div>
-    <details><summary>What's in it</summary><p>${esc(s.contents)}</p></details>
-    <details><summary>How you can use it</summary><ul>${s.use_cases.map(u => `<li>${esc(u)}</li>`).join("")}</ul></details>
-    <details><summary>Access details</summary><dl>
-      <dt>Formats</dt><dd>${esc(s.access.formats.join(", "))}</dd>
-      <dt>Coverage</dt><dd>${esc(s.coverage)}</dd>
-      <dt>License</dt><dd>${esc(s.license)}</dd>
-      ${s.notes ? `<dt>Notes</dt><dd>${esc(s.notes)}</dd>` : ""}
-      <dt>Checked</dt><dd>${esc(s.last_checked)}</dd>
-    </dl></details>
-    <div class="links"><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">Open source</a>${s.access.api_docs ? `<a href="${esc(safeUrl(s.access.api_docs))}" target="_blank" rel="noopener">API docs</a>` : ""}</div>
-  </article>`;
+function detail(s) {
+  return `<div class="top"><span class="cat">${esc(s.category)}</span><button class="btn ghost" id="close">Close</button></div>
+  <h2>${esc(s.name)}</h2><div class="inst">${esc(s.institution)}</div>
+  <p class="lead">${esc(s.summary)}</p><div class="tags">${s.tags.map(esc).join(" · ")}</div>
+  <h3>What's in it</h3><p>${esc(s.contents)}</p>
+  <h3>How you can use it</h3><ul>${s.use_cases.map(u => `<li>${esc(u)}</li>`).join("")}</ul>
+  <h3>Access</h3><dl>
+    <dt>Type</dt><dd>${esc(s.access.type)}</dd><dt>Sign-up</dt><dd>${esc(s.access.auth)}</dd>
+    <dt>Formats</dt><dd>${esc(s.access.formats.join(", "))}</dd><dt>Updated</dt><dd>${esc(s.update_frequency)}</dd>
+    <dt>Coverage</dt><dd>${esc(s.coverage)}</dd><dt>License</dt><dd>${esc(s.license)}</dd>
+    ${s.notes ? `<dt>Notes</dt><dd>${esc(s.notes)}</dd>` : ""}<dt>Checked</dt><dd>${esc(s.last_checked)}</dd></dl>
+  <p class="go"><a class="btn" href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">Open source</a>${s.access.api_docs ? `<a class="btn ghost" href="${esc(safeUrl(s.access.api_docs))}" target="_blank" rel="noopener">API docs</a>` : ""}</p>`;
 }
+
+// Turns free-text update frequencies into a rank: 0 is real time, 9 is no longer updated.
+const FREQ = [[/no longer/i, 9], [/static/i, 8], [/real time|minute|hourly/i, 0], [/daily|continuous/i, 1], [/weekly/i, 2],
+  [/monthly/i, 3], [/quarterly|several|twice a year|periodic|ongoing|during each year/i, 4],
+  [/year or two|two years|2 years/i, 6], [/few years/i, 7], [/annual|yearly|each march/i, 5]];
+const freq = SOURCES.map(s => (FREQ.find(([re]) => re.test(s.update_frequency)) || [0, 7])[1]);
+const abc = (a, b) => a.localeCompare(b, undefined, { sensitivity: "base" });
+const SORTS = {
+  name: (a, b) => abc(SOURCES[a].name, SOURCES[b].name),
+  inst: (a, b) => abc(SOURCES[a].institution, SOURCES[b].institution) || abc(SOURCES[a].name, SOURCES[b].name),
+  cat: (a, b) => a - b,
+  freq: (a, b) => freq[a] - freq[b] || abc(SOURCES[a].name, SOURCES[b].name),
+  api: (a, b) => (+!SOURCES[a].access.type.includes("API")) - (+!SOURCES[b].access.type.includes("API")) || a - b
+};
 
 function render() {
-  document.querySelectorAll("#cats .chip").forEach(b => b.setAttribute("aria-pressed", String(b.textContent === state.cat)));
-  document.querySelectorAll("#access .chip").forEach(b => b.setAttribute("aria-pressed", String(b.textContent === state.access)));
-  const words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
-  const hits = SOURCES.filter(s =>
-    (!state.cat || s.category === state.cat) &&
-    (!state.access || accessFilters[state.access](s)) &&
-    words.every(w => haystack(s).includes(w)));
-  document.getElementById("count").textContent = `${hits.length} of ${SOURCES.length} sources`;
-  document.getElementById("list").innerHTML = hits.length ? hits.map(card).join("") : `<div class="empty">No sources match. Try fewer words or clear a filter.</div>`;
+  const c = $("cat").value, words = $("q").value.toLowerCase().split(/\s+/).filter(Boolean);
+  const res = words.map(wordRe), found = [];
+  SOURCES.forEach((s, i) => {
+    if ((!c || s.category === c) && (!$("api").checked || s.access.type.includes("API")) &&
+        (!$("open").checked || noKey(s)) && (!$("fresh").checked || fresh(s))) {
+      const sc = words.length ? score(i, words, res) : 1;
+      if (sc) found.push([sc, i]);
+    }
+  });
+  const by = $("sort").value;
+  if (SORTS[by]) found.sort((a, b) => SORTS[by](a[1], b[1]));
+  else if (words.length) found.sort((a, b) => b[0] - a[0] || a[1] - b[1]);
+  const hits = found.map(([, i]) => card(SOURCES[i], i));
+  $("count").textContent = `${hits.length} of ${SOURCES.length} sources`;
+  $("list").innerHTML = hits.length ? hits.join("") : `<div class="empty">No sources match. Try fewer words or clear a filter.</div>`;
 }
-document.getElementById("q").addEventListener("input", e => { state.q = e.target.value; render(); });
+
+function open(i) {
+  const s = SOURCES[i]; if (!s) return;
+  $("drawer").innerHTML = detail(s);
+  if (!$("drawer").open) $("drawer").showModal();
+  $("drawer").scrollTop = 0;
+  history.replaceState(null, "", "#" + encodeURIComponent(s.id));
+}
+function close() { $("drawer").close(); }
+$("drawer").addEventListener("close", () => history.replaceState(null, "", location.pathname + location.search));
+$("drawer").addEventListener("click", e => {
+  const r = $("drawer").getBoundingClientRect();
+  if (e.target.id === "close" || e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) close();
+});
+$("list").addEventListener("click", e => { const b = e.target.closest(".card"); if (b) open(+b.dataset.i); });
+["q", "cat", "sort", "api", "open", "fresh"].forEach(id => $(id).addEventListener("input", render));
 render();
+const start = decodeURIComponent(location.hash.slice(1));
+if (start) open(SOURCES.findIndex(s => s.id === start));
+}
 </script>
 </body>
 </html>
