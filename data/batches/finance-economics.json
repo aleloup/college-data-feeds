@@ -1,0 +1,1706 @@
+[
+  {
+    "id": "jln-uncertainty",
+    "name": "Macro and Financial Uncertainty Indexes (Jurado-Ludvigson-Ng)",
+    "institution": "New York University (Sydney Ludvigson)",
+    "category": "Finance & Markets",
+    "tags": [
+      "uncertainty",
+      "macro",
+      "volatility",
+      "US",
+      "monthly"
+    ],
+    "summary": "Monthly measures of how unpredictable the US economy and financial markets are, built from hundreds of series.",
+    "contents": "Monthly macro, real and financial uncertainty indexes at 1-, 3- and 12-month horizons, estimated from the forecast errors of large panels of economic and financial series. Includes past vintages and updated replication code.",
+    "use_cases": [
+      "Add an uncertainty regime filter to a trading or allocation model",
+      "Study how uncertainty shocks affect investment, hiring and stock returns",
+      "Compare news-based uncertainty indexes with a statistical one"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel (zipped)",
+        "CSV"
+      ]
+    },
+    "update_frequency": "About twice a year",
+    "coverage": "US, July 1960 onward",
+    "license": "Free to use; cite Jurado, Ludvigson and Ng (2015) and Ludvigson, Ma and Ng (2021)",
+    "url": "https://www.sydneyludvigson.com/macro-and-financial-uncertainty-indexes",
+    "notes": "Also mirrored on FRED/ALFRED. COVID-era spikes are adjusted in the current release.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "hkm-intermediary-capital",
+    "name": "Intermediary Capital Ratio and Risk Factor (He-Kelly-Manela)",
+    "institution": "Washington University in St. Louis and Reichman University (Asaf Manela), with Zhiguo He and Bryan Kelly",
+    "category": "Finance & Markets",
+    "tags": [
+      "asset pricing",
+      "intermediaries",
+      "factor models",
+      "banks",
+      "US"
+    ],
+    "summary": "The capital ratio of the big dealer banks and the matching risk factor that prices many asset classes.",
+    "contents": "Monthly and quarterly series for the market capital ratio of New York Fed primary dealers' holding companies, its innovations (the intermediary capital risk factor) and related returns, as used in 'Intermediary Asset Pricing: New Evidence from Many Asset Classes' (Journal of Financial Economics, 2017).",
+    "use_cases": [
+      "Test whether a strategy's returns load on dealer balance-sheet stress",
+      "Build a multi-asset factor model across stocks, bonds, options, FX and commodities",
+      "Track financial-sector capital as a stress indicator"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV"
+      ]
+    },
+    "update_frequency": "Updated periodically by the authors",
+    "coverage": "US, 1970 onward",
+    "license": "Free to use; cite He, Kelly and Manela (2017)",
+    "url": "https://asafmanela.github.io/papers/hkm/intermediarycapitalrisk/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "open-source-asset-pricing",
+    "name": "Open Source Asset Pricing (Chen-Zimmermann)",
+    "institution": "University of Cologne (Tom Zimmermann) with Andrew Chen",
+    "category": "Finance & Markets",
+    "tags": [
+      "stocks",
+      "anomalies",
+      "factor models",
+      "predictors",
+      "open source"
+    ],
+    "summary": "Free, reproducible data on about 200 published stock-return predictors, with the code that builds them.",
+    "contents": "Firm-level signals and long-short portfolio returns for roughly 200 cross-sectional predictors from the academic literature (value, momentum, accruals, investment and more), plus the Stata, Python and R code used to construct them from CRSP, Compustat and other sources.",
+    "use_cases": [
+      "Backtest published anomalies without rebuilding them",
+      "Screen for which signals still work out of sample",
+      "Feed hundreds of signals into a machine-learning return model"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "Parquet",
+        "Code (GitHub)"
+      ],
+      "api_docs": "https://github.com/OpenSourceAP/CrossSection"
+    },
+    "update_frequency": "About once a year",
+    "coverage": "US stocks, 1926 onward",
+    "license": "Free and open source; cite Chen and Zimmermann (2022)",
+    "url": "https://www.openassetpricing.com",
+    "notes": "Co-author Andrew Chen works at the Federal Reserve Board; the project itself is independent academic work. Some firm-level signals need your own CRSP access to rebuild, but portfolio returns are free.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "ypfs-banking-crisis-interventions",
+    "name": "Banking-Crisis Interventions Database (Metrick-Schmelzing)",
+    "institution": "Yale University (Yale Program on Financial Stability)",
+    "category": "Finance & Markets",
+    "tags": [
+      "banking crises",
+      "bailouts",
+      "financial stability",
+      "history",
+      "global"
+    ],
+    "summary": "A record of government and central bank rescues in banking crises going back more than 750 years.",
+    "contents": "Roughly 1,900 crisis interventions such as lender-of-last-resort lending, guarantees, recapitalizations, asset purchases and bank holidays, coded by type, country and year, from 1257 to 2019.",
+    "use_cases": [
+      "Compare how governments respond to banking panics",
+      "Study which rescue tools came before recoveries",
+      "Add crisis-response history to a macro risk model"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel"
+      ]
+    },
+    "update_frequency": "Static research dataset",
+    "coverage": "138 countries, 1257 to 2019",
+    "license": "Free to use; cite Metrick and Schmelzing (2021)",
+    "url": "https://som.yale.edu/centers/program-on-financial-stability/metrick-schmelzing-paper-and-database",
+    "notes": "YPFS also publishes a free Resource Library of documents on modern crisis interventions.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "yale-icf-historical-data",
+    "name": "Historical Financial Research Data",
+    "institution": "Yale University (International Center for Finance, William Goetzmann)",
+    "category": "Finance & Markets",
+    "tags": [
+      "stocks",
+      "history",
+      "NYSE",
+      "London",
+      "prices"
+    ],
+    "summary": "Hand-collected historical stock prices and dividends from early exchanges, before CRSP begins.",
+    "contents": "Monthly price and dividend data for New York Stock Exchange stocks from 1815 to 1925, plus other historical collections such as London Stock Exchange, St. Petersburg exchange and early bond and real-estate series compiled by Yale researchers.",
+    "use_cases": [
+      "Extend equity-premium studies before 1926",
+      "Study bubbles and crashes in the 1800s",
+      "Teach financial history with real price data"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel",
+        "TXT"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "NYSE 1815 to 1925; other markets vary",
+    "license": "Free for research; cite the source papers",
+    "url": "https://som.yale.edu/centers/international-center-for-finance/data/historical-financial-research-data",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "cambridge-digital-money-dashboard",
+    "name": "Cambridge Digital Money Dashboard",
+    "institution": "University of Cambridge (Judge Business School, Cambridge Centre for Alternative Finance)",
+    "category": "Finance & Markets",
+    "tags": [
+      "crypto",
+      "stablecoins",
+      "digital money",
+      "flows",
+      "regulation"
+    ],
+    "summary": "Near-real-time tracking of the major dollar stablecoins: supply, transfers, peg stability and cross-border flows.",
+    "contents": "Supply, transfer volume and velocity for ten large USD-pegged stablecoins, estimated flows between countries, peg deviations, reserve composition from audit reports, and a timeline of regulatory events and issuer terms.",
+    "use_cases": [
+      "Monitor stablecoin growth as a crypto liquidity signal",
+      "Spot de-pegging events and reserve risk",
+      "Research where stablecoins move geographically"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Interactive charts",
+        "CSV"
+      ]
+    },
+    "update_frequency": "Near real time for on-chain metrics",
+    "coverage": "10 USD stablecoins; global flows",
+    "license": "CC BY-NC-SA 4.0",
+    "url": "https://ccaf.io/cdmd",
+    "notes": "Companion to the Cambridge Bitcoin Electricity Consumption Index already in the catalog. Non-commercial license.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "firm-level-risk",
+    "name": "Firm-Level Political, Brexit and Epidemic Risk",
+    "institution": "Boston University, Tilburg University, London Business School and Frankfurt School (Hassan, Hollander, van Lent, Tahoun)",
+    "category": "Finance & Markets",
+    "tags": [
+      "text data",
+      "earnings calls",
+      "political risk",
+      "firms",
+      "global"
+    ],
+    "summary": "Quarterly firm-level risk and sentiment scores built from earnings call transcripts.",
+    "contents": "Measures of political risk and sentiment, Brexit exposure, and exposure to epidemics (COVID-19, SARS, H1N1, Ebola, Zika, MERS) for more than 11,000 listed firms in 81 countries, computed from conference call text.",
+    "use_cases": [
+      "Add political-risk exposure to a stock screen",
+      "Study how policy uncertainty affects hiring and investment",
+      "Measure which firms were hit hardest by COVID-19"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "11,000+ firms in 81 countries, 2002 to 2021",
+    "license": "Free for research; cite Hassan et al. (2019, QJE)",
+    "url": "https://sites.google.com/view/firmrisk",
+    "notes": "Free historical data ends in 2021. Ongoing updates moved to a commercial partner (NL Analytics).",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "kpss-patent-values",
+    "name": "KPSS Patent Values and Innovation Data",
+    "institution": "MIT Sloan, Northwestern, Stanford and Indiana University (Kogan, Papanikolaou, Seru, Stoffman)",
+    "category": "Finance & Markets",
+    "tags": [
+      "innovation",
+      "patents",
+      "stocks",
+      "firms",
+      "US"
+    ],
+    "summary": "The stock-market value of every US patent granted to a public company since 1926.",
+    "contents": "Patent-level economic value estimated from stock-price reactions to patent grants, firm-level innovation measures, and a link file matching patents to CRSP permanent company numbers.",
+    "use_cases": [
+      "Measure a company's innovation output in dollars",
+      "Study whether innovation predicts returns or growth",
+      "Link patents to stock data without building a match yourself"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "Stata"
+      ]
+    },
+    "update_frequency": "Updated periodically (now through the early 2020s)",
+    "coverage": "US patents granted to public firms, 1926 onward",
+    "license": "Free for research; cite Kogan et al. (2017, QJE)",
+    "url": "https://github.com/KPSS2017",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "public-plans-data",
+    "name": "Public Plans Data",
+    "institution": "Boston College (Center for Retirement Research), with MissionSquare Research Institute, NASRA and GFOA",
+    "category": "Finance & Markets",
+    "tags": [
+      "pensions",
+      "public finance",
+      "state and local",
+      "investments",
+      "US"
+    ],
+    "summary": "Plan-level financial data on about 200 large US state and local government pension plans.",
+    "contents": "Annual assets, liabilities, funded ratios, investment returns and asset allocation, assumed returns, contributions, membership and benefit rules for public pension plans covering most US public-sector workers.",
+    "use_cases": [
+      "Compare pension funding health across states and cities",
+      "Study public-pension investment returns and risk-taking",
+      "Analyze municipal credit risk from pension debt"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "Excel"
+      ]
+    },
+    "update_frequency": "Annual",
+    "coverage": "About 200 US state and local plans, 2001 onward",
+    "license": "Free to use with attribution",
+    "url": "https://publicplansdata.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "jacks-commodity-prices",
+    "name": "Long-Run Real Commodity Prices (Jacks)",
+    "institution": "Simon Fraser University (David Jacks)",
+    "category": "Finance & Markets",
+    "tags": [
+      "commodities",
+      "prices",
+      "history",
+      "supercycles",
+      "global"
+    ],
+    "summary": "Real prices for 40-plus commodities back to 1850, used to study booms, busts and supercycles.",
+    "contents": "Annual real price series for over 40 commodities including grains, metals, energy and soft commodities, deflated to a common base, as used in 'From Boom to Bust: A Typology of Real Commodity Prices in the Long Run'.",
+    "use_cases": [
+      "Study commodity supercycles and mean reversion",
+      "Put today's commodity prices in long-run context",
+      "Backtest long-horizon commodity strategies"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel"
+      ]
+    },
+    "update_frequency": "Updated occasionally by the author",
+    "coverage": "40+ commodities, 1850 onward",
+    "license": "Free for research; cite Jacks (2019)",
+    "url": "https://www.sfu.ca/~djacks/data/boombust/index.html",
+    "notes": "Replication files are also on openICPSR.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "kof-globalisation-index",
+    "name": "KOF Globalisation Index",
+    "institution": "ETH Zurich (KOF Swiss Economic Institute)",
+    "category": "Economics & Trade",
+    "tags": [
+      "globalization",
+      "trade",
+      "finance",
+      "countries",
+      "index"
+    ],
+    "summary": "Country scores for economic, social and political globalization, updated every year.",
+    "contents": "An overall globalization index and sub-indexes for trade, financial, interpersonal, informational, cultural and political globalization, in both de facto and de jure versions, for about 200 countries.",
+    "use_cases": [
+      "Control for openness in cross-country research",
+      "Compare how globalized countries are over time",
+      "Study whether globalization relates to growth or inequality"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel",
+        "Stata"
+      ]
+    },
+    "update_frequency": "Annual",
+    "coverage": "About 200 countries, 1970 onward",
+    "license": "Free to use; cite Gygli, Haelg, Potrafke and Sturm (2019)",
+    "url": "https://kof.ethz.ch/en/forecasts-and-indicators/indicators/kof-globalisation-index.html",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "kof-economic-barometer",
+    "name": "KOF Economic Barometer and Datenservice API",
+    "institution": "ETH Zurich (KOF Swiss Economic Institute)",
+    "category": "Economics & Trade",
+    "tags": [
+      "leading indicators",
+      "business cycle",
+      "Switzerland",
+      "surveys",
+      "API"
+    ],
+    "summary": "Switzerland's main monthly leading indicator, plus KOF's survey data through a free API.",
+    "contents": "The monthly KOF Economic Barometer, the Global Economic Barometers, and KOF business tendency survey series for Switzerland, all available through the KOF Datenservice API.",
+    "use_cases": [
+      "Nowcast Swiss and European growth",
+      "Add a leading indicator to a macro model",
+      "Pull survey series directly into R or Python"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "JSON",
+        "Excel"
+      ],
+      "api_docs": "https://github.com/KOF-ch/kofdata"
+    },
+    "update_frequency": "Monthly",
+    "coverage": "Switzerland from 1991; global barometers",
+    "license": "Free to use with attribution",
+    "url": "https://kof.ethz.ch/en/forecasts-and-indicators/indicators/kof-economic-barometer.html",
+    "notes": "Also published on opendata.swiss.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "wiod",
+    "name": "World Input-Output Database (WIOD)",
+    "institution": "University of Groningen (Groningen Growth and Development Centre)",
+    "category": "Economics & Trade",
+    "tags": [
+      "input-output",
+      "trade",
+      "value chains",
+      "industries",
+      "countries"
+    ],
+    "summary": "World input-output tables that trace how goods and services flow between industries and countries.",
+    "contents": "Annual world input-output tables for 43 countries plus a rest-of-world region and 56 industries, national input-output tables, and socio-economic accounts on employment, capital and wages (2016 release, covering 2000 to 2014).",
+    "use_cases": [
+      "Measure value added in trade and global value chains",
+      "Model how a shock in one country spreads through supply chains",
+      "Study offshoring and structural change"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel",
+        "Stata",
+        "R"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "43 countries and 56 industries, 2000 to 2014",
+    "license": "CC BY 4.0; cite Timmer et al. (2015)",
+    "url": "https://www.rug.nl/ggdc/valuechain/wiod/",
+    "notes": "Newer value-chain data from GGDC lives in its other databases already in the catalog.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "ucd-center-international-data",
+    "name": "Center for International Data (Feenstra trade data)",
+    "institution": "University of California, Davis (Center for International Data, Robert Feenstra)",
+    "category": "Economics & Trade",
+    "tags": [
+      "trade",
+      "imports",
+      "exports",
+      "bilateral",
+      "history"
+    ],
+    "summary": "Classic bilateral world trade flows and US import and export data by product.",
+    "contents": "World bilateral trade flows by SITC product for 1962 to 2000, US imports and exports by product and partner, US-Canada trade data, and related tariff and concordance files.",
+    "use_cases": [
+      "Run gravity-model and trade-policy research on historical data",
+      "Study how trade patterns changed after 1960",
+      "Map product codes between classification systems"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Stata",
+        "CSV",
+        "ZIP"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "World 1962 to 2000; US files vary",
+    "license": "Free for research; cite the source papers",
+    "url": "https://cid.ucdavis.edu",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "romer-romer-shocks",
+    "name": "Romer and Romer Monetary and Tax Shocks",
+    "institution": "University of California, Berkeley (Christina and David Romer)",
+    "category": "Economics & Trade",
+    "tags": [
+      "monetary policy",
+      "fiscal policy",
+      "shocks",
+      "narrative",
+      "US"
+    ],
+    "summary": "Widely used narrative measures of US monetary policy and tax shocks.",
+    "contents": "Monthly monetary policy shocks derived from Federal Reserve forecasts and intended rate changes, narrative dates of contractionary Fed actions, and a narrative series of postwar US tax changes classified by motive.",
+    "use_cases": [
+      "Estimate how interest-rate shocks move output and prices",
+      "Test macro models against identified policy shocks",
+      "Study the effect of tax changes on growth"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel",
+        "PDF"
+      ]
+    },
+    "update_frequency": "Updated occasionally by the authors",
+    "coverage": "US, 1947 onward (varies by series)",
+    "license": "Free to use; cite the Romer and Romer papers",
+    "url": "https://eml.berkeley.edu/~cromer/",
+    "notes": "Updated monetary shock series are also posted on openICPSR.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "ramey-data",
+    "name": "Valerie Ramey Macroeconomic Data",
+    "institution": "University of California, San Diego (Valerie Ramey)",
+    "category": "Economics & Trade",
+    "tags": [
+      "fiscal policy",
+      "defense spending",
+      "shocks",
+      "history",
+      "US"
+    ],
+    "summary": "Historical US macro data and defense news shocks used to study government spending multipliers.",
+    "contents": "Quarterly US data back to 1889 on GDP, government spending and taxes, narrative defense news shocks, and the datasets behind Ramey's work on fiscal multipliers and macroeconomic shocks.",
+    "use_cases": [
+      "Estimate government spending multipliers",
+      "Study wartime spending and the economy",
+      "Replicate leading fiscal-policy papers"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel",
+        "Stata"
+      ]
+    },
+    "update_frequency": "Updated occasionally by the author",
+    "coverage": "US, 1889 onward",
+    "license": "Free to use; cite the source papers",
+    "url": "https://econweb.ucsd.edu/~vramey/research.html",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "barro-data-sets",
+    "name": "Barro Macroeconomic Data Sets (Barro-Ursua)",
+    "institution": "Harvard University (Robert Barro)",
+    "category": "Economics & Trade",
+    "tags": [
+      "GDP",
+      "consumption",
+      "disasters",
+      "history",
+      "countries"
+    ],
+    "summary": "Long-run per-capita GDP and consumption series used to study rare economic disasters.",
+    "contents": "The Barro-Ursua data on per-capita GDP and consumption for about 40 countries back to the 1800s, plus data sets on the 1918 influenza pandemic, religion and economic growth, and other Barro research.",
+    "use_cases": [
+      "Measure the size and frequency of economic disasters",
+      "Calibrate disaster-risk asset pricing models",
+      "Study pandemics and wars in long-run data"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel"
+      ]
+    },
+    "update_frequency": "Updated occasionally",
+    "coverage": "About 40 countries, 1800s to 2000s",
+    "license": "Free for research; cite Barro and Ursua (2008)",
+    "url": "https://barro.scholars.harvard.edu/data_sets",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "gpih",
+    "name": "Global Price and Income History Group",
+    "institution": "University of California, Davis (Peter Lindert)",
+    "category": "Economics & Trade",
+    "tags": [
+      "prices",
+      "wages",
+      "history",
+      "living standards",
+      "global"
+    ],
+    "summary": "Historical price, wage and income data for many countries, mostly before 1950.",
+    "contents": "Hundreds of files on historical commodity prices, wages, incomes, land rents and price indexes for Europe, Asia, the Americas and Africa, assembled by economic historians.",
+    "use_cases": [
+      "Compare real wages across centuries and countries",
+      "Build long-run inflation or cost-of-living series",
+      "Teach economic history with original data"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "Global, roughly 1200s to 1900s",
+    "license": "Free for research; cite the original contributors",
+    "url": "https://gpih.ucdavis.edu/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "clio-infra",
+    "name": "Clio Infra",
+    "institution": "Utrecht University and the International Institute of Social History",
+    "category": "Economics & Trade",
+    "tags": [
+      "history",
+      "GDP",
+      "inequality",
+      "institutions",
+      "countries"
+    ],
+    "summary": "Long-run country data on income, prices, inequality, health, education and institutions since 1500.",
+    "contents": "About 60 indicators such as GDP per capita, real wages, inflation, gold standard membership, inequality, life expectancy, education and democracy, for countries worldwide over five centuries.",
+    "use_cases": [
+      "Add long-run history to cross-country research",
+      "Compare development paths of countries",
+      "Study inflation and monetary regimes over centuries"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel",
+        "CSV"
+      ]
+    },
+    "update_frequency": "Irregular",
+    "coverage": "Global, 1500 to about 2010s",
+    "license": "Free to use; cite Clio Infra and the indicator authors",
+    "url": "https://clio-infra.eu",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "eichengreen-data",
+    "name": "Barry Eichengreen Data Sets",
+    "institution": "University of California, Berkeley (Barry Eichengreen)",
+    "category": "Economics & Trade",
+    "tags": [
+      "central banks",
+      "currencies",
+      "reserves",
+      "Great Depression",
+      "history"
+    ],
+    "summary": "Data on central bank transparency, international currencies and reserves, and the Great Depression.",
+    "contents": "Central bank transparency indexes (Dincer-Eichengreen-Geraats) for about 100 central banks, the Global Currencies Database, long-run currency composition of foreign exchange reserves, Asian bond market data and Great Depression data sets.",
+    "use_cases": [
+      "Compare how transparent central banks are",
+      "Study the dollar's role as a reserve currency",
+      "Research the Great Depression with original data"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel"
+      ]
+    },
+    "update_frequency": "Updated occasionally",
+    "coverage": "Varies by dataset (1890s onward)",
+    "license": "Free for research; cite the source papers",
+    "url": "https://eml.berkeley.edu/~eichengr/data.shtml",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "romelli-cbi",
+    "name": "Central Bank Independence Data (Romelli)",
+    "institution": "Trinity College Dublin (Davide Romelli)",
+    "category": "Economics & Trade",
+    "tags": [
+      "central banks",
+      "independence",
+      "monetary policy",
+      "institutions",
+      "countries"
+    ],
+    "summary": "A yearly index of legal central bank independence for about 155 countries.",
+    "contents": "The Central Bank Independence Extended (CBIE) index and its components (governor, policy, objectives, lending, finances, reporting) coded from central bank laws, with each reform dated.",
+    "use_cases": [
+      "Study whether central bank independence lowers inflation",
+      "Track political pressure on central banks",
+      "Add institutional quality to sovereign-risk models"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel",
+        "Stata",
+        "CSV"
+      ]
+    },
+    "update_frequency": "Updated about every 1 to 2 years",
+    "coverage": "About 155 countries, 1972 onward",
+    "license": "Free to use; cite Romelli (2022, 2024)",
+    "url": "https://dromelli.github.io/cbidata",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "irr-exchange-rate-regimes",
+    "name": "Exchange Rate Regime Classification (Ilzetzki-Reinhart-Rogoff)",
+    "institution": "Harvard University and the London School of Economics (Reinhart, Rogoff, Ilzetzki)",
+    "category": "Economics & Trade",
+    "tags": [
+      "exchange rates",
+      "currency regimes",
+      "anchor currencies",
+      "monetary policy",
+      "countries"
+    ],
+    "summary": "The standard de facto classification of exchange rate regimes and anchor currencies.",
+    "contents": "Monthly and annual de facto exchange rate regime codes (pegs, bands, managed floats, free floats, freely falling), anchor currencies, and parallel-market exchange rates for nearly 200 countries.",
+    "use_cases": [
+      "Study how currency regimes affect inflation and crises",
+      "Identify countries pegged to the dollar or euro",
+      "Build a currency-risk model for emerging markets"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel"
+      ]
+    },
+    "update_frequency": "Updated every few years",
+    "coverage": "About 190 countries, 1940s onward",
+    "license": "Free for research; cite Ilzetzki, Reinhart and Rogoff (2019)",
+    "url": "https://carmenreinhart.com/exchange-rate/",
+    "notes": "Separate from the Reinhart-Rogoff crisis data already in the catalog.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "aiddata-china-development-finance",
+    "name": "Global Chinese Development Finance Dataset (AidData)",
+    "institution": "William & Mary (AidData research lab)",
+    "category": "Economics & Trade",
+    "tags": [
+      "China",
+      "development finance",
+      "loans",
+      "grants",
+      "projects"
+    ],
+    "summary": "Project-level records of Chinese government loans and grants to developing countries.",
+    "contents": "Version 3.0 tracks about 21,000 projects worth roughly 1.3 trillion dollars across 165 countries from 2000 to 2021, with lender, borrower, terms, sector and status, plus a geocoded version with project locations.",
+    "use_cases": [
+      "Measure a country's exposure to Chinese lending",
+      "Study debt sustainability and hidden debt",
+      "Map infrastructure projects on the ground"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel",
+        "CSV",
+        "GeoJSON"
+      ]
+    },
+    "update_frequency": "Every few years",
+    "coverage": "165 countries, 2000 to 2021",
+    "license": "Free to use; cite AidData",
+    "url": "https://www.aiddata.org/data/aiddatas-global-chinese-development-finance-dataset-version-3-0",
+    "notes": "Geocoded version on GitHub: github.com/aiddata/gcdf-geospatial-data.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "bu-chinese-loans-africa",
+    "name": "Chinese Loans to Africa Database",
+    "institution": "Boston University (Global Development Policy Center)",
+    "category": "Economics & Trade",
+    "tags": [
+      "China",
+      "Africa",
+      "sovereign debt",
+      "loans",
+      "development"
+    ],
+    "summary": "Every known Chinese loan to African governments and state-owned firms since 2000.",
+    "contents": "Loan-level data on more than 1,300 loans from Chinese lenders to African borrowers, with lender, borrower, amount, sector and year.",
+    "use_cases": [
+      "Track African sovereign debt owed to China",
+      "Study infrastructure financing by sector",
+      "Support debt-restructuring analysis"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel"
+      ]
+    },
+    "update_frequency": "Annual",
+    "coverage": "49 African countries and regional bodies, 2000 onward",
+    "license": "Free to use; cite the BU Global Development Policy Center",
+    "url": "https://www.bu.edu/gdp/research/databases/global-china-databases/",
+    "notes": "The same page links BU's other Global China databases, including Chinese loans to Latin America.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "bu-china-overseas-development-finance",
+    "name": "China's Overseas Development Finance Database",
+    "institution": "Boston University (Global Development Policy Center)",
+    "category": "Economics & Trade",
+    "tags": [
+      "China",
+      "development banks",
+      "loans",
+      "energy",
+      "global"
+    ],
+    "summary": "Loans from China's two policy banks, China Development Bank and Export-Import Bank of China, worldwide.",
+    "contents": "Loan-level commitments by China Development Bank and the Export-Import Bank of China to governments and state-owned entities, with country, sector, amount and year.",
+    "use_cases": [
+      "Compare Chinese policy-bank lending across regions",
+      "Study energy and infrastructure financing",
+      "Track trends in Belt and Road lending"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel"
+      ]
+    },
+    "update_frequency": "Annual",
+    "coverage": "Global, 2008 onward",
+    "license": "Free to use; cite the BU Global Development Policy Center",
+    "url": "https://www.bu.edu/gdp/chinas-overseas-development-finance-database-data-download",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "yale-budget-lab-tariffs",
+    "name": "Budget Lab Tariff Tracker (State of U.S. Tariffs)",
+    "institution": "Yale University (The Budget Lab)",
+    "category": "Economics & Trade",
+    "tags": [
+      "tariffs",
+      "trade policy",
+      "prices",
+      "US",
+      "daily"
+    ],
+    "summary": "Daily US effective tariff rates by country and product, with projected price and growth effects.",
+    "contents": "Daily statutory and effective US tariff rates by trading partner and product, estimates of effects on prices, household costs and GDP, and an open-source tariff-rate tracking tool.",
+    "use_cases": [
+      "Track the current effective US tariff rate",
+      "Estimate which goods and partners are most affected",
+      "Feed tariff paths into inflation forecasts"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Interactive charts",
+        "CSV",
+        "Code (GitHub)"
+      ]
+    },
+    "update_frequency": "Updated as policy changes, often weekly",
+    "coverage": "US, 2025 onward with historical comparison",
+    "license": "Free to use with attribution",
+    "url": "https://budgetlab.yale.edu/research/state-us-tariffs",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "realtime-inequality",
+    "name": "Realtime Inequality",
+    "institution": "University of California, Berkeley (Blanchet, Saez, Zucman)",
+    "category": "Economics & Trade",
+    "tags": [
+      "inequality",
+      "income",
+      "wealth",
+      "US",
+      "monthly"
+    ],
+    "summary": "US income and wealth distribution updated monthly, soon after official GDP data come out.",
+    "contents": "Monthly and quarterly estimates of pre-tax and post-tax income and wealth by group (bottom 50%, middle 40%, top 10%, top 1% and more), consistent with national accounts.",
+    "use_cases": [
+      "See who benefits from growth in near real time",
+      "Study how recessions and stimulus hit different income groups",
+      "Track the wealth of the top 1%"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Interactive charts",
+        "CSV"
+      ]
+    },
+    "update_frequency": "Monthly",
+    "coverage": "US, 1976 onward",
+    "license": "Free to use; cite Blanchet, Saez and Zucman (2022)",
+    "url": "https://realtimeinequality.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "unionstats",
+    "name": "Union Membership and Coverage Database (Unionstats)",
+    "institution": "Georgia State University and Trinity University (Barry Hirsch and David Macpherson)",
+    "category": "Economics & Trade",
+    "tags": [
+      "labor",
+      "unions",
+      "wages",
+      "US",
+      "states"
+    ],
+    "summary": "The standard source for US union membership and coverage rates by state, industry and occupation.",
+    "contents": "Annual union membership, coverage, density and employment from the Current Population Survey, broken out by state, metro area, industry, occupation and sector, plus union wage premiums.",
+    "use_cases": [
+      "Compare unionization rates across states and industries",
+      "Study how union decline relates to wages",
+      "Add labor-market context to regional analysis"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel",
+        "HTML tables"
+      ]
+    },
+    "update_frequency": "Annual",
+    "coverage": "US, 1973 onward (state data from 1983)",
+    "license": "Free to use; cite Hirsch and Macpherson",
+    "url": "https://unionstats.com",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "dorn-data",
+    "name": "David Dorn Data Page",
+    "institution": "University of Zurich (David Dorn)",
+    "category": "Economics & Trade",
+    "tags": [
+      "labor",
+      "trade",
+      "China shock",
+      "local labor markets",
+      "US"
+    ],
+    "summary": "Crosswalks and data behind the 'China shock' and local labor market research.",
+    "contents": "Commuting-zone crosswalks for US counties and Census areas, consistent occupation codes, import-exposure measures and replication data from Autor, Dorn and Hanson and related papers.",
+    "use_cases": [
+      "Build local labor market panels from Census data",
+      "Measure regional exposure to imports",
+      "Replicate China-shock studies"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Stata",
+        "Excel"
+      ]
+    },
+    "update_frequency": "Updated occasionally",
+    "coverage": "US, 1950 onward (varies)",
+    "license": "Free for research; cite the source papers",
+    "url": "https://www.ddorn.net/data.htm",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "autor-data-archive",
+    "name": "David Autor Data Archive",
+    "institution": "Massachusetts Institute of Technology (David Autor)",
+    "category": "Economics & Trade",
+    "tags": [
+      "labor",
+      "wages",
+      "automation",
+      "trade",
+      "occupations"
+    ],
+    "summary": "Replication data on wages, occupations, automation and trade from MIT's David Autor.",
+    "contents": "Data and code from papers on wage inequality, job polarization, task content of occupations, computerization, the China trade shock and new work.",
+    "use_cases": [
+      "Measure the routine-task content of jobs",
+      "Study automation's effect on employment",
+      "Replicate leading labor economics papers"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Stata",
+        "ZIP"
+      ]
+    },
+    "update_frequency": "Updated as papers are published",
+    "coverage": "US, mostly 1950 onward",
+    "license": "Free for research; cite the source papers",
+    "url": "https://economics.mit.edu/people/faculty/david-h-autor/data-archive",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "dingel-neiman-wfh",
+    "name": "Work-from-Home Feasibility by Occupation (Dingel-Neiman)",
+    "institution": "University of Chicago (Booth School of Business)",
+    "category": "Economics & Trade",
+    "tags": [
+      "labor",
+      "remote work",
+      "occupations",
+      "O*NET",
+      "countries"
+    ],
+    "summary": "Which jobs can be done from home, coded for every US occupation.",
+    "contents": "A teleworkability score for each US occupation built from O*NET, and the share of jobs that can be done at home by metro area, industry and country.",
+    "use_cases": [
+      "Estimate how many jobs in a region can go remote",
+      "Study remote work's effect on real estate or cities",
+      "Map occupation risk in a downturn"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "Code (GitHub)"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "US occupations and metros; 85 countries",
+    "license": "Free and open source; cite Dingel and Neiman (2020)",
+    "url": "https://github.com/jdingel/DingelNeiman-workathome",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "swaa",
+    "name": "Survey of Working Arrangements and Attitudes (SWAA)",
+    "institution": "Stanford University, ITAM and the University of Chicago (Barrero, Bloom, Davis)",
+    "category": "Economics & Trade",
+    "tags": [
+      "remote work",
+      "labor",
+      "survey",
+      "US",
+      "monthly"
+    ],
+    "summary": "The main monthly survey tracking how much Americans work from home.",
+    "contents": "Monthly survey data on work-from-home days, employer plans, commuting, productivity views and attitudes from tens of thousands of US workers, with charts and microdata.",
+    "use_cases": [
+      "Track the share of days worked from home",
+      "Model office demand and commercial real estate",
+      "Study remote work by industry, income and education"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free registration",
+      "formats": [
+        "Excel",
+        "CSV",
+        "Stata"
+      ]
+    },
+    "update_frequency": "Monthly",
+    "coverage": "US, May 2020 onward",
+    "license": "Free for research; cite Barrero, Bloom and Davis (2021)",
+    "url": "https://wfhresearch.com/data/",
+    "notes": "Summary charts are open. Microdata needs a free sign-up on the site.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "labor-action-tracker",
+    "name": "Labor Action Tracker",
+    "institution": "Cornell University (ILR School) and University of Illinois Urbana-Champaign (School of Labor and Employment Relations)",
+    "category": "Economics & Trade",
+    "tags": [
+      "labor",
+      "strikes",
+      "protests",
+      "unions",
+      "US"
+    ],
+    "summary": "A live database of US strikes and labor protests, with an annual report.",
+    "contents": "Event-level records of strikes and protests in the US, with employer, industry, location, dates, number of workers, union and demands.",
+    "use_cases": [
+      "Track strike activity as a labor-market signal",
+      "Study strikes by industry and region",
+      "Monitor labor risk for a company or sector"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Interactive map",
+        "CSV"
+      ]
+    },
+    "update_frequency": "Continuously updated",
+    "coverage": "US, 2021 onward",
+    "license": "Free to use; cite the ILR-LER Labor Action Tracker",
+    "url": "https://striketracker.ilr.cornell.edu",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "ukcpr-welfare-data",
+    "name": "UKCPR National Welfare Data",
+    "institution": "University of Kentucky (Center for Poverty Research)",
+    "category": "Economics & Trade",
+    "tags": [
+      "poverty",
+      "welfare",
+      "minimum wage",
+      "states",
+      "US"
+    ],
+    "summary": "State-by-year data on welfare, food assistance, Medicaid, minimum wages and the economy.",
+    "contents": "Annual state-level panel of AFDC/TANF, SNAP, Medicaid, SSI and EITC caseloads and benefits, state minimum wages, unemployment, poverty rates and political variables.",
+    "use_cases": [
+      "Study how state policies affect poverty",
+      "Use a ready-made state panel for policy research",
+      "Compare safety-net generosity across states"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel",
+        "Stata"
+      ]
+    },
+    "update_frequency": "Annual",
+    "coverage": "50 states and DC, 1980 onward",
+    "license": "Free to use; cite UKCPR",
+    "url": "https://ukcpr.uky.edu/resources/national-welfare-data",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "cpsp-poverty-data",
+    "name": "Monthly and Historical Poverty Data (CPSP)",
+    "institution": "Columbia University (Center on Poverty and Social Policy)",
+    "category": "Economics & Trade",
+    "tags": [
+      "poverty",
+      "inequality",
+      "safety net",
+      "US",
+      "monthly"
+    ],
+    "summary": "Monthly US poverty rates and a historical Supplemental Poverty Measure back to 1967.",
+    "contents": "Monthly poverty estimates under the Supplemental Poverty Measure, including effects of tax credits and benefits, and a historical SPM series by demographic group.",
+    "use_cases": [
+      "Track poverty in near real time",
+      "Measure how policies like the Child Tax Credit change poverty",
+      "Study long-run poverty trends"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel",
+        "CSV"
+      ]
+    },
+    "update_frequency": "Monthly",
+    "coverage": "US; monthly from 2019, historical from 1967",
+    "license": "Free to use; cite CPSP",
+    "url": "https://povertycenter.columbia.edu/access-our-data",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "world-management-survey",
+    "name": "World Management Survey",
+    "institution": "Stanford, Harvard, MIT and the London School of Economics (Bloom, Sadun, Van Reenen)",
+    "category": "Economics & Trade",
+    "tags": [
+      "management",
+      "productivity",
+      "firms",
+      "surveys",
+      "countries"
+    ],
+    "summary": "Interview-based scores of management quality in thousands of firms, hospitals and schools.",
+    "contents": "Management practice scores on monitoring, targets and incentives for more than 15,000 organizations in manufacturing, retail, healthcare and education across about 35 countries.",
+    "use_cases": [
+      "Study how management drives productivity",
+      "Compare management quality across countries",
+      "Use as a firm-level control in research"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free registration",
+      "formats": [
+        "Stata",
+        "Excel"
+      ]
+    },
+    "update_frequency": "Irregular survey waves",
+    "coverage": "About 35 countries, 2004 to 2014 (main waves)",
+    "license": "Free for research; cite the WMS papers",
+    "url": "https://worldmanagementsurvey.org",
+    "notes": "Public data needs a free login. Restricted firm identifiers need a separate request.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "metroverse",
+    "name": "Metroverse",
+    "institution": "Harvard University (Growth Lab, Kennedy School)",
+    "category": "Economics & Trade",
+    "tags": [
+      "cities",
+      "economic complexity",
+      "industries",
+      "jobs",
+      "global"
+    ],
+    "summary": "Economic structure and growth opportunities for about 1,000 cities worldwide.",
+    "contents": "Industry composition, employment by sector, economic complexity, industry space and suggested growth industries for metro areas around the world.",
+    "use_cases": [
+      "Compare a city's industry mix with peers",
+      "Find industries a city could grow into",
+      "Support economic development planning"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Interactive charts",
+        "CSV"
+      ]
+    },
+    "update_frequency": "Updated periodically",
+    "coverage": "About 1,000 cities worldwide",
+    "license": "Free to use; cite the Harvard Growth Lab",
+    "url": "https://metroverse.hks.harvard.edu",
+    "notes": "City-level companion to the Atlas of Economic Complexity already in the catalog.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "stats-indiana",
+    "name": "STATS Indiana",
+    "institution": "Indiana University (Kelley School of Business, Indiana Business Research Center)",
+    "category": "Economics & Trade",
+    "tags": [
+      "regional data",
+      "employment",
+      "income",
+      "Indiana",
+      "counties"
+    ],
+    "summary": "Indiana's official statistical portal for counties, cities and regions.",
+    "contents": "County and city profiles and time series on population, employment, wages, income, housing, education, taxes and industry for Indiana, drawn from federal and state sources.",
+    "use_cases": [
+      "Build a county economic profile",
+      "Compare Indiana regions over time",
+      "Pull local data for site selection"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel",
+        "CSV"
+      ]
+    },
+    "update_frequency": "Continuously updated as sources release",
+    "coverage": "Indiana counties and cities",
+    "license": "Free to use with attribution",
+    "url": "https://www.stats.indiana.edu",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "statsamerica",
+    "name": "StatsAmerica",
+    "institution": "Indiana University (Kelley School of Business, Indiana Business Research Center), funded by the US Economic Development Administration",
+    "category": "Economics & Trade",
+    "tags": [
+      "regional data",
+      "economic development",
+      "counties",
+      "innovation",
+      "US"
+    ],
+    "summary": "National county-level economic data and tools for regional development.",
+    "contents": "County, metro and state profiles; innovation intelligence indexes; distress criteria; industry clusters; and time series on jobs, income and demographics for the whole US.",
+    "use_cases": [
+      "Compare US counties on economic health",
+      "Check eligibility for development grants",
+      "Find industry clusters in a region"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None (free API key for API)",
+      "formats": [
+        "CSV",
+        "Excel",
+        "JSON"
+      ]
+    },
+    "update_frequency": "Continuously updated as sources release",
+    "coverage": "All US counties, metros and states",
+    "license": "Free to use with attribution",
+    "url": "https://www.statsamerica.org",
+    "notes": "The API needs a free key. Confirm API details on the site.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "unm-bber-data-bank",
+    "name": "UNM BBER Data Bank",
+    "institution": "University of New Mexico (Bureau of Business and Economic Research)",
+    "category": "Economics & Trade",
+    "tags": [
+      "regional data",
+      "New Mexico",
+      "employment",
+      "population",
+      "counties"
+    ],
+    "summary": "Economic and demographic data for New Mexico and its counties.",
+    "contents": "Time series on employment, income, population estimates and projections, gross receipts taxes and other indicators for New Mexico, its counties and tribal areas.",
+    "use_cases": [
+      "Research the New Mexico economy",
+      "Build county forecasts",
+      "Support state budget and policy analysis"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel",
+        "CSV"
+      ]
+    },
+    "update_frequency": "Continuously updated",
+    "coverage": "New Mexico and its counties",
+    "license": "Free to use with attribution",
+    "url": "https://bber.unm.edu/about/services/data-bank",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "ball-state-cber",
+    "name": "CBER Data Center",
+    "institution": "Ball State University (Center for Business and Economic Research)",
+    "category": "Economics & Trade",
+    "tags": [
+      "regional data",
+      "Indiana",
+      "manufacturing",
+      "indicators",
+      "counties"
+    ],
+    "summary": "Economic indicators, profiles and forecasts for Indiana and the Midwest.",
+    "contents": "Time series indicators on GDP, income, employment and manufacturing, county profiles, and research on automation and manufacturing in Indiana and the US.",
+    "use_cases": [
+      "Track Indiana and Midwest economic indicators",
+      "Build county comparisons",
+      "Follow manufacturing trends"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Interactive charts",
+        "CSV",
+        "Excel"
+      ]
+    },
+    "update_frequency": "Continuously updated",
+    "coverage": "Indiana counties and US states",
+    "license": "Free to use with attribution",
+    "url": "https://cberdata.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "creighton-economic-outlook",
+    "name": "Creighton Mid-America and Rural Mainstreet Indexes",
+    "institution": "Creighton University (Heider College of Business, Ernie Goss)",
+    "category": "Economics & Trade",
+    "tags": [
+      "leading indicators",
+      "manufacturing",
+      "rural",
+      "PMI",
+      "Midwest"
+    ],
+    "summary": "Monthly diffusion indexes for Midwest manufacturing and rural bank economies.",
+    "contents": "The Mid-America Business Conditions Index (a regional PMI for nine states) and the Rural Mainstreet Index from community bank CEOs, with components for new orders, employment, prices, farmland values and farm equipment sales.",
+    "use_cases": [
+      "Track Midwest manufacturing before national data",
+      "Monitor farmland prices and rural credit",
+      "Add a regional PMI to a macro model"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "PDF"
+      ]
+    },
+    "update_frequency": "Monthly",
+    "coverage": "Nine Mid-America states and 10 rural states, 1994 onward",
+    "license": "Free to use with attribution",
+    "url": "https://www.creighton.edu/economicoutlook",
+    "notes": "Releases are PDF news releases. Values need to be copied into a spreadsheet.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "trerc",
+    "name": "Texas Real Estate Research Center Data",
+    "institution": "Texas A&M University (Texas Real Estate Research Center)",
+    "category": "Economics & Trade",
+    "tags": [
+      "real estate",
+      "housing",
+      "Texas",
+      "home prices",
+      "land"
+    ],
+    "summary": "Monthly Texas housing, rural land and economic data by metro area.",
+    "contents": "Home sales, median prices, inventory, months of supply and building permits for Texas metros, plus rural land prices, population and employment data.",
+    "use_cases": [
+      "Track Texas housing markets by metro",
+      "Compare land prices across regions",
+      "Support real estate investment research"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Interactive charts",
+        "Excel",
+        "CSV"
+      ]
+    },
+    "update_frequency": "Monthly",
+    "coverage": "Texas statewide and metros, 1990 onward (varies)",
+    "license": "Free to use with attribution",
+    "url": "https://trerc.tamu.edu/data-reports",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "shimberg-florida-housing-data",
+    "name": "Florida Housing Data Clearinghouse",
+    "institution": "University of Florida (Shimberg Center for Housing Studies)",
+    "category": "Economics & Trade",
+    "tags": [
+      "housing",
+      "affordability",
+      "Florida",
+      "rentals",
+      "parcels"
+    ],
+    "summary": "Florida housing supply, affordability, assisted housing and parcel sales data.",
+    "contents": "Housing need and cost burden by county and city, an inventory of assisted rental housing, parcel and sales data, population and household projections, and rental market studies.",
+    "use_cases": [
+      "Measure housing affordability by county",
+      "Find subsidized rental properties and expiring subsidies",
+      "Research Florida real estate markets"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Interactive tables",
+        "Excel",
+        "CSV"
+      ]
+    },
+    "update_frequency": "Annual and ongoing",
+    "coverage": "Florida counties and cities",
+    "license": "Free to use with attribution",
+    "url": "https://flhousingdata.shimberg.ufl.edu",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "wharton-land-use-index",
+    "name": "Wharton Residential Land Use Regulatory Index",
+    "institution": "University of Pennsylvania (Wharton School, Joseph Gyourko)",
+    "category": "Economics & Trade",
+    "tags": [
+      "housing",
+      "regulation",
+      "zoning",
+      "real estate",
+      "US"
+    ],
+    "summary": "A survey-based score of how strict local housing regulation is in US places.",
+    "contents": "Index values and survey responses on zoning, permitting, approval delays, density limits and open-space rules for about 2,500 US communities (2018 survey), plus the 2006 version.",
+    "use_cases": [
+      "Explain differences in housing supply and prices",
+      "Compare regulatory strictness across metros",
+      "Use as a control in real estate research"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Stata",
+        "Excel"
+      ]
+    },
+    "update_frequency": "Occasional survey waves (2006, 2018)",
+    "coverage": "About 2,500 US jurisdictions",
+    "license": "Free for research; cite Gyourko, Hartley and Krimmel (2021)",
+    "url": "https://real-faculty.wharton.upenn.edu/gyourko/?p=21",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "isu-land-value-survey",
+    "name": "Iowa State University Land Value Survey",
+    "institution": "Iowa State University (Center for Agricultural and Rural Development)",
+    "category": "Economics & Trade",
+    "tags": [
+      "farmland",
+      "land values",
+      "agriculture",
+      "Iowa",
+      "counties"
+    ],
+    "summary": "Iowa farmland values by county, back to 1941.",
+    "contents": "Annual average farmland value per acre by county and land quality (high, medium, low), with historical series and survey commentary.",
+    "use_cases": [
+      "Track farmland as an asset class",
+      "Compare land values across counties",
+      "Study land price cycles over 80 years"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel",
+        "PDF",
+        "Interactive map"
+      ]
+    },
+    "update_frequency": "Annual (December)",
+    "coverage": "Iowa counties, 1941 onward",
+    "license": "Free to use with attribution",
+    "url": "https://farmland.card.iastate.edu",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "purdue-ag-economy-barometer",
+    "name": "Purdue University-CME Group Ag Economy Barometer",
+    "institution": "Purdue University (Center for Commercial Agriculture)",
+    "category": "Economics & Trade",
+    "tags": [
+      "agriculture",
+      "sentiment",
+      "farmland",
+      "surveys",
+      "US"
+    ],
+    "summary": "Monthly sentiment index from a national survey of US farmers.",
+    "contents": "Monthly Ag Economy Barometer, Index of Current Conditions and Index of Future Expectations, plus farmland value expectations, financial conditions and policy views of about 400 producers.",
+    "use_cases": [
+      "Gauge farm-sector sentiment for agricultural stocks and commodities",
+      "Track farmland value expectations",
+      "Study how policy and prices affect farmers"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "PDF",
+        "Excel"
+      ]
+    },
+    "update_frequency": "Monthly",
+    "coverage": "US, October 2015 onward",
+    "license": "Free to use with attribution",
+    "url": "https://ag.purdue.edu/commercialag/ageconomybarometer/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "farmdoc",
+    "name": "farmdoc Farm Management Data",
+    "institution": "University of Illinois Urbana-Champaign (Department of Agricultural and Consumer Economics)",
+    "category": "Economics & Trade",
+    "tags": [
+      "agriculture",
+      "crop budgets",
+      "costs",
+      "farmland",
+      "Illinois"
+    ],
+    "summary": "Crop budgets, production costs, farmland and cash rent data from Illinois agricultural economists.",
+    "contents": "Projected and actual crop budgets and costs for corn, soybeans and wheat, Illinois farmland values and cash rents, crop insurance tools and farm income data, with daily analysis articles.",
+    "use_cases": [
+      "Estimate crop profitability before planting",
+      "Benchmark farm costs and returns",
+      "Follow farm-economy analysis"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "PDF",
+        "Excel"
+      ]
+    },
+    "update_frequency": "Several times a year",
+    "coverage": "Illinois and US Corn Belt",
+    "license": "Free to use with attribution",
+    "url": "https://farmdoc.illinois.edu",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "kstate-agmanager",
+    "name": "AgManager.info",
+    "institution": "Kansas State University (Department of Agricultural Economics)",
+    "category": "Economics & Trade",
+    "tags": [
+      "agriculture",
+      "land values",
+      "cash rents",
+      "grain prices",
+      "Kansas"
+    ],
+    "summary": "Kansas farmland values, cash rents, grain basis and farm management data.",
+    "contents": "County land values and cash rents, grain basis and historical price data, crop budgets, machinery costs and Kansas Farm Management Association benchmarks.",
+    "use_cases": [
+      "Track Kansas farmland and rent trends",
+      "Analyze grain basis for marketing decisions",
+      "Benchmark farm finances"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Excel",
+        "PDF"
+      ]
+    },
+    "update_frequency": "Varies by series (weekly to annual)",
+    "coverage": "Kansas and the US Plains",
+    "license": "Free to use with attribution",
+    "url": "https://www.agmanager.info",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "clark-center-experts-panel",
+    "name": "Clark Center Economic Experts Panels",
+    "institution": "University of Chicago (Booth School of Business, Kent A. Clark Center for Global Markets)",
+    "category": "Economics & Trade",
+    "tags": [
+      "surveys",
+      "economists",
+      "policy",
+      "US",
+      "Europe"
+    ],
+    "summary": "Polls of top economists on current policy questions, with individual answers.",
+    "contents": "Responses from panels of leading US and European economists to recurring policy questions, including agree or disagree votes, confidence levels and comments, plus expectations surveys.",
+    "use_cases": [
+      "See where expert economists agree or disagree",
+      "Teach economics with live policy debates",
+      "Study expert opinion over time"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "HTML",
+        "PDF"
+      ]
+    },
+    "update_frequency": "Several surveys a month",
+    "coverage": "US panel since 2011; European panel since 2012",
+    "license": "Free to read; cite the Clark Center",
+    "url": "https://www.kentclarkcenter.org",
+    "notes": "Formerly the IGM Forum. Results are web pages, not bulk files.",
+    "last_checked": "2026-12-11"
+  }
+]
