@@ -1,0 +1,2343 @@
+[
+  {
+    "id": "delphi-epidata",
+    "name": "Delphi Epidata API",
+    "institution": "Carnegie Mellon University (Delphi Group)",
+    "category": "Health & Medicine",
+    "tags": [
+      "epidemiology",
+      "flu",
+      "COVID-19",
+      "forecasting",
+      "API"
+    ],
+    "summary": "Free API for real-time and historical disease surveillance signals in the US.",
+    "contents": "Hundreds of daily and weekly indicators for influenza, COVID-19 and other illnesses: doctor visits, hospital admissions, test positivity, symptom surveys, search trends and official case counts, by county, state, metro area and nation. Keeps every past version of each value so you can see what was known on a given date.",
+    "use_cases": [
+      "Build or backtest disease forecasting models",
+      "Track flu or COVID activity in your county",
+      "Study reporting delays and data revisions",
+      "Feed a public health dashboard"
+    ],
+    "access": {
+      "type": "API",
+      "auth": "None (free key raises rate limits)",
+      "formats": [
+        "JSON",
+        "CSV"
+      ],
+      "api_docs": "https://cmu-delphi.github.io/delphi-epidata/"
+    },
+    "update_frequency": "Daily",
+    "coverage": "US, 2010s onward (varies by signal)",
+    "license": "Free; most signals open, some carry source-specific terms",
+    "url": "https://delphi.cmu.edu/",
+    "notes": "Official clients: epidatr (R) and epidatpy (Python).",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "project-tycho",
+    "name": "Project Tycho",
+    "institution": "University of Pittsburgh",
+    "category": "Health & Medicine",
+    "tags": [
+      "epidemiology",
+      "infectious disease",
+      "history",
+      "US"
+    ],
+    "summary": "Over a century of digitized US notifiable disease counts, cleaned and standardized.",
+    "contents": "Weekly case and death counts for about 50 notifiable diseases (measles, polio, diphtheria, smallpox and more) for US cities and states from 1888, digitized from historical public health reports, plus standardized datasets for other countries and diseases such as dengue.",
+    "use_cases": [
+      "Study the impact of vaccination programs",
+      "Model long-run disease seasonality",
+      "Teach epidemiology with real historical data"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "Free account",
+      "formats": [
+        "CSV",
+        "JSON"
+      ]
+    },
+    "update_frequency": "Occasional",
+    "coverage": "US from 1888; selected countries",
+    "license": "Creative Commons Attribution 4.0",
+    "url": "https://www.tycho.pitt.edu/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "aact",
+    "name": "AACT Clinical Trials Database",
+    "institution": "Duke University (Clinical Trials Transformation Initiative)",
+    "category": "Health & Medicine",
+    "tags": [
+      "clinical trials",
+      "drugs",
+      "SQL",
+      "ClinicalTrials.gov"
+    ],
+    "summary": "Every ClinicalTrials.gov study as a ready-to-query relational database, refreshed daily.",
+    "contents": "All registered study records from ClinicalTrials.gov restructured into about 50 linked tables: conditions, interventions, sponsors, sites, enrollment, eligibility, outcomes and posted results. Offered as a live cloud PostgreSQL database, daily snapshots and flat files.",
+    "use_cases": [
+      "Analyze trial pipelines by drug, disease or sponsor",
+      "Track trial delays, terminations and results reporting",
+      "Screen biotech companies' clinical pipelines",
+      "Build trial-search tools"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "Free account for the live database; none for snapshots",
+      "formats": [
+        "PostgreSQL",
+        "pipe-delimited text",
+        "SQL dump"
+      ]
+    },
+    "update_frequency": "Daily",
+    "coverage": "Worldwide trials registered since 2000",
+    "license": "Free; underlying data are US government public domain",
+    "url": "https://aact.ctti-clinicaltrials.org",
+    "notes": "Query directly over SQL with any PostgreSQL client.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "neighborhood-atlas",
+    "name": "Neighborhood Atlas (Area Deprivation Index)",
+    "institution": "University of Wisconsin-Madison (Center for Health Disparities Research)",
+    "category": "Health & Medicine",
+    "tags": [
+      "social determinants",
+      "deprivation",
+      "neighborhoods",
+      "US"
+    ],
+    "summary": "Neighborhood-level Area Deprivation Index rankings for every US block group.",
+    "contents": "National percentile and state decile Area Deprivation Index scores for every census block group, built from census measures of income, education, employment and housing quality. Multiple vintages back to 2015, with interactive maps.",
+    "use_cases": [
+      "Adjust health outcomes for neighborhood disadvantage",
+      "Target outreach or services to deprived areas",
+      "Join to patient addresses for equity analyses"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free account; agree to data use terms",
+      "formats": [
+        "CSV"
+      ]
+    },
+    "update_frequency": "Every year or two",
+    "coverage": "US block groups, 2015 onward",
+    "license": "Free for non-commercial use; commercial use needs a license",
+    "url": "https://www.neighborhoodatlas.medicine.wisc.edu/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "child-opportunity-index",
+    "name": "Child Opportunity Index",
+    "institution": "Boston University (diversitydatakids.org; formerly Brandeis University)",
+    "category": "Health & Medicine",
+    "tags": [
+      "children",
+      "neighborhoods",
+      "equity",
+      "US"
+    ],
+    "summary": "Scores every US neighborhood on the resources and conditions that matter for children.",
+    "contents": "Child Opportunity Index 3.0 scores for every census tract, built from 44 indicators of education, health and environment, and social and economic conditions, with breakdowns by child race and ethnicity. Available for 2012 to 2021 at tract, metro and state levels.",
+    "use_cases": [
+      "Map child opportunity gaps in a city",
+      "Study links between neighborhood and child health",
+      "Guide where to place programs or clinics"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free account",
+      "formats": [
+        "CSV",
+        "Excel"
+      ]
+    },
+    "update_frequency": "Every few years",
+    "coverage": "US census tracts, 2012-2021",
+    "license": "Free for non-commercial use",
+    "url": "https://www.diversitydatakids.org/child-opportunity-index",
+    "notes": "The project moved from Brandeis to Boston University's School of Social Work in 2024.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "chis",
+    "name": "California Health Interview Survey (CHIS)",
+    "institution": "University of California, Los Angeles (Center for Health Policy Research)",
+    "category": "Health & Medicine",
+    "tags": [
+      "survey",
+      "California",
+      "health insurance",
+      "behavior"
+    ],
+    "summary": "The largest state health survey in the US, with free public-use files.",
+    "contents": "Yearly interviews with about 20,000 California households on health status, chronic conditions, insurance, access to care, health behaviors, food security and mental health. Public-use microdata files plus the AskCHIS online table tool.",
+    "use_cases": [
+      "Estimate health indicators for California counties",
+      "Study insurance coverage and access to care",
+      "Compare health by race, income and language"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free account",
+      "formats": [
+        "Stata",
+        "SAS",
+        "SPSS"
+      ]
+    },
+    "update_frequency": "Annually",
+    "coverage": "California, 2001 onward",
+    "license": "Free for research; agree to terms of use",
+    "url": "https://healthpolicy.ucla.edu/our-work/public-use-files",
+    "notes": "More detailed confidential files are available through the UCLA Data Access Center for a fee.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "monitoring-the-future",
+    "name": "Monitoring the Future",
+    "institution": "University of Michigan (Institute for Social Research)",
+    "category": "Health & Medicine",
+    "tags": [
+      "drug use",
+      "adolescents",
+      "survey",
+      "alcohol",
+      "vaping"
+    ],
+    "summary": "Long-running national survey of drug, alcohol and tobacco use among US teens and adults.",
+    "contents": "Annual surveys of 8th, 10th and 12th graders since 1975, plus follow-ups into adulthood, covering use of alcohol, tobacco, vaping, cannabis and other drugs along with attitudes, perceived risk and availability.",
+    "use_cases": [
+      "Track youth substance use trends",
+      "Study effects of cannabis legalization or vaping policy",
+      "Teach survey analysis"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free account (via ICPSR)",
+      "formats": [
+        "Stata",
+        "SAS",
+        "SPSS",
+        "R",
+        "CSV"
+      ]
+    },
+    "update_frequency": "Annually",
+    "coverage": "US, 1975 onward",
+    "license": "Free for research; ICPSR terms",
+    "url": "https://monitoringthefuture.org",
+    "notes": "Microdata are distributed through ICPSR's National Addiction and HIV Data Archive Program.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "cusp",
+    "name": "COVID-19 US State Policy Database (CUSP)",
+    "institution": "Boston University (School of Public Health)",
+    "category": "Health & Medicine",
+    "tags": [
+      "COVID-19",
+      "policy",
+      "states",
+      "public health law"
+    ],
+    "summary": "Dates of every major US state COVID-19 health and economic policy.",
+    "contents": "Start and end dates for state policies on stay-at-home orders, business closures, mask mandates, eviction moratoria, unemployment insurance changes, vaccine rules and more for all 50 states and DC.",
+    "use_cases": [
+      "Evaluate the effect of policies on cases or the economy",
+      "Build difference-in-differences studies",
+      "Compare state responses"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free account (openICPSR)",
+      "formats": [
+        "Excel",
+        "CSV"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "US states, 2020-2022",
+    "license": "Free for research; cite the database",
+    "url": "https://www.icpsr.umich.edu/web/ICPSR/studies/39377",
+    "notes": "Tracking ended in 2022; final version archived at ICPSR.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "opioid-industry-documents",
+    "name": "Opioid Industry Documents Archive",
+    "institution": "University of California, San Francisco and Johns Hopkins University",
+    "category": "Health & Medicine",
+    "tags": [
+      "opioids",
+      "litigation",
+      "documents",
+      "pharmaceutical industry"
+    ],
+    "summary": "Millions of internal opioid-industry documents released through litigation, free to search.",
+    "contents": "Emails, marketing plans, sales data, memos and depositions from opioid makers, distributors, pharmacies and consultants made public through lawsuits, with full text search and metadata.",
+    "use_cases": [
+      "Research how opioids were marketed",
+      "Support journalism and policy investigations",
+      "Train text-mining models on corporate documents"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "PDF",
+        "JSON (API)"
+      ],
+      "api_docs": "https://www.industrydocuments.ucsf.edu/wp-content/uploads/2020/08/IndustryDocumentsDataAPI_v7.pdf"
+    },
+    "update_frequency": "Ongoing",
+    "coverage": "Documents mostly 1990s-2020s",
+    "license": "Free to use; public litigation documents",
+    "url": "https://www.industrydocuments.ucsf.edu/opioids",
+    "notes": "Part of UCSF's Industry Documents Library, which offers a data API across collections.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "truth-tobacco-documents",
+    "name": "Truth Tobacco Industry Documents",
+    "institution": "University of California, San Francisco (Industry Documents Library)",
+    "category": "Health & Medicine",
+    "tags": [
+      "tobacco",
+      "documents",
+      "industry",
+      "litigation"
+    ],
+    "summary": "More than 14 million internal tobacco-company documents on advertising, research and lobbying.",
+    "contents": "Internal documents from tobacco companies released through litigation: research on nicotine and health, marketing to youth, lobbying and legal strategy, with full text, metadata and multimedia.",
+    "use_cases": [
+      "Research tobacco industry tactics",
+      "Teach public health history",
+      "Mine documents for health policy research"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "PDF",
+        "JSON (API)"
+      ],
+      "api_docs": "https://www.industrydocuments.ucsf.edu/wp-content/uploads/2020/08/IndustryDocumentsDataAPI_v7.pdf"
+    },
+    "update_frequency": "Ongoing",
+    "coverage": "Documents mostly 1950s-2000s",
+    "license": "Free to use; public litigation documents",
+    "url": "https://www.industrydocuments.ucsf.edu/tobacco",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "yoda-project",
+    "name": "YODA Project (Yale Open Data Access)",
+    "institution": "Yale University",
+    "category": "Health & Medicine",
+    "tags": [
+      "clinical trials",
+      "patient-level data",
+      "drugs",
+      "devices"
+    ],
+    "summary": "Free access to patient-level clinical trial data from participating drug and device makers.",
+    "contents": "De-identified individual participant data and clinical study reports from hundreds of industry trials (Johnson & Johnson, Medtronic and others) made available to researchers through a reviewed request process and secure analysis platform.",
+    "use_cases": [
+      "Re-analyze drug or device trial results",
+      "Run meta-analyses with patient-level data",
+      "Study trial design and safety signals"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free; submit a research proposal",
+      "formats": [
+        "Data in secure analysis environment"
+      ]
+    },
+    "update_frequency": "Ongoing",
+    "coverage": "Trials from participating companies",
+    "license": "Free for approved research",
+    "url": "https://yoda.yale.edu",
+    "notes": "Data are analyzed inside a secure platform rather than downloaded.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "charls",
+    "name": "China Health and Retirement Longitudinal Study (CHARLS)",
+    "institution": "Peking University (National School of Development)",
+    "category": "Health & Medicine",
+    "tags": [
+      "aging",
+      "China",
+      "panel data",
+      "retirement"
+    ],
+    "summary": "Nationally representative panel on health and economics of Chinese adults 45 and older.",
+    "contents": "Repeated interviews with about 19,000 people in 450 communities on health, physical measurements, biomarkers, cognition, family, work, income, wealth and pensions, designed to match the US Health and Retirement Study.",
+    "use_cases": [
+      "Compare aging in China and other countries",
+      "Study pensions, retirement and health",
+      "Research chronic disease and cognition in later life"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free registration",
+      "formats": [
+        "Stata",
+        "SPSS"
+      ]
+    },
+    "update_frequency": "Periodic waves",
+    "coverage": "China, 2011 onward",
+    "license": "Free for research",
+    "url": "https://charls.pku.edu.cn/en/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "gateway-global-aging",
+    "name": "Gateway to Global Aging Data",
+    "institution": "University of Southern California (Program on Global Aging, Health and Policy)",
+    "category": "Health & Medicine",
+    "tags": [
+      "aging",
+      "harmonized data",
+      "international",
+      "retirement"
+    ],
+    "summary": "Harmonized versions of 15+ aging surveys from around the world, ready to compare.",
+    "contents": "Harmonized variables across the Health and Retirement Study family of surveys, including HRS (US), ELSA (England), SHARE (Europe), CHARLS (China), LASI (India), MHAS (Mexico), KLoSA (Korea) and others, plus policy explorers on pensions and health insurance.",
+    "use_cases": [
+      "Compare health and wealth of older adults across countries",
+      "Skip months of variable cleaning",
+      "Study how retirement policies differ"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free registration",
+      "formats": [
+        "Stata",
+        "SAS"
+      ]
+    },
+    "update_frequency": "Ongoing",
+    "coverage": "20+ countries, 1990s onward",
+    "license": "Free for research; original survey terms apply",
+    "url": "https://g2aging.org",
+    "notes": "Users still register with each underlying survey to get the source data.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "nhats",
+    "name": "National Health and Aging Trends Study (NHATS)",
+    "institution": "Johns Hopkins University (Bloomberg School of Public Health)",
+    "category": "Health & Medicine",
+    "tags": [
+      "aging",
+      "Medicare",
+      "disability",
+      "caregiving"
+    ],
+    "summary": "Annual study of how Americans 65 and older function and live day to day.",
+    "contents": "Yearly in-person interviews with Medicare beneficiaries 65+ on physical and cognitive function, daily activities, help received, living situation, dementia and end-of-life, plus the companion National Study of Caregiving.",
+    "use_cases": [
+      "Study disability and functioning trends",
+      "Research family caregiving",
+      "Estimate dementia prevalence"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free registration",
+      "formats": [
+        "Stata",
+        "SAS",
+        "SPSS"
+      ]
+    },
+    "update_frequency": "Annually",
+    "coverage": "US, 2011 onward",
+    "license": "Free for research",
+    "url": "https://www.nhats.org",
+    "notes": "Also distributed through ICPSR.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "midus",
+    "name": "Midlife in the United States (MIDUS)",
+    "institution": "University of Wisconsin-Madison (Institute on Aging)",
+    "category": "Health & Medicine",
+    "tags": [
+      "aging",
+      "psychology",
+      "biomarkers",
+      "panel data"
+    ],
+    "summary": "National panel linking behavior, psychology and biology over adulthood.",
+    "contents": "Survey, cognitive, biomarker and brain imaging data from a national sample of adults followed since 1995, covering health, stress, wellbeing, work, family and social conditions.",
+    "use_cases": [
+      "Study how stress and social factors affect health",
+      "Research midlife and aging",
+      "Link psychology to biomarkers"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free account (via ICPSR)",
+      "formats": [
+        "Stata",
+        "SAS",
+        "SPSS",
+        "R"
+      ]
+    },
+    "update_frequency": "Periodic waves",
+    "coverage": "US, 1995 onward",
+    "license": "Free for research",
+    "url": "https://midus.wisc.edu",
+    "notes": "Data are distributed through ICPSR; a MIDUS portal lets you build custom extracts.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "wisconsin-longitudinal-study",
+    "name": "Wisconsin Longitudinal Study",
+    "institution": "University of Wisconsin-Madison",
+    "category": "Health & Medicine",
+    "tags": [
+      "aging",
+      "life course",
+      "panel data",
+      "education"
+    ],
+    "summary": "Follows 10,000 Wisconsin high school graduates of 1957 and their siblings for 60+ years.",
+    "contents": "Survey data spanning adolescence to old age on education, careers, family, health, cognition and end-of-life, with sibling and spouse samples, plus some genetic data on application.",
+    "use_cases": [
+      "Study the long-run effects of education",
+      "Research aging across the life course",
+      "Compare siblings to control for family background"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free registration",
+      "formats": [
+        "Stata",
+        "SAS",
+        "SPSS",
+        "CSV"
+      ]
+    },
+    "update_frequency": "Periodic waves",
+    "coverage": "Wisconsin, 1957-2022",
+    "license": "Free for research",
+    "url": "https://researchers.wls.wisc.edu/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "elsa",
+    "name": "English Longitudinal Study of Ageing (ELSA)",
+    "institution": "University College London (with IFS and NatCen)",
+    "category": "Health & Medicine",
+    "tags": [
+      "aging",
+      "England",
+      "panel data",
+      "retirement"
+    ],
+    "summary": "England's long-running panel on the health, wealth and wellbeing of people 50 and over.",
+    "contents": "Interviews every two years with about 8,000 to 12,000 people on health, disability, cognition, biomarkers, income, wealth, employment, pensions and social life, harmonized with the US HRS.",
+    "use_cases": [
+      "Compare aging in England and the US",
+      "Study retirement and pensions",
+      "Research social isolation and health"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free registration (UK Data Service)",
+      "formats": [
+        "Stata",
+        "SPSS",
+        "TSV"
+      ]
+    },
+    "update_frequency": "Every two years",
+    "coverage": "England, 2002 onward",
+    "license": "Free for research; UK Data Service end-user licence",
+    "url": "https://www.elsa-project.ac.uk",
+    "notes": "Some sensitive files need secure access.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "stanford-aimi",
+    "name": "Stanford AIMI Shared Datasets",
+    "institution": "Stanford University (Center for Artificial Intelligence in Medicine and Imaging)",
+    "category": "Health & Medicine",
+    "tags": [
+      "medical imaging",
+      "radiology",
+      "AI",
+      "chest X-ray"
+    ],
+    "summary": "Free de-identified medical imaging datasets, including CheXpert, for AI research.",
+    "contents": "Collections of labeled medical images and reports such as CheXpert and CheXpert Plus (hundreds of thousands of chest X-rays), plus CT, MRI, echocardiogram, dermatology and pathology sets.",
+    "use_cases": [
+      "Train and benchmark medical imaging models",
+      "Study radiology report generation",
+      "Teach machine learning in healthcare"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free account; agree to research use agreement",
+      "formats": [
+        "DICOM",
+        "JPEG",
+        "PNG",
+        "CSV"
+      ]
+    },
+    "update_frequency": "Occasional",
+    "coverage": "Stanford Health Care patients",
+    "license": "Free for non-commercial research",
+    "url": "https://aimi.stanford.edu/shared-datasets",
+    "notes": "Commercial use needs a separate license.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "fastmri",
+    "name": "fastMRI",
+    "institution": "New York University (Grossman School of Medicine) with Meta AI",
+    "category": "Health & Medicine",
+    "tags": [
+      "MRI",
+      "medical imaging",
+      "AI",
+      "raw k-space"
+    ],
+    "summary": "Raw MRI scanner data for research on faster image reconstruction.",
+    "contents": "Fully sampled raw k-space data and DICOM images for knee, brain, prostate and breast MRI exams, with standard train and test splits and a public leaderboard.",
+    "use_cases": [
+      "Develop faster MRI reconstruction methods",
+      "Benchmark deep learning on raw scanner data",
+      "Teach medical imaging physics"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free; request access by agreeing to terms",
+      "formats": [
+        "HDF5",
+        "DICOM"
+      ]
+    },
+    "update_frequency": "Occasional",
+    "coverage": "NYU Langone exams",
+    "license": "Free for research",
+    "url": "https://fastmri.med.nyu.edu/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "oasis-brains",
+    "name": "OASIS Brains",
+    "institution": "Washington University in St. Louis (Knight Alzheimer Disease Research Center)",
+    "category": "Health & Medicine",
+    "tags": [
+      "neuroimaging",
+      "Alzheimer's",
+      "MRI",
+      "PET",
+      "aging"
+    ],
+    "summary": "Free brain MRI and PET datasets on normal aging and Alzheimer's disease.",
+    "contents": "OASIS-1 to OASIS-4: cross-sectional and longitudinal MRI, PET and clinical and cognitive data from more than 2,000 participants, including people with and without dementia.",
+    "use_cases": [
+      "Train dementia detection models",
+      "Study brain changes with age",
+      "Teach neuroimaging analysis"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free; agree to data use terms",
+      "formats": [
+        "NIfTI",
+        "DICOM",
+        "CSV"
+      ]
+    },
+    "update_frequency": "Static",
+    "coverage": "Participants ages 18-96",
+    "license": "Free for research",
+    "url": "https://sites.wustl.edu/oasisbrains/",
+    "notes": "Larger releases are distributed through the NITRC image repository.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "tuh-eeg",
+    "name": "Temple University Hospital EEG Corpus",
+    "institution": "Temple University (Neural Engineering Data Consortium)",
+    "category": "Health & Medicine",
+    "tags": [
+      "EEG",
+      "epilepsy",
+      "seizures",
+      "clinical"
+    ],
+    "summary": "The world's largest open collection of clinical EEG recordings.",
+    "contents": "Tens of thousands of clinical EEG sessions from Temple University Hospital with physician reports, plus annotated subsets for seizure detection, artifacts, abnormal EEG, epilepsy and slowing.",
+    "use_cases": [
+      "Train seizure detection models",
+      "Study EEG in clinical populations",
+      "Benchmark biomedical signal processing"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free registration",
+      "formats": [
+        "EDF",
+        "TXT"
+      ]
+    },
+    "update_frequency": "Occasional",
+    "coverage": "Temple University Hospital, 2002 onward",
+    "license": "Free for research",
+    "url": "https://isip.piconepress.com/projects/nedc/html/tuh_eeg/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "nsrr",
+    "name": "National Sleep Research Resource (NSRR)",
+    "institution": "Brigham and Women's Hospital (Harvard Medical School) with Case Western Reserve University",
+    "category": "Health & Medicine",
+    "tags": [
+      "sleep",
+      "polysomnography",
+      "cardiology",
+      "signals"
+    ],
+    "summary": "Overnight sleep studies and clinical data from tens of thousands of people.",
+    "contents": "Polysomnography signals (EEG, ECG, breathing, oxygen), annotations and linked clinical and cohort data from more than 40 sleep and cardiovascular studies, such as the Sleep Heart Health Study and MESA.",
+    "use_cases": [
+      "Train sleep staging or apnea detection models",
+      "Study sleep and heart disease",
+      "Teach physiological signal analysis"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free account; agree to data use agreement",
+      "formats": [
+        "EDF",
+        "XML",
+        "CSV"
+      ]
+    },
+    "update_frequency": "Ongoing",
+    "coverage": "40+ US cohorts",
+    "license": "Free for research",
+    "url": "https://sleepdata.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "cam-can",
+    "name": "Cam-CAN Data Repository",
+    "institution": "University of Cambridge (Cambridge Centre for Ageing and Neuroscience)",
+    "category": "Health & Medicine",
+    "tags": [
+      "neuroimaging",
+      "aging",
+      "MEG",
+      "MRI",
+      "cognition"
+    ],
+    "summary": "Brain scans and cognitive tests from about 700 adults across the lifespan.",
+    "contents": "Structural and functional MRI, MEG and extensive cognitive and lifestyle data from healthy adults aged 18 to 88, for studying how the brain and cognition change with age.",
+    "use_cases": [
+      "Study brain aging",
+      "Train age-prediction models",
+      "Compare MRI and MEG measures"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free; sign data use agreement",
+      "formats": [
+        "NIfTI",
+        "FIF",
+        "CSV"
+      ]
+    },
+    "update_frequency": "Static",
+    "coverage": "UK adults 18-88",
+    "license": "Free for research",
+    "url": "https://camcan-archive.mrc-cbu.cam.ac.uk",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "neurovault",
+    "name": "NeuroVault",
+    "institution": "Stanford University (Center for Reproducible Neuroscience)",
+    "category": "Biology & Genomics",
+    "tags": [
+      "neuroscience",
+      "fMRI",
+      "brain maps",
+      "meta-analysis"
+    ],
+    "summary": "Open repository of statistical brain maps from fMRI and PET studies.",
+    "contents": "Hundreds of thousands of unthresholded statistical maps, atlases and parcellations from published and unpublished neuroimaging studies, each with metadata on tasks and contrasts.",
+    "use_cases": [
+      "Run image-based meta-analyses",
+      "Compare your results to published maps",
+      "Decode brain maps by cognitive term"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None to download; free account to upload",
+      "formats": [
+        "NIfTI",
+        "JSON"
+      ]
+    },
+    "update_frequency": "Continuous",
+    "coverage": "Studies worldwide, 2014 onward",
+    "license": "Creative Commons Zero",
+    "url": "https://neurovault.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "neuromorpho",
+    "name": "NeuroMorpho.Org",
+    "institution": "George Mason University",
+    "category": "Biology & Genomics",
+    "tags": [
+      "neuroscience",
+      "neurons",
+      "morphology",
+      "3D reconstructions"
+    ],
+    "summary": "The largest free collection of 3D digital reconstructions of neurons.",
+    "contents": "Hundreds of thousands of digitally traced neurons and glia from many species, brain regions and cell types, with standardized morphology files and metadata on the original experiments.",
+    "use_cases": [
+      "Compare neuron shapes across species or regions",
+      "Build realistic neural simulations",
+      "Train cell-type classifiers"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "SWC",
+        "JSON"
+      ]
+    },
+    "update_frequency": "Continuous",
+    "coverage": "Many species, 2006 onward",
+    "license": "Free; cite the original authors",
+    "url": "https://neuromorpho.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "dandi-archive",
+    "name": "DANDI Archive",
+    "institution": "Massachusetts Institute of Technology and Dartmouth College (with Kitware)",
+    "category": "Biology & Genomics",
+    "tags": [
+      "neuroscience",
+      "electrophysiology",
+      "calcium imaging",
+      "BRAIN Initiative"
+    ],
+    "summary": "The BRAIN Initiative's free archive for neurophysiology data.",
+    "contents": "Hundreds of terabytes of electrophysiology, optical imaging, behavior and microscopy datasets in the Neurodata Without Borders standard, with versioned, citable releases.",
+    "use_cases": [
+      "Re-analyze published neural recordings",
+      "Benchmark spike sorting or decoding methods",
+      "Teach systems neuroscience"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None to download; free account to upload",
+      "formats": [
+        "NWB (HDF5)",
+        "BIDS",
+        "Zarr"
+      ],
+      "api_docs": "https://api.dandiarchive.org/"
+    },
+    "update_frequency": "Continuous",
+    "coverage": "2020 onward",
+    "license": "Creative Commons Attribution 4.0 or CC0 (per dataset)",
+    "url": "https://dandiarchive.org",
+    "notes": "Mirror on AWS Open Data.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "crcns",
+    "name": "CRCNS Data Sharing",
+    "institution": "University of California, Berkeley (Redwood Center for Theoretical Neuroscience)",
+    "category": "Biology & Genomics",
+    "tags": [
+      "neuroscience",
+      "electrophysiology",
+      "computational"
+    ],
+    "summary": "Curated neural recordings shared for computational neuroscience research.",
+    "contents": "More than 150 datasets of single-unit and multi-unit recordings, local field potentials, imaging and eye movements from many brain areas and species, each with documentation and stimuli.",
+    "use_cases": [
+      "Test models of neural coding",
+      "Practice neural data analysis",
+      "Benchmark decoding algorithms"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free account",
+      "formats": [
+        "MAT",
+        "HDF5",
+        "TXT"
+      ]
+    },
+    "update_frequency": "Occasional",
+    "coverage": "2008 onward",
+    "license": "Free for research; cite datasets",
+    "url": "https://crcns.org",
+    "notes": "Also mirrored on AWS Open Data.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "modeldb",
+    "name": "ModelDB",
+    "institution": "Yale University (SenseLab)",
+    "category": "Biology & Genomics",
+    "tags": [
+      "neuroscience",
+      "computational models",
+      "simulation"
+    ],
+    "summary": "Searchable archive of published computational neuroscience models with runnable code.",
+    "contents": "Source code for more than 1,800 published neuron and network models (NEURON, NEST, Python, MATLAB and more), linked to the papers, cell types, channels and receptors they model.",
+    "use_cases": [
+      "Reproduce published simulations",
+      "Reuse model components in new work",
+      "Teach computational neuroscience"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Source code (ZIP)"
+      ]
+    },
+    "update_frequency": "Continuous",
+    "coverage": "1996 onward",
+    "license": "Free; licenses vary by model",
+    "url": "https://modeldb.science",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "flywire",
+    "name": "FlyWire Connectome",
+    "institution": "Princeton University",
+    "category": "Biology & Genomics",
+    "tags": [
+      "neuroscience",
+      "connectome",
+      "Drosophila"
+    ],
+    "summary": "The first complete wiring diagram of an adult fruit fly brain.",
+    "contents": "About 140,000 neurons and 50 million synapses reconstructed from electron microscopy, with cell types, neurotransmitter predictions and connection tables, explorable in the Codex web tool.",
+    "use_cases": [
+      "Trace circuits for a behavior",
+      "Build connectome-constrained models",
+      "Compare brain wiring across individuals"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free account",
+      "formats": [
+        "CSV",
+        "Feather",
+        "Neuroglancer"
+      ]
+    },
+    "update_frequency": "Occasional",
+    "coverage": "Adult female Drosophila brain",
+    "license": "Creative Commons Attribution",
+    "url": "https://codex.flywire.ai",
+    "notes": "Released with the 2024 Nature papers; data also on Zenodo.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "natural-scenes-dataset",
+    "name": "Natural Scenes Dataset",
+    "institution": "University of Minnesota (Center for Magnetic Resonance Research)",
+    "category": "Biology & Genomics",
+    "tags": [
+      "neuroscience",
+      "fMRI",
+      "vision",
+      "AI"
+    ],
+    "summary": "High-resolution 7T fMRI of people viewing tens of thousands of natural images.",
+    "contents": "Brain responses from eight people who each viewed 9,000 to 10,000 COCO images over a year of 7-tesla fMRI sessions, plus anatomy, eye tracking and behavior.",
+    "use_cases": [
+      "Compare deep networks to the visual cortex",
+      "Decode or reconstruct images from brain activity",
+      "Study visual perception and memory"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free; submit data access form",
+      "formats": [
+        "NIfTI",
+        "HDF5"
+      ]
+    },
+    "update_frequency": "Static",
+    "coverage": "8 participants, 2019-2020",
+    "license": "Free for research; agree to terms",
+    "url": "https://naturalscenesdataset.org",
+    "notes": "Hosted on AWS.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "ucsc-xena",
+    "name": "UCSC Xena",
+    "institution": "University of California, Santa Cruz (Genomics Institute)",
+    "category": "Biology & Genomics",
+    "tags": [
+      "cancer genomics",
+      "gene expression",
+      "TCGA",
+      "visualization"
+    ],
+    "summary": "Browse and download harmonized cancer and normal tissue genomics in one place.",
+    "contents": "Public hubs with gene expression, mutations, copy number, methylation and clinical data from TCGA, GTEx, TARGET, ICGC, CCLE and single-cell studies, with tools to compare groups and survival.",
+    "use_cases": [
+      "Compare gene expression in tumors and normal tissue",
+      "Run survival analysis by gene",
+      "Download ready-to-use cancer matrices"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "TSV",
+        "JSON"
+      ]
+    },
+    "update_frequency": "Ongoing",
+    "coverage": "Tens of thousands of samples",
+    "license": "Varies by dataset; mostly open",
+    "url": "https://xena.ucsc.edu",
+    "notes": "UCSCXenaTools (R) and xenaPython clients available.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "gnomad",
+    "name": "gnomAD (Genome Aggregation Database)",
+    "institution": "Broad Institute of MIT and Harvard",
+    "category": "Biology & Genomics",
+    "tags": [
+      "genetics",
+      "variants",
+      "population genetics",
+      "human"
+    ],
+    "summary": "Allele frequencies for human genetic variants from about 800,000 people.",
+    "contents": "Variant frequencies across ancestry groups from exomes and genomes, plus gene constraint scores, structural variants, mitochondrial variants and local ancestry, with a browser and bulk files.",
+    "use_cases": [
+      "Check whether a variant is rare",
+      "Filter variants in clinical or research sequencing",
+      "Find genes intolerant to mutation"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "VCF",
+        "Hail table",
+        "TSV"
+      ]
+    },
+    "update_frequency": "Every year or two",
+    "coverage": "Global populations",
+    "license": "Creative Commons Zero",
+    "url": "https://gnomad.broadinstitute.org",
+    "notes": "Also on AWS, Google Cloud and Azure. A GraphQL API powers the browser.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "depmap",
+    "name": "DepMap Portal",
+    "institution": "Broad Institute of MIT and Harvard",
+    "category": "Biology & Genomics",
+    "tags": [
+      "cancer",
+      "cell lines",
+      "CRISPR",
+      "drug sensitivity"
+    ],
+    "summary": "Which genes and drugs each cancer cell line depends on.",
+    "contents": "Genome-wide CRISPR and RNAi knockout screens, drug sensitivity, gene expression, mutations, copy number and metadata for more than 1,000 cancer cell lines, released quarterly.",
+    "use_cases": [
+      "Find cancer drug targets",
+      "See which cell lines respond to a compound",
+      "Link genomic features to vulnerabilities"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV"
+      ]
+    },
+    "update_frequency": "Quarterly",
+    "coverage": "1,000+ cancer cell lines",
+    "license": "Creative Commons Attribution 4.0 (most datasets)",
+    "url": "https://depmap.org/portal/",
+    "notes": "Some partner datasets carry their own terms.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "msigdb",
+    "name": "Molecular Signatures Database (MSigDB)",
+    "institution": "UC San Diego and Broad Institute of MIT and Harvard",
+    "category": "Biology & Genomics",
+    "tags": [
+      "gene sets",
+      "pathways",
+      "enrichment",
+      "GSEA"
+    ],
+    "summary": "The standard collection of gene sets for enrichment analysis.",
+    "contents": "More than 35,000 annotated human and mouse gene sets: hallmark processes, pathways, regulatory targets, cell types, immunologic and oncogenic signatures, for use with GSEA and other tools.",
+    "use_cases": [
+      "Run gene set enrichment analysis",
+      "Interpret RNA-seq results",
+      "Score samples on known biological programs"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free registration",
+      "formats": [
+        "GMT",
+        "JSON",
+        "XML"
+      ]
+    },
+    "update_frequency": "Roughly annually",
+    "coverage": "Human and mouse",
+    "license": "Creative Commons Attribution 4.0 (some sub-collections have own terms)",
+    "url": "https://www.gsea-msigdb.org/gsea/msigdb",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "biogrid",
+    "name": "BioGRID",
+    "institution": "University of Toronto (Lunenfeld-Tanenbaum), Princeton University and Université de Montréal",
+    "category": "Biology & Genomics",
+    "tags": [
+      "protein interactions",
+      "genetic interactions",
+      "CRISPR screens"
+    ],
+    "summary": "Curated database of protein and genetic interactions from the literature.",
+    "contents": "Millions of curated physical and genetic interactions, chemical associations, post-translational modifications and CRISPR screen results across humans and model organisms.",
+    "use_cases": [
+      "Build interaction networks",
+      "Find partners of a protein of interest",
+      "Mine CRISPR screen results"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None to download; free key for the REST API",
+      "formats": [
+        "TAB",
+        "PSI-MI XML",
+        "JSON"
+      ],
+      "api_docs": "https://wiki.thebiogrid.org/doku.php/biogridrest_version2.0"
+    },
+    "update_frequency": "Monthly",
+    "coverage": "70+ species",
+    "license": "MIT License",
+    "url": "https://thebiogrid.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "string-db",
+    "name": "STRING",
+    "institution": "University of Zurich, University of Copenhagen and EMBL (with SIB)",
+    "category": "Biology & Genomics",
+    "tags": [
+      "protein interactions",
+      "networks",
+      "functional enrichment"
+    ],
+    "summary": "Known and predicted protein-protein associations for thousands of organisms.",
+    "contents": "Scored functional associations between proteins from experiments, curated databases, co-expression, text mining and genomic context for more than 12,000 organisms, with enrichment analysis tools.",
+    "use_cases": [
+      "Build protein networks for a gene list",
+      "Run functional enrichment",
+      "Predict protein function from neighbors"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "TSV",
+        "JSON",
+        "PSI-MI"
+      ],
+      "api_docs": "https://string-db.org/help/api/"
+    },
+    "update_frequency": "Every year or two",
+    "coverage": "12,000+ organisms",
+    "license": "Creative Commons Attribution 4.0",
+    "url": "https://string-db.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "encode-portal",
+    "name": "ENCODE Portal",
+    "institution": "Stanford University (ENCODE Data Coordination Center)",
+    "category": "Biology & Genomics",
+    "tags": [
+      "functional genomics",
+      "epigenomics",
+      "ChIP-seq",
+      "RNA-seq"
+    ],
+    "summary": "All data from the ENCODE project's map of functional elements in the human and mouse genomes.",
+    "contents": "Tens of thousands of experiments (ChIP-seq, ATAC-seq, RNA-seq, Hi-C, CRISPR screens and more) across cell types and tissues, with processed files and the registry of candidate regulatory elements.",
+    "use_cases": [
+      "Find regulatory regions near a gene",
+      "Get uniform processed epigenomic data",
+      "Train models of gene regulation"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "BAM",
+        "bigWig",
+        "BED",
+        "JSON"
+      ],
+      "api_docs": "https://www.encodeproject.org/about/data-access/"
+    },
+    "update_frequency": "Continuous",
+    "coverage": "Human and mouse",
+    "license": "Free with no restrictions",
+    "url": "https://www.encodeproject.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "4dn-portal",
+    "name": "4D Nucleome Data Portal",
+    "institution": "Harvard Medical School (Department of Biomedical Informatics)",
+    "category": "Biology & Genomics",
+    "tags": [
+      "3D genome",
+      "Hi-C",
+      "chromatin",
+      "imaging"
+    ],
+    "summary": "Data on how the genome folds in 3D inside the nucleus.",
+    "contents": "Hi-C and related chromatin conformation, imaging and sequencing data from the NIH 4D Nucleome program, with processed contact maps and visualization.",
+    "use_cases": [
+      "Study chromatin loops and domains",
+      "Compare genome folding across cell types",
+      "Train 3D genome models"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None for public data",
+      "formats": [
+        "mcool",
+        "hic",
+        "BED",
+        "FASTQ"
+      ]
+    },
+    "update_frequency": "Ongoing",
+    "coverage": "Human and mouse cell lines",
+    "license": "Free for research",
+    "url": "https://data.4dnucleome.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "hubmap",
+    "name": "HuBMAP Data Portal",
+    "institution": "Human BioMolecular Atlas Program (Carnegie Mellon, University of Pittsburgh, Harvard and others)",
+    "category": "Biology & Genomics",
+    "tags": [
+      "single-cell",
+      "spatial biology",
+      "tissue atlas",
+      "human"
+    ],
+    "summary": "Single-cell and spatial maps of healthy human tissues.",
+    "contents": "Single-cell RNA and ATAC sequencing, spatial imaging and proteomics from dozens of human organs, with a common coordinate framework and processed results.",
+    "use_cases": [
+      "Explore cell types in healthy tissue",
+      "Use as a reference for disease studies",
+      "Train spatial biology models"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None for open data; controlled access for raw sequence",
+      "formats": [
+        "H5AD",
+        "OME-TIFF",
+        "CSV"
+      ]
+    },
+    "update_frequency": "Continuous",
+    "coverage": "Healthy human tissues",
+    "license": "Creative Commons Attribution 4.0 (open data)",
+    "url": "https://portal.hubmapconsortium.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "mirbase",
+    "name": "miRBase",
+    "institution": "University of Manchester",
+    "category": "Biology & Genomics",
+    "tags": [
+      "microRNA",
+      "RNA",
+      "sequences",
+      "nomenclature"
+    ],
+    "summary": "The official registry of microRNA sequences and names.",
+    "contents": "Published microRNA hairpin and mature sequences, genome locations, names and literature for hundreds of species.",
+    "use_cases": [
+      "Look up or name microRNAs",
+      "Annotate small-RNA sequencing",
+      "Build miRNA target prediction pipelines"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "FASTA",
+        "GFF3"
+      ]
+    },
+    "update_frequency": "Occasional",
+    "coverage": "270+ species",
+    "license": "Free (public domain)",
+    "url": "https://mirbase.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "human-protein-atlas",
+    "name": "Human Protein Atlas",
+    "institution": "KTH Royal Institute of Technology (Sweden)",
+    "category": "Biology & Genomics",
+    "tags": [
+      "proteins",
+      "tissue expression",
+      "cancer",
+      "cell atlas"
+    ],
+    "summary": "Where every human protein is found in tissues, cells and cancers.",
+    "contents": "Protein and RNA expression across tissues, cell types, single cells, blood, brain and cancers, with antibody images, subcellular locations and pathology survival associations.",
+    "use_cases": [
+      "Check where a gene is expressed",
+      "Find tissue-specific markers",
+      "Look for prognostic cancer genes"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "TSV",
+        "XML",
+        "JSON"
+      ],
+      "api_docs": "https://www.proteinatlas.org/about/download"
+    },
+    "update_frequency": "Annually",
+    "coverage": "Human",
+    "license": "Creative Commons Attribution-ShareAlike 4.0",
+    "url": "https://www.proteinatlas.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "pharmgkb",
+    "name": "ClinPGx (formerly PharmGKB)",
+    "institution": "Stanford University",
+    "category": "Health & Medicine",
+    "tags": [
+      "pharmacogenomics",
+      "drugs",
+      "genetics",
+      "dosing guidelines"
+    ],
+    "summary": "How genetic variation affects drug response, with clinical dosing guidelines.",
+    "contents": "Curated gene-drug associations, variant annotations, drug labels with genetic information, pathways and CPIC dosing guidelines.",
+    "use_cases": [
+      "Check genetic factors for a drug",
+      "Build pharmacogenomic decision support",
+      "Research drug response variability"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "Free account for some downloads",
+      "formats": [
+        "TSV",
+        "JSON"
+      ]
+    },
+    "update_frequency": "Monthly",
+    "coverage": "Human",
+    "license": "Creative Commons Attribution-ShareAlike 4.0",
+    "url": "https://www.clinpgx.org",
+    "notes": "PharmGKB merged with CPIC and other resources under the ClinPGx name in 2025.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "cadd",
+    "name": "CADD (Combined Annotation Dependent Depletion)",
+    "institution": "University of Washington and Berlin Institute of Health at Charité",
+    "category": "Biology & Genomics",
+    "tags": [
+      "genetics",
+      "variant scoring",
+      "deleteriousness"
+    ],
+    "summary": "Scores how harmful any single-letter change in the human genome is likely to be.",
+    "contents": "Precomputed deleteriousness scores for all 9 billion possible single-nucleotide variants plus common indels in the human genome, with an online tool to score new variants.",
+    "use_cases": [
+      "Prioritize variants in sequencing studies",
+      "Filter candidate disease mutations",
+      "Benchmark variant effect predictors"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None for non-commercial use",
+      "formats": [
+        "TSV (tabix)"
+      ]
+    },
+    "update_frequency": "Every year or two",
+    "coverage": "Human genome (GRCh37 and GRCh38)",
+    "license": "Free for non-commercial use; commercial license required",
+    "url": "https://cadd.gs.washington.edu",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "sgd",
+    "name": "Saccharomyces Genome Database (SGD)",
+    "institution": "Stanford University",
+    "category": "Biology & Genomics",
+    "tags": [
+      "yeast",
+      "model organism",
+      "genes"
+    ],
+    "summary": "The reference database for baker's yeast genes and their functions.",
+    "contents": "Curated gene descriptions, sequences, functions, phenotypes, interactions, regulation and literature for Saccharomyces cerevisiae, plus the YeastMine query tool.",
+    "use_cases": [
+      "Look up yeast gene function",
+      "Design yeast experiments",
+      "Mine yeast data in bulk"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "GFF",
+        "FASTA",
+        "TSV"
+      ],
+      "api_docs": "https://www.yeastgenome.org/downloads"
+    },
+    "update_frequency": "Continuous",
+    "coverage": "S. cerevisiae",
+    "license": "Creative Commons Attribution 4.0",
+    "url": "https://www.yeastgenome.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "flybase",
+    "name": "FlyBase",
+    "institution": "Harvard University, Indiana University and University of Cambridge",
+    "category": "Biology & Genomics",
+    "tags": [
+      "Drosophila",
+      "model organism",
+      "genes"
+    ],
+    "summary": "The main database of fruit fly genes, alleles and stocks.",
+    "contents": "Genome annotations, gene functions, alleles, phenotypes, expression, stocks and literature for Drosophila melanogaster and related species.",
+    "use_cases": [
+      "Look up fly genes and alleles",
+      "Find human disease models in flies",
+      "Download fly genome annotations"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "GFF",
+        "FASTA",
+        "TSV"
+      ]
+    },
+    "update_frequency": "Quarterly",
+    "coverage": "Drosophila species",
+    "license": "Creative Commons Attribution 4.0",
+    "url": "https://flybase.org",
+    "notes": "US funding for the Harvard team was cut in 2025; releases have continued, but check status.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "wormbase",
+    "name": "WormBase",
+    "institution": "California Institute of Technology and partners",
+    "category": "Biology & Genomics",
+    "tags": [
+      "C. elegans",
+      "nematodes",
+      "model organism"
+    ],
+    "summary": "The reference database for C. elegans and other nematodes, now in archive mode.",
+    "contents": "Gene models, functions, phenotypes, expression, cell lineage, anatomy and literature for C. elegans and related worms.",
+    "use_cases": [
+      "Look up worm genes",
+      "Download nematode genome annotations",
+      "Study nematode biology"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "GFF",
+        "FASTA",
+        "ACeDB"
+      ]
+    },
+    "update_frequency": "No longer updated",
+    "coverage": "C. elegans and other nematodes",
+    "license": "Creative Commons Attribution 4.0",
+    "url": "https://wormbase.org",
+    "notes": "Final release WS298 in late 2025; site stays online as an archive and curation moves to the Alliance of Genome Resources.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "zfin",
+    "name": "ZFIN (Zebrafish Information Network)",
+    "institution": "University of Oregon",
+    "category": "Biology & Genomics",
+    "tags": [
+      "zebrafish",
+      "model organism",
+      "genes"
+    ],
+    "summary": "The reference database for zebrafish genetics and development.",
+    "contents": "Genes, mutants, transgenic lines, gene expression, phenotypes, anatomy, human disease models and antibodies for zebrafish.",
+    "use_cases": [
+      "Find zebrafish mutants for a gene",
+      "Look up expression during development",
+      "Use zebrafish as a disease model"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "TSV",
+        "GFF"
+      ]
+    },
+    "update_frequency": "Daily",
+    "coverage": "Zebrafish",
+    "license": "Creative Commons Attribution 4.0",
+    "url": "https://zfin.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "pombase",
+    "name": "PomBase",
+    "institution": "University of Cambridge",
+    "category": "Biology & Genomics",
+    "tags": [
+      "fission yeast",
+      "model organism",
+      "genes"
+    ],
+    "summary": "The reference database for fission yeast.",
+    "contents": "Curated genome sequence, gene functions, phenotypes, interactions and literature for Schizosaccharomyces pombe.",
+    "use_cases": [
+      "Look up fission yeast gene function",
+      "Download genome annotations",
+      "Compare with budding yeast"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "GFF",
+        "FASTA",
+        "TSV"
+      ]
+    },
+    "update_frequency": "Continuous",
+    "coverage": "S. pombe",
+    "license": "Creative Commons Attribution 4.0",
+    "url": "https://www.pombase.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "rgd",
+    "name": "Rat Genome Database (RGD)",
+    "institution": "Medical College of Wisconsin",
+    "category": "Biology & Genomics",
+    "tags": [
+      "rat",
+      "model organism",
+      "disease models"
+    ],
+    "summary": "Genetic, genomic and disease data for the laboratory rat.",
+    "contents": "Rat genes, quantitative trait loci, strains, phenotypes, disease and pathway annotations, with comparative data for human, mouse and other species.",
+    "use_cases": [
+      "Find rat models of a human disease",
+      "Compare genes across species",
+      "Download rat genome annotations"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "TSV",
+        "GFF"
+      ]
+    },
+    "update_frequency": "Weekly",
+    "coverage": "Rat plus comparative species",
+    "license": "Creative Commons Attribution 4.0",
+    "url": "https://rgd.mcw.edu",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "zinc",
+    "name": "ZINC Database",
+    "institution": "University of California, San Francisco (Irwin and Shoichet Labs)",
+    "category": "Biology & Genomics",
+    "tags": [
+      "chemistry",
+      "drug discovery",
+      "molecules",
+      "docking"
+    ],
+    "summary": "Billions of purchasable compounds ready for virtual screening.",
+    "contents": "Commercially available small molecules in ready-to-dock 3D formats, with properties, vendors and subsets (ZINC22 has more than 37 billion molecules).",
+    "use_cases": [
+      "Run virtual drug screening",
+      "Find purchasable analogs of a hit",
+      "Train molecular property models"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "SMILES",
+        "SDF",
+        "MOL2",
+        "DB2"
+      ]
+    },
+    "update_frequency": "Ongoing",
+    "coverage": "Commercial chemical space",
+    "license": "Free to use",
+    "url": "https://cartblanche22.docking.org",
+    "notes": "Older ZINC15 and ZINC20 remain available.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "bindingdb",
+    "name": "BindingDB",
+    "institution": "University of California San Diego (Skaggs School of Pharmacy)",
+    "category": "Biology & Genomics",
+    "tags": [
+      "drug discovery",
+      "binding affinity",
+      "proteins",
+      "chemistry"
+    ],
+    "summary": "Measured binding strengths between drug-like molecules and proteins.",
+    "contents": "Millions of experimental binding measurements (Ki, Kd, IC50, EC50) between small molecules and protein targets, curated from journals, patents and other databases.",
+    "use_cases": [
+      "Train drug-target affinity models",
+      "Find known binders for a target",
+      "Benchmark docking methods"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "TSV",
+        "SDF"
+      ]
+    },
+    "update_frequency": "Monthly",
+    "coverage": "Thousands of protein targets",
+    "license": "Creative Commons Attribution 3.0",
+    "url": "https://www.bindingdb.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "sabdab",
+    "name": "SAbDab (Structural Antibody Database)",
+    "institution": "University of Oxford (Oxford Protein Informatics Group)",
+    "category": "Biology & Genomics",
+    "tags": [
+      "antibodies",
+      "protein structure",
+      "immunology"
+    ],
+    "summary": "Every antibody structure in the Protein Data Bank, annotated and updated weekly.",
+    "contents": "All antibody and nanobody structures from the PDB with consistent annotation of chains, antigens, affinities and numbering, plus therapeutic antibody data (Thera-SAbDab).",
+    "use_cases": [
+      "Train antibody design models",
+      "Find structures for an antigen",
+      "Study antibody-antigen binding"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "PDB",
+        "TSV"
+      ]
+    },
+    "update_frequency": "Weekly",
+    "coverage": "All PDB antibody structures",
+    "license": "Creative Commons Attribution 4.0",
+    "url": "https://opig.stats.ox.ac.uk/webapps/sabdab-sabpred/sabdab",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "hmdb",
+    "name": "Human Metabolome Database (HMDB)",
+    "institution": "University of Alberta (Wishart Lab)",
+    "category": "Biology & Genomics",
+    "tags": [
+      "metabolomics",
+      "metabolites",
+      "chemistry",
+      "biomarkers"
+    ],
+    "summary": "Detailed data on more than 200,000 metabolites found in the human body.",
+    "contents": "Chemical structures, concentrations in body fluids and tissues, disease associations, spectra (NMR and MS), pathways and enzymes for human metabolites.",
+    "use_cases": [
+      "Identify metabolites in mass spec data",
+      "Find biomarkers for a disease",
+      "Annotate metabolomics studies"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "XML",
+        "SDF",
+        "CSV"
+      ]
+    },
+    "update_frequency": "Occasional",
+    "coverage": "Human",
+    "license": "Free for non-commercial use",
+    "url": "https://hmdb.ca",
+    "notes": "Commercial use requires permission.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "foodb",
+    "name": "FooDB",
+    "institution": "University of Alberta (Wishart Lab)",
+    "category": "Health & Medicine",
+    "tags": [
+      "food",
+      "nutrition",
+      "chemistry",
+      "compounds"
+    ],
+    "summary": "The largest database of chemical compounds found in foods.",
+    "contents": "Tens of thousands of compounds in nearly 1,000 foods, with concentrations, flavors, health effects and links to macronutrient and micronutrient content.",
+    "use_cases": [
+      "Analyze the chemistry of foods",
+      "Link diet to metabolomics",
+      "Build food recommendation or flavor tools"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV",
+        "JSON",
+        "XML"
+      ]
+    },
+    "update_frequency": "Occasional",
+    "coverage": "Raw and processed foods",
+    "license": "Free for non-commercial use",
+    "url": "https://foodb.ca",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "metabolomics-workbench",
+    "name": "Metabolomics Workbench",
+    "institution": "University of California San Diego (San Diego Supercomputer Center)",
+    "category": "Biology & Genomics",
+    "tags": [
+      "metabolomics",
+      "mass spectrometry",
+      "NMR"
+    ],
+    "summary": "The NIH national repository for metabolomics studies.",
+    "contents": "Raw and processed data from thousands of metabolomics studies, a reference set of metabolite structures (RefMet) and analysis tools.",
+    "use_cases": [
+      "Re-analyze published metabolomics data",
+      "Standardize metabolite names",
+      "Find studies on a disease or sample type"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "mwTab",
+        "JSON",
+        "raw MS files"
+      ],
+      "api_docs": "https://www.metabolomicsworkbench.org/tools/mw_rest.php"
+    },
+    "update_frequency": "Continuous",
+    "coverage": "Thousands of studies",
+    "license": "Free for research",
+    "url": "https://www.metabolomicsworkbench.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "gnps-massive",
+    "name": "GNPS and MassIVE",
+    "institution": "University of California San Diego",
+    "category": "Biology & Genomics",
+    "tags": [
+      "mass spectrometry",
+      "natural products",
+      "proteomics"
+    ],
+    "summary": "Open mass spectrometry data and spectral libraries for identifying molecules.",
+    "contents": "MassIVE stores thousands of public proteomics and metabolomics mass spectrometry datasets. GNPS adds community spectral libraries and molecular networking for natural products.",
+    "use_cases": [
+      "Identify unknown compounds from spectra",
+      "Re-analyze public proteomics data",
+      "Discover natural products"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None to download; free account for analysis",
+      "formats": [
+        "mzML",
+        "MGF",
+        "raw MS files"
+      ]
+    },
+    "update_frequency": "Continuous",
+    "coverage": "Global public datasets",
+    "license": "Creative Commons Zero (most libraries)",
+    "url": "https://massive.ucsd.edu",
+    "notes": "GNPS lives at gnps2.org.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "idigbio",
+    "name": "iDigBio",
+    "institution": "University of Florida and Florida State University",
+    "category": "Biology & Genomics",
+    "tags": [
+      "biodiversity",
+      "natural history",
+      "specimens",
+      "museums"
+    ],
+    "summary": "Over 100 million digitized museum specimen records with images.",
+    "contents": "Specimen records and images from hundreds of US natural history collections: species, locations, dates, collectors and media.",
+    "use_cases": [
+      "Map where a species has been collected",
+      "Study range shifts over time",
+      "Source images for species ID models"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "CSV (Darwin Core)",
+        "JSON"
+      ],
+      "api_docs": "https://www-new.idigbio.org/wiki/index.php/IDigBio_API"
+    },
+    "update_frequency": "Continuous",
+    "coverage": "Global specimens, 1700s onward",
+    "license": "Varies by provider; mostly CC0 or CC BY",
+    "url": "https://www.idigbio.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "vertnet",
+    "name": "VertNet",
+    "institution": "University of Colorado Boulder, University of Kansas and UC Berkeley (with partners)",
+    "category": "Biology & Genomics",
+    "tags": [
+      "biodiversity",
+      "vertebrates",
+      "specimens",
+      "museums"
+    ],
+    "summary": "Searchable records of vertebrate specimens from natural history museums.",
+    "contents": "Tens of millions of mammal, bird, fish, reptile and amphibian specimen records from museums worldwide, with locations, dates and tissues.",
+    "use_cases": [
+      "Map historical vertebrate distributions",
+      "Find specimens for research",
+      "Study trait change over time"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "CSV (Darwin Core)",
+        "JSON"
+      ]
+    },
+    "update_frequency": "Ongoing",
+    "coverage": "Global vertebrate collections",
+    "license": "Varies by provider; mostly CC0 or CC BY",
+    "url": "https://www.vertnet.org",
+    "notes": "Relaunched with a new portal in 2025.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "open-tree-of-life",
+    "name": "Open Tree of Life",
+    "institution": "University of Michigan, University of Florida and partners",
+    "category": "Biology & Genomics",
+    "tags": [
+      "phylogenetics",
+      "evolution",
+      "taxonomy"
+    ],
+    "summary": "One synthetic evolutionary tree for all 2.3 million named species.",
+    "contents": "A synthetic phylogeny combining published trees with taxonomy, plus the underlying study trees and a unified taxonomy, all queryable by API.",
+    "use_cases": [
+      "Get a phylogeny for any species list",
+      "Run comparative trait analyses",
+      "Teach evolution"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "Newick",
+        "JSON"
+      ],
+      "api_docs": "https://github.com/OpenTreeOfLife/germinator/wiki/Synthetic-tree-API-v3"
+    },
+    "update_frequency": "Occasional",
+    "coverage": "All named life",
+    "license": "Creative Commons Zero",
+    "url": "https://tree.opentreeoflife.org",
+    "notes": "R package rotl and Python package opentree.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "bold-systems",
+    "name": "BOLD Systems (Barcode of Life Data System)",
+    "institution": "University of Guelph (Centre for Biodiversity Genomics)",
+    "category": "Biology & Genomics",
+    "tags": [
+      "DNA barcoding",
+      "species identification",
+      "biodiversity"
+    ],
+    "summary": "The global library of DNA barcodes for identifying species.",
+    "contents": "Millions of DNA barcode sequences with specimen records, images and locations, grouped into barcode index numbers that approximate species.",
+    "use_cases": [
+      "Identify a species from a DNA sequence",
+      "Survey biodiversity with eDNA",
+      "Study genetic diversity across ranges"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None for public data",
+      "formats": [
+        "TSV",
+        "FASTA",
+        "JSON"
+      ]
+    },
+    "update_frequency": "Continuous",
+    "coverage": "Global, all major animal, plant and fungal groups",
+    "license": "Creative Commons Attribution (public records)",
+    "url": "https://boldsystems.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "amphibiaweb",
+    "name": "AmphibiaWeb",
+    "institution": "University of California, Berkeley",
+    "category": "Biology & Genomics",
+    "tags": [
+      "amphibians",
+      "biodiversity",
+      "conservation"
+    ],
+    "summary": "Species list and accounts for every known amphibian.",
+    "contents": "Taxonomy, species accounts, photos, range maps, conservation status and declines for more than 8,000 amphibian species.",
+    "use_cases": [
+      "Get an up-to-date amphibian species list",
+      "Study amphibian declines",
+      "Link species to conservation status"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "None",
+      "formats": [
+        "TXT",
+        "XML"
+      ],
+      "api_docs": "https://amphibiaweb.org/data/access.html"
+    },
+    "update_frequency": "Daily",
+    "coverage": "All amphibian species",
+    "license": "Free to use; cite AmphibiaWeb",
+    "url": "https://amphibiaweb.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "timetree",
+    "name": "TimeTree",
+    "institution": "Temple University (Institute for Genomics and Evolutionary Medicine)",
+    "category": "Biology & Genomics",
+    "tags": [
+      "evolution",
+      "divergence times",
+      "phylogenetics"
+    ],
+    "summary": "When any two species shared a common ancestor, based on published studies.",
+    "contents": "Divergence times synthesized from thousands of studies for more than 100,000 species, with timetrees you can download for any list of species.",
+    "use_cases": [
+      "Get a dated tree for comparative analysis",
+      "Teach evolutionary timescales",
+      "Calibrate molecular clocks"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "Newick",
+        "CSV"
+      ]
+    },
+    "update_frequency": "Occasional",
+    "coverage": "100,000+ species",
+    "license": "Free for research and education",
+    "url": "https://timetree.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "movebank",
+    "name": "Movebank",
+    "institution": "Max Planck Institute of Animal Behavior and University of Konstanz",
+    "category": "Biology & Genomics",
+    "tags": [
+      "animal tracking",
+      "migration",
+      "GPS",
+      "ecology"
+    ],
+    "summary": "Animal movement tracking data from thousands of studies.",
+    "contents": "GPS, satellite and sensor tracks for thousands of species, plus accelerometer data and environmental annotation tools. Many studies are public and archived in the Movebank Data Repository.",
+    "use_cases": [
+      "Study animal migration routes",
+      "Link movement to weather or land use",
+      "Visualize wildlife tracks"
+    ],
+    "access": {
+      "type": "API + Download",
+      "auth": "Free account; access set by each data owner",
+      "formats": [
+        "CSV",
+        "JSON"
+      ]
+    },
+    "update_frequency": "Continuous",
+    "coverage": "Global, many species",
+    "license": "Varies by study; repository data mostly CC0",
+    "url": "https://www.movebank.org",
+    "notes": "R package move2.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "global-dietary-database",
+    "name": "Global Dietary Database",
+    "institution": "Tufts University (Friedman School of Nutrition)",
+    "category": "Health & Medicine",
+    "tags": [
+      "nutrition",
+      "diet",
+      "global health"
+    ],
+    "summary": "What people eat in 185 countries, by age, sex, education and urban or rural area.",
+    "contents": "Estimated intake of more than 50 foods, beverages and nutrients built from over 1,000 national dietary surveys, from 1990 onward.",
+    "use_cases": [
+      "Compare diets across countries",
+      "Model diet-related disease burden",
+      "Track progress on nutrition goals"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "Free registration",
+      "formats": [
+        "CSV"
+      ]
+    },
+    "update_frequency": "Every few years",
+    "coverage": "185 countries, 1990 onward",
+    "license": "Free for non-commercial use",
+    "url": "https://gdd.nutrition.tufts.edu/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "food-101",
+    "name": "Food-101",
+    "institution": "ETH Zurich (Computer Vision Lab)",
+    "category": "Machine Learning & Computing",
+    "tags": [
+      "food",
+      "images",
+      "computer vision",
+      "benchmark"
+    ],
+    "summary": "101,000 food photos in 101 dish categories for training food recognition.",
+    "contents": "1,000 real-world photos for each of 101 popular dishes, split into training and test sets, collected from foodspotting.com.",
+    "use_cases": [
+      "Train food recognition or calorie-logging apps",
+      "Benchmark image classifiers",
+      "Teach deep learning"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "JPEG",
+        "JSON"
+      ]
+    },
+    "update_frequency": "Static",
+    "coverage": "101 dish classes",
+    "license": "Free for research (images from foodspotting.com)",
+    "url": "https://data.vision.ee.ethz.ch/cvl/datasets_extra/food-101/",
+    "notes": "Also on Hugging Face as ethz/food101.",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "earthstat",
+    "name": "EarthStat",
+    "institution": "University of Minnesota (Institute on the Environment) and McGill University",
+    "category": "Climate & Environment",
+    "tags": [
+      "agriculture",
+      "crops",
+      "land use",
+      "maps"
+    ],
+    "summary": "Global maps of where 175 crops are grown and how much they yield.",
+    "contents": "Gridded maps of harvested area and yield for 175 crops around 2000, plus cropland, pasture, fertilizer use and yield gap layers.",
+    "use_cases": [
+      "Map global crop production",
+      "Study yield gaps and food security",
+      "Link crops to climate data"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "GeoTIFF",
+        "NetCDF"
+      ]
+    },
+    "update_frequency": "Static",
+    "coverage": "Global, around 2000",
+    "license": "Creative Commons Attribution",
+    "url": "http://www.earthstat.org",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "global-yield-gap-atlas",
+    "name": "Global Yield Gap Atlas",
+    "institution": "University of Nebraska-Lincoln and Wageningen University",
+    "category": "Climate & Environment",
+    "tags": [
+      "agriculture",
+      "crop yields",
+      "food security"
+    ],
+    "summary": "How far actual crop yields fall short of what is possible, by region.",
+    "contents": "Yield potential, actual yields and yield gaps for major crops (maize, rice, wheat, soybean and others) in dozens of countries, from local weather, soil and crop simulation data.",
+    "use_cases": [
+      "Find where farms could produce more",
+      "Plan agricultural investment",
+      "Study food security"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None (free account for full downloads)",
+      "formats": [
+        "CSV",
+        "GIS"
+      ]
+    },
+    "update_frequency": "Occasional",
+    "coverage": "70+ countries",
+    "license": "Free for non-commercial use",
+    "url": "https://yieldgap.containers.wur.nl/",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "newa",
+    "name": "NEWA (Network for Environment and Weather Applications)",
+    "institution": "Cornell University (Integrated Pest Management Program)",
+    "category": "Climate & Environment",
+    "tags": [
+      "agriculture",
+      "weather",
+      "pests",
+      "crop disease"
+    ],
+    "summary": "Farm weather stations with pest and crop disease risk forecasts.",
+    "contents": "Hourly data from about 800 weather stations in the Northeast and Midwest, with models for insect pests, plant diseases and irrigation for apples, grapes, vegetables and field crops.",
+    "use_cases": [
+      "Time pesticide sprays",
+      "Forecast crop disease risk",
+      "Study weather effects on pests"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "CSV"
+      ]
+    },
+    "update_frequency": "Real time",
+    "coverage": "US Northeast and Midwest",
+    "license": "Free",
+    "url": "https://newa.cornell.edu",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "fapri-baseline",
+    "name": "FAPRI Baseline Outlook",
+    "institution": "University of Missouri (Food and Agricultural Policy Research Institute)",
+    "category": "Economics & Trade",
+    "tags": [
+      "agriculture",
+      "commodities",
+      "forecasts",
+      "farm income"
+    ],
+    "summary": "Ten-year projections for US crop and livestock markets and farm income.",
+    "contents": "Annual baseline projections of planted area, yields, prices, supply, demand, trade and net farm income for major US commodities, plus policy scenarios.",
+    "use_cases": [
+      "Forecast commodity prices",
+      "Assess farm policy changes",
+      "Plan agribusiness strategy"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "PDF",
+        "Excel"
+      ]
+    },
+    "update_frequency": "Annually",
+    "coverage": "US, next 10 years",
+    "license": "Free to use; cite FAPRI-MU",
+    "url": "https://fapri.missouri.edu",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  },
+  {
+    "id": "farmdoc",
+    "name": "farmdoc Data",
+    "institution": "University of Illinois Urbana-Champaign (Department of Agricultural and Consumer Economics)",
+    "category": "Economics & Trade",
+    "tags": [
+      "agriculture",
+      "farm economics",
+      "crop budgets",
+      "Illinois"
+    ],
+    "summary": "Crop budgets, farm income and land data for US Midwest farming.",
+    "contents": "Crop budgets, projected costs and returns, farmland values and rents, crop insurance tools and Illinois farm business records, updated through the year.",
+    "use_cases": [
+      "Estimate profitability of corn and soybeans",
+      "Compare farmland rents",
+      "Plan crop insurance choices"
+    ],
+    "access": {
+      "type": "Download",
+      "auth": "None",
+      "formats": [
+        "PDF",
+        "Excel"
+      ]
+    },
+    "update_frequency": "Several times a year",
+    "coverage": "Illinois and US Corn Belt",
+    "license": "Free to use",
+    "url": "https://farmdoc.illinois.edu",
+    "notes": "",
+    "last_checked": "2026-12-11"
+  }
+]
