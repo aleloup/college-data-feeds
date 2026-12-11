@@ -1,0 +1,42 @@
+# College Data Feeds
+
+A catalog of free data feeds and APIs published by universities, sorted by topic. Each entry says what the data contains, how you can use it, and how to get it (API or download, sign-up or not, formats, update frequency, license).
+
+## What's here
+
+| Path | What it is |
+| --- | --- |
+| `data/sources.json` | The catalog. Edit this file; everything else is generated from it. |
+| `data/sources.csv` | Spreadsheet version, generated. |
+| `site/index.html` | Searchable web page with filters, generated. Opens straight from disk. |
+| `site/template.html` | The page template. |
+| `scripts/build.py` | Validates the catalog and rebuilds the CSV and page. |
+| `scripts/check_links.py` | Reports source links that are broken or redirect. |
+
+## Add or change a source
+
+1. Edit `data/sources.json` (copy an existing entry as a starting point).
+2. Run `python3 scripts/build.py`. It refuses to build if a required field is missing.
+3. Optionally run `python3 scripts/check_links.py` to catch dead links.
+4. Commit all changed files.
+
+## Entry fields
+
+| Field | Meaning |
+| --- | --- |
+| `id` | Short unique name, lowercase with dashes |
+| `name`, `institution` | What it is and who publishes it |
+| `category` | One topic: Finance & Markets, Economics & Trade, Politics & Society, Health & Medicine, Climate & Environment, Science & Research, Machine Learning & Computing, Data Repositories |
+| `tags` | Free-form labels for search |
+| `summary` | One sentence |
+| `contents` | What the data is made of: variables, granularity, history |
+| `use_cases` | Concrete things you can do with it |
+| `access.type` | `API`, `Download`, or `API + Download` |
+| `access.auth` | `None`, or what sign-up is needed |
+| `access.formats`, `access.api_docs` | File formats and API documentation link |
+| `update_frequency`, `coverage`, `license` | How fresh, how wide, what rules |
+| `url`, `notes`, `last_checked` | Main link, gotchas, date someone last checked it |
+
+## Caveats
+
+Most university data is published as downloadable files, not live APIs; the `access.type` field says which. Licenses and sign-up rules change, so confirm on the source before building a product on it. Several sources (for example IHME and Eviction Lab) are free for non-commercial use only.
