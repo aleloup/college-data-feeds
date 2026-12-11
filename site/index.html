@@ -4,16 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>College Data Feeds</title>
+<meta name="claude:search" content="A searchable directory of free data feeds and APIs published by universities. Filter by topic or access type and expand each card to see what the data contains and how to use it. A clean card grid in the style of a public data catalog.">
 <style>
-  :root {
-    --bg: #f6f4ef; --card: #ffffff; --ink: #1d1d1b; --muted: #6b6860; --line: #e2ded4;
-    --accent: #0f5c4d; --accent-soft: #e3efe9; --warn: #8a4b0f; --warn-soft: #f6ead9;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #151513; --card: #1f1f1c; --ink: #ecebe6; --muted: #a09d94; --line: #34332e;
-      --accent: #6fc2ab; --accent-soft: #1e3530; --warn: #e6b07a; --warn-soft: #3a2c1c; }
-  }
-  * { box-sizing: border-box; }
+  :root { color-scheme: light dark;
+    --bg: light-dark(#f6f4ef, #151513); --card: light-dark(#ffffff, #1f1f1c); --ink: light-dark(#1d1d1b, #ecebe6);
+    --muted: light-dark(#6b6860, #a09d94); --line: light-dark(#e2ded4, #34332e);
+    --accent: light-dark(#0f5c4d, #6fc2ab); --accent-soft: light-dark(#e3efe9, #1e3530);
+    --warn: light-dark(#8a4b0f, #e6b07a); --warn-soft: light-dark(#f6ead9, #3a2c1c); }
+  :root[data-theme=light] { color-scheme: light; } :root[data-theme=dark] { color-scheme: dark; }
+  * { box-sizing: border-box; min-width: 0; }
   body { margin: 0; background: var(--bg); color: var(--ink);
     font: 15px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
   header { padding: 40px 24px 16px; max-width: 1100px; margin: 0 auto; }
