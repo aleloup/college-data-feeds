@@ -84,7 +84,26 @@ const safeUrl = u => /^https?:\/\//.test(u || "") ? u : "#";
 const noKey = s => /^none/i.test(s.access.auth);
 const fresh = s => /daily|weekly|real time|hourly/i.test(s.update_frequency);
 const stale = s => /no longer updated/i.test(s.update_frequency);
-const hay = SOURCES.map(s => [s.name, s.institution, s.category, s.summary, s.contents, s.tags.join(" "), s.use_cases.join(" "), s.access.type, s.access.auth].join(" ").toLowerCase());
+// Search fields, most telling first. A word found in a heavier field ranks the source higher.
+const FIELDS = [[s => s.name, 10], [s => s.tags.join(" ") + " " + s.category, 6], [s => s.summary, 4],
+  [s => s.use_cases.join(" "), 3], [s => s.institution, 3], [s => s.contents, 1], [s => s.access.type + " " + s.access.auth, 1]];
+const idx = SOURCES.map(s => FIELDS.map(([f, wt]) => [f(s).toLowerCase(), wt]));
+const wordRe = w => new RegExp("(^|[^a-z0-9])" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+function score(i, words, res) {
+  let total = 0;
+  for (let k = 0; k < words.length; k++) {
+    let best = 0;
+    for (const [text, wt] of idx[i]) {
+      if (!text.includes(words[k])) continue;
+      const v = res[k].test(text) ? wt : wt / 2; // word start beats a match inside another word
+      if (v > best) best = v;
+      total += v / 10;                           // small bonus for matching in several fields
+    }
+    if (!best) return 0;
+    total += best;
+  }
+  return total;
+}
 const cats = [...new Set(SOURCES.map(s => s.category))].sort();
 
 $("intro").textContent = `${SOURCES.length} datasets and APIs from Harvard, MIT, Dartmouth and hundreds more, with what each one contains and how you can use it.`;
@@ -114,12 +133,16 @@ function detail(s) {
 
 function render() {
   const c = $("cat").value, words = $("q").value.toLowerCase().split(/\s+/).filter(Boolean);
-  const hits = [];
+  const res = words.map(wordRe), found = [];
   SOURCES.forEach((s, i) => {
     if ((!c || s.category === c) && (!$("api").checked || s.access.type.includes("API")) &&
-        (!$("open").checked || noKey(s)) && (!$("fresh").checked || fresh(s)) &&
-        words.every(w => hay[i].includes(w))) hits.push(card(s, i));
+        (!$("open").checked || noKey(s)) && (!$("fresh").checked || fresh(s))) {
+      const sc = words.length ? score(i, words, res) : 1;
+      if (sc) found.push([sc, i]);
+    }
   });
+  if (words.length) found.sort((a, b) => b[0] - a[0] || a[1] - b[1]);
+  const hits = found.map(([, i]) => card(SOURCES[i], i));
   $("count").textContent = `${hits.length} of ${SOURCES.length} sources`;
   $("list").innerHTML = hits.length ? hits.join("") : `<div class="empty">No sources match. Try fewer words or clear a filter.</div>`;
 }
