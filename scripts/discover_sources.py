@@ -46,6 +46,11 @@ ACADEMIC = re.compile(
     r"\bETH\b|\bEPFL\b|\bMIT\b|caltech|school of|faculty of|academia sinica|"
     r"\bUC\s|\bUCLA\b|\bUCL\b|\bKU Leuven\b|\bTU\s|\bTU[A-Z]?\b|\bLMU\b",
     re.IGNORECASE)
+# Names that contain "university" but are consortia or labs outside any one university.
+NOT_ACADEMIC = re.compile(
+    r"university corporation for atmospheric|universities space research|universities research association|"
+    r"association of universities|universities allied for",
+    re.IGNORECASE)
 # Hosts shared by many unrelated projects: never treat a match on these as "already in the catalog".
 SHARED_HOSTS = {"github.com", "zenodo.org", "doi.org", "figshare.com", "osf.io", "dataverse.org",
                 "sites.google.com", "drive.google.com", "data.mendeley.com", "gitlab.com"}
@@ -92,6 +97,7 @@ def parse_record(xml_bytes):
                 "name": next(iter(texts(inst, "institutionname")), ""),
                 "country": next(iter(texts(inst, "institutioncountry")), ""),
                 "type": next(iter(texts(inst, "institutiontype")), ""),
+                "roles": [r.lower() for r in texts(inst, "responsibilitytype")],
             })
     apis = [{"type": e.get("apiType") or e.get("apitype") or "", "url": (e.text or "").strip()}
             for e in root.iter() if local(e.tag) == "api"]
@@ -116,6 +122,24 @@ def host(url):
     return h[4:] if h.startswith("www.") else h
 
 
+def site_key(url):
+    """What counts as "the same site". Usually the host, but on shared hosts (Dataverse
+    installations, GitHub and the like) one host carries many collections, so add the path."""
+    h = host(url)
+    if h in SHARED_HOSTS or "dataverse" in h:
+        path = urlparse(url if "://" in url else "https://" + url).path.strip("/").lower()
+        return h + "/" + path if path else h
+    return h
+
+
+def runs_it(inst):
+    """True if the institution looks academic and does more than fund the repository."""
+    if not ACADEMIC.search(inst["name"]) or NOT_ACADEMIC.search(inst["name"]):
+        return False
+    roles = inst.get("roles") or []
+    return not roles or any(r != "funding" for r in roles)
+
+
 def norm(name):
     return re.sub(r"[^a-z0-9]+", " ", name.lower()).strip()
 
@@ -123,7 +147,7 @@ def norm(name):
 def is_candidate(rec, today):
     if not rec.get("url") or not rec.get("name"):
         return False
-    if not any(ACADEMIC.search(i["name"]) for i in rec["institutions"]):
+    if not any(runs_it(i) for i in rec["institutions"]):
         return False
     if rec["database_access"] and "open" not in rec["database_access"]:
         return False
@@ -157,8 +181,8 @@ def main():
     cache = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
     reviewed = json.loads(REVIEWED.read_text(encoding="utf-8")) if REVIEWED.exists() else {}
     catalog = json.loads(SOURCES.read_text(encoding="utf-8"))
-    known_hosts = {host(u) for s in catalog for u in (s["url"], s["access"].get("api_docs") or "") if u}
-    known_hosts -= SHARED_HOSTS
+    known_sites = {site_key(u) for s in catalog for u in (s["url"], s["access"].get("api_docs") or "") if u}
+    known_sites -= SHARED_HOSTS
     known_names = {norm(s["name"]) for s in catalog}
 
     ids = list_ids()
@@ -186,7 +210,7 @@ def main():
     for rid, rec in cache.items():
         if rid not in ids or rid in reviewed or not is_candidate(rec, today):
             continue
-        if host(rec["url"]) in known_hosts or norm(rec["name"]) in known_names:
+        if site_key(rec["url"]) in known_sites or norm(rec["name"]) in known_names:
             continue
         candidates.append({
             "re3data_id": rid,
@@ -205,6 +229,10 @@ def main():
     candidates.sort(key=lambda c: (-score(cache[c["re3data_id"]]), c["first_seen"], c["name"].lower()))
     CANDIDATES.write_text(json.dumps(candidates, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"{len(candidates)} candidates written to {CANDIDATES.relative_to(ROOT)}.")
+    if os.environ.get("GITHUB_ACTIONS"):
+        print(f"::notice title=Discovery::{len(ids)} in registry, {len(new)} fetched, {len(candidates)} candidates")
+        for c in candidates[:8]:
+            print(f"::notice title=Candidate::{c['name']} | {'; '.join(c['institutions'][:2])} | {c['url']}")
 
     if args.summary:
         lines = [f"## Source discovery, {today}", "",
