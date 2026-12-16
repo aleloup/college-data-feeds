@@ -1,0 +1,18 @@
+// Cloudflare Worker for the College Data Feeds site. Free plan is enough.
+// This Worker has no domain or route of its own: the projects Worker (repo aleloup/projects)
+// (projects.alexleloup.com) forwards /college-data-feeds/* to it.
+// It never touches the news-app Worker, its database, or any DNS record.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "college-data-feeds",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

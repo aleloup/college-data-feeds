@@ -1,4 +1,4 @@
-"""Validate data/sources.json, then write data/sources.csv and site/index.html.
+"""Validate data/sources.json, then write data/sources.csv, site/index.html and the public website.
 
 Run from the repository root:  python3 scripts/build.py
 """
@@ -6,6 +6,9 @@ import csv
 import json
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build_site  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "data" / "sources.json"
@@ -60,8 +63,13 @@ def main():
                         s["coverage"], s["license"], s["url"], s.get("notes", ""), s["last_checked"]])
 
     data = json.dumps(sources, ensure_ascii=False).replace("</", "<\\/")
-    HTML_OUT.write_text(TEMPLATE.read_text(encoding="utf-8").replace("/*DATA*/[]", data), encoding="utf-8")
-    print(f"OK: {len(sources)} sources -> {CSV_OUT.name}, {HTML_OUT.relative_to(ROOT)}")
+    standalone = TEMPLATE.read_text(encoding="utf-8").replace("/*DATA*/[]", data)
+    for marker in ("<!--HEAD-->", "<!--STATIC-->", "<!--NOSCRIPT-->", "<!--SUGGEST-->"):
+        standalone = standalone.replace(marker, "")
+    HTML_OUT.write_text(standalone, encoding="utf-8")
+    pages = build_site.build(sources, CSV_OUT)
+    print(f"OK: {len(sources)} sources -> {CSV_OUT.name}, {HTML_OUT.relative_to(ROOT)}, "
+          f"{build_site.OUT.relative_to(ROOT)}/ ({pages} pages)")
 
 
 if __name__ == "__main__":
