@@ -1,0 +1,81 @@
+# Weekly link check for data/sources.json.
+#
+# Every Monday this checks every source link. When a link has moved permanently it updates the
+# address; when a link is dead it adds a "link_problems" note to that source. Then it rebuilds the
+# generated files and opens (or refreshes) one pull request, "Weekly link check", for review.
+# Nothing is merged automatically.
+#
+# One-time setup: Settings > Actions > General > Workflow permissions > tick
+# "Allow GitHub Actions to create and approve pull requests". Without it the check still runs and
+# its report shows on the run's summary page, but no pull request is opened.
+#
+# Run it by hand: Actions tab > Check links > Run workflow.
+# On a pull request that changes the checker, it runs as a report only.
+
+name: Check links
+
+on:
+  schedule:
+    - cron: "17 13 * * 1"   # Mondays 13:17 UTC
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - scripts/check_links.py
+      - .github/workflows/check-links.yml
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: check-links-${{ github.event_name }}
+  cancel-in-progress: true
+
+env:
+  BOT_BRANCH: bot/link-check
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Check every link
+        run: |
+          apply=""
+          if [ "${{ github.event_name }}" != "pull_request" ]; then apply="--apply"; fi
+          # Exit code 1 only means some catalog links are broken, which the report covers.
+          python3 scripts/check_links.py $apply --report "$RUNNER_TEMP/report.md" || [ $? -eq 1 ]
+          cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Rebuild and open a pull request
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data/sources.json; then
+            echo "No link changes this week."
+            exit 0
+          fi
+          python3 scripts/build.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -C "$BOT_BRANCH"
+          git add -A
+          git commit -m "Weekly link check $(date -u +%Y-%m-%d)"
+          git push --force origin "$BOT_BRANCH"
+          {
+            echo "Automatic weekly link check. Review the changes, then merge or close."
+            echo "Moved links are already updated in the diff. Broken links are only marked with a"
+            echo "\`link_problems\` note on the source; nothing is deleted."
+            echo
+            cat "$RUNNER_TEMP/report.md"
+          } > "$RUNNER_TEMP/body.md"
+          number=$(gh pr list --head "$BOT_BRANCH" --state open --json number --jq '.[0].number')
+          if [ -n "$number" ]; then
+            gh pr edit "$number" --body-file "$RUNNER_TEMP/body.md"
+          else
+            gh pr create --base "${{ github.event.repository.default_branch }}" --head "$BOT_BRANCH" \
+              --title "Weekly link check" --body-file "$RUNNER_TEMP/body.md"
+          fi

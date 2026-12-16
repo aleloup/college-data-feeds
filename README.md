@@ -14,7 +14,8 @@ A catalog of free data feeds and APIs published by universities, sorted by topic
 | `public/college-data-feeds/` | The public website, generated: search page, one page per source, one per topic, `sitemap.xml`. |
 | `scripts/build_site.py` | Generates `public/`. Called by `build.py`; the site address is set at the top. |
 | `scripts/build.py` | Validates the catalog and rebuilds the CSV and page. |
-| `scripts/check_links.py` | Reports source links that are broken or redirect. |
+| `scripts/check_links.py` | Checks every link; with `--apply` updates moved links and marks dead ones. |
+| `.github/workflows/check-links.yml` | Runs the link check every Monday and opens a pull request with any fixes. |
 | `scripts/merge_batches.py` | Folds `data/batches/*.json` into the catalog, skipping duplicate ids and URLs. |
 
 ## Website
@@ -50,6 +51,13 @@ It needs one repository secret, `HUB_PUSH_TOKEN`: a fine-grained GitHub token wi
 | `access.formats`, `access.api_docs` | File formats and API documentation link |
 | `update_frequency`, `coverage`, `license` | How fresh, how wide, what rules |
 | `url`, `notes`, `last_checked` | Main link, gotchas, date someone last checked it |
+| `link_problems` | Written by the link check only: which link is dead, the error, and since when |
+
+## Link checks
+
+A GitHub Action checks every `url` and `api_docs` link each Monday. Links that moved permanently are updated to the new address. Dead links (404, gone, unknown host) get a `link_problems` note on the source, which clears itself once the link works again; nothing is deleted. Sites that refuse automated checks or time out are only listed in the report. Any change arrives as one pull request named "Weekly link check" for review. The report for every run is on its page in the Actions tab, and you can start a run there with "Run workflow".
+
+One-time setup so the Action can open that pull request: Settings > Actions > General > Workflow permissions > tick "Allow GitHub Actions to create and approve pull requests".
 
 ## Caveats
 
