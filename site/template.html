@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>College Data Feeds</title>
+<title>College Data Feeds: free university data feeds and APIs</title>
+<!--HEAD-->
 <meta name="claude:search" content="A searchable directory of free data feeds and APIs published by universities. Search, sort or filter by topic and access, then click a card to open a side drawer with what the data contains, how to use it and how to access it. Dark header with a large search box over a grid of slim cards, like a public data catalog.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -55,6 +56,10 @@ dt{color:var(--muted)}dd{margin:0;overflow-wrap:anywhere}
 .go{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--hot);color:#fff;text-decoration:none;font-weight:600;border:0;cursor:pointer}
 .btn.ghost{background:none;color:var(--ink);border:1px solid var(--line)}
+.topics{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:18px;font-size:14px;max-width:900px}
+.topics a{color:#b7d3de}.topics a:hover{color:#fff}
+.topics .label{color:#7fa3b2}
+footer a{color:var(--hot-ink)}
 footer{max-width:1440px;margin:0 auto;padding:0 max(5vw,16px) 40px;color:var(--muted);font-size:14px}
 @media (max-width:700px){.tb{position:static;gap:4px 16px}.tb select{flex:1 1 150px}#count{margin-left:0;width:100%}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -65,6 +70,7 @@ footer{max-width:1440px;margin:0 auto;padding:0 max(5vw,16px) 40px;color:var(--m
   <h1>Free data from universities, in one place</h1>
   <p id="intro">Datasets and APIs from Harvard, MIT, Dartmouth and hundreds more, with what each one contains and how you can use it.</p>
   <input type="search" id="q" placeholder="Try stocks, drought, elections" aria-label="Search sources">
+  <!--STATIC-->
 </section>
 <div class="tb">
   <select id="cat" aria-label="Topic"><option value="">All topics</option></select>
@@ -78,15 +84,17 @@ footer{max-width:1440px;margin:0 auto;padding:0 max(5vw,16px) 40px;color:var(--m
   <label><input type="checkbox" id="fresh"> Updated daily or weekly</label>
   <span id="count"></span>
 </div>
-<main id="list"></main>
+<main id="list"><!--NOSCRIPT--></main>
 <dialog id="drawer" aria-label="Source details"></dialog>
-<footer>Details were checked on the date shown for each source. Licenses and access rules change, so confirm on the source before building on it.</footer>
+<footer><!--DOWNLOADS-->Details were checked on the date shown for each source. Licenses and access rules change, so confirm on the source before building on it.</footer>
 <script>
 const SOURCES = /*DATA*/[];
+const PAGE_BASE = /*PAGEBASE*/"";
 {
 const $ = id => document.getElementById(id);
 const esc = t => String(t ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
 const safeUrl = u => /^https?:\/\//.test(u || "") ? u : "#";
+const pageUrl = s => `${PAGE_BASE}/sources/${encodeURIComponent(s.id)}/`;
 const noKey = s => /^none/i.test(s.access.auth);
 const fresh = s => /daily|weekly|real time|hourly/i.test(s.update_frequency);
 const stale = s => /no longer updated/i.test(s.update_frequency);
@@ -134,7 +142,7 @@ function detail(s) {
     <dt>Formats</dt><dd>${esc(s.access.formats.join(", "))}</dd><dt>Updated</dt><dd>${esc(s.update_frequency)}</dd>
     <dt>Coverage</dt><dd>${esc(s.coverage)}</dd><dt>License</dt><dd>${esc(s.license)}</dd>
     ${s.notes ? `<dt>Notes</dt><dd>${esc(s.notes)}</dd>` : ""}<dt>Checked</dt><dd>${esc(s.last_checked)}</dd></dl>
-  <p class="go"><a class="btn" href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">Open source</a>${s.access.api_docs ? `<a class="btn ghost" href="${esc(safeUrl(s.access.api_docs))}" target="_blank" rel="noopener">API docs</a>` : ""}</p>`;
+  <p class="go"><a class="btn" href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">Open source</a>${s.access.api_docs ? `<a class="btn ghost" href="${esc(safeUrl(s.access.api_docs))}" target="_blank" rel="noopener">API docs</a>` : ""}${PAGE_BASE ? `<a class="btn ghost" href="${esc(pageUrl(s))}">Full page</a>` : ""}</p>`;
 }
 
 // Turns free-text update frequencies into a rank: 0 is real time, 9 is no longer updated.
