@@ -21,12 +21,18 @@ A catalog of free data feeds and APIs published by universities, sorted by topic
 
 The site is served at **projects.alexleloup.com/college-data-feeds**. The hub in [aleloup/projects](https://github.com/aleloup/projects) copies the whole `public/college-data-feeds/` folder into its own `public/` and serves it. Every link in it starts with `/college-data-feeds/`. To preview locally, run `python3 -m http.server -d public 8000` and open http://localhost:8000/college-data-feeds/.
 
+### Automatic updates to the live site
+
+`.github/workflows/sync-to-hub.yml` runs on every push to `main` that changes the catalog, including merged link-check and new-source pull requests. It rebuilds the site, copies `public/college-data-feeds/` into aleloup/projects, rebuilds the hub's landing page and pushes to the hub's `main`. The hub's own Deploy workflow then publishes it. If nothing changed, it pushes nothing. You can also run it by hand from the Actions tab (Sync to hub > Run workflow).
+
+It needs one repository secret, `HUB_PUSH_TOKEN`: a fine-grained GitHub token with access to **only** aleloup/projects and **Contents: Read and write**. Until it exists, the workflow skips with a warning.
+
 ## Add or change a source
 
 1. Edit `data/sources.json` (copy an existing entry as a starting point).
 2. Run `python3 scripts/build.py`. It refuses to build if a required field is missing.
 3. Optionally run `python3 scripts/check_links.py` to catch dead links.
-4. Commit all changed files, including `public/`. Then re-run the hub's sync so the live site picks it up.
+4. Commit all changed files, including `public/`. Once merged to main, the live site updates by itself (see below).
 
 ## Entry fields
 
