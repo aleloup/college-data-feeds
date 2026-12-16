@@ -22,6 +22,7 @@ a pull request when anything changed.
 import argparse
 import datetime
 import json
+import os
 import socket
 import ssl
 import sys
@@ -226,6 +227,12 @@ def main():
     if args.report:
         Path(args.report).write_text(report + "\n", encoding="utf-8")
     broken = sum(1 for r in results if r[3] == "broken")
+    if os.environ.get("GITHUB_ACTIONS"):
+        # Annotations show on the run and pull request pages without opening the logs.
+        print(f"::notice title=Link check::{report.splitlines()[2]}")
+        for s, field, url, kind, detail in results:
+            if kind in ("broken", "home-redirect", "moved"):
+                print(f"::warning title={kind} link::{s['id']} {field}: {url} ({detail})")
     print(f"Done: {len(results)} links, {broken} broken." + (" sources.json updated." if changed else ""))
     sys.exit(1 if broken and not args.apply else 0)
 

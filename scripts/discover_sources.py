@@ -205,6 +205,10 @@ def main():
     candidates.sort(key=lambda c: (-score(cache[c["re3data_id"]]), c["first_seen"], c["name"].lower()))
     CANDIDATES.write_text(json.dumps(candidates, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"{len(candidates)} candidates written to {CANDIDATES.relative_to(ROOT)}.")
+    if os.environ.get("GITHUB_ACTIONS"):
+        print(f"::notice title=Discovery::{len(ids)} in registry, {len(new)} fetched, {len(candidates)} candidates")
+        for c in candidates[:8]:
+            print(f"::notice title=Candidate::{c['name']} | {'; '.join(c['institutions'][:2])} | {c['url']}")
 
     if args.summary:
         lines = [f"## Source discovery, {today}", "",
