@@ -16,6 +16,7 @@ on:
     branches: [main]
     paths:
       - "data/sources.json"
+      - "data/featured.json"
       - "scripts/**"
       - "site/**"
       - "public/**"

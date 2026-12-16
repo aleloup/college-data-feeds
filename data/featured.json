@@ -1,0 +1,173 @@
+{
+ "_about": "Hand-picked starting points shown on the home page. Each goal lists 6 source ids from sources.json. 'topic' or 'q' sets what 'See all' shows.",
+ "goals": [
+  {
+   "id": "markets",
+   "title": "Invest and track markets",
+   "blurb": "Factor returns, valuations, volatility and sentiment that quant investors lean on.",
+   "topic": "Finance & Markets",
+   "picks": [
+    "french-data-library",
+    "shiller-online-data",
+    "damodaran-online",
+    "nyu-vlab",
+    "baker-wurgler-sentiment",
+    "ritter-ipo"
+   ]
+  },
+  {
+   "id": "economy",
+   "title": "Understand the economy",
+   "blurb": "Consumer mood, growth, trade and tariffs, from this month back to the 1800s.",
+   "topic": "Economics & Trade",
+   "picks": [
+    "michigan-consumer-sentiment",
+    "baker-bloom-davis-epu",
+    "yale-budget-lab-tariffs",
+    "penn-world-table",
+    "atlas-economic-complexity",
+    "maddison-project"
+   ]
+  },
+  {
+   "id": "elections",
+   "title": "Follow elections and politics",
+   "blurb": "Vote counts, how Congress votes, what voters think and how democracies are doing.",
+   "topic": "Politics & Society",
+   "picks": [
+    "mit-election-lab",
+    "voteview",
+    "ces",
+    "american-presidency-project",
+    "dime",
+    "v-dem"
+   ]
+  },
+  {
+   "id": "climate",
+   "title": "Watch the climate change",
+   "blurb": "The Keeling Curve, sea ice, global temperature, drought and carbon emissions.",
+   "topic": "Climate & Environment",
+   "picks": [
+    "scripps-co2",
+    "nsidc-sea-ice-index",
+    "hadcrut5",
+    "us-drought-monitor",
+    "global-carbon-budget",
+    "cu-sea-level"
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "Train or test an AI model",
+   "blurb": "Classic benchmark datasets, from your first classifier to grading coding agents.",
+   "topic": "Machine Learning & Computing",
+   "picks": [
+    "uci-ml-repo",
+    "cifar",
+    "movielens",
+    "squad",
+    "imagenet",
+    "swe-bench"
+   ]
+  },
+  {
+   "id": "space",
+   "title": "Explore space",
+   "blurb": "Planets around other stars, asteroid orbits, Mars close-ups and gravitational waves.",
+   "topic": "Space & Astronomy",
+   "picks": [
+    "nasa-exoplanet-archive",
+    "jpl-horizons",
+    "hirise",
+    "minor-planet-center",
+    "gwosc",
+    "sdss"
+   ]
+  },
+  {
+   "id": "health",
+   "title": "Track health and disease",
+   "blurb": "Health by county, flu and COVID signals, causes of death worldwide.",
+   "topic": "Health & Medicine",
+   "picks": [
+    "county-health-rankings",
+    "delphi-epidata",
+    "ihme-ghdx",
+    "human-mortality-database",
+    "project-tycho",
+    "physionet"
+   ]
+  },
+  {
+   "id": "opportunity",
+   "title": "Study inequality and opportunity",
+   "blurb": "Who gets ahead, where, and why: mobility, evictions, wealth and childhood.",
+   "q": "inequality",
+   "picks": [
+    "opportunity-insights",
+    "eviction-lab",
+    "wid",
+    "realtime-inequality",
+    "child-opportunity-index",
+    "ipums"
+   ]
+  },
+  {
+   "id": "law",
+   "title": "Look up laws and court cases",
+   "blurb": "Every Supreme Court decision, oral argument audio, US case law and constitutions.",
+   "topic": "Law & Courts",
+   "picks": [
+    "scdb",
+    "oyez",
+    "caselaw-access-project",
+    "constitute",
+    "stanford-open-policing",
+    "national-registry-exonerations"
+   ]
+  },
+  {
+   "id": "nature",
+   "title": "Explore plants, animals and life",
+   "blurb": "Bird sightings, the tree of life, fossils, animal tracking and protein shapes.",
+   "topic": "Biology & Genomics",
+   "picks": [
+    "ebird",
+    "open-tree-of-life",
+    "movebank",
+    "paleobiology-database",
+    "amphibiaweb",
+    "rcsb-pdb"
+   ]
+  },
+  {
+   "id": "history",
+   "title": "Dig into history",
+   "blurb": "Centuries of trials, treaties, economies and books, digitized and searchable.",
+   "q": "history",
+   "picks": [
+    "old-bailey-online",
+    "avalon-project",
+    "maddison-project",
+    "hathitrust",
+    "perseus-digital-library",
+    "mapping-inequality"
+   ]
+  },
+  {
+   "id": "words",
+   "title": "Work with words and language",
+   "blurb": "Dictionaries, word vectors, pronunciations and huge collections of real text.",
+   "topic": "Language & Text",
+   "picks": [
+    "wordnet",
+    "glove",
+    "cmudict",
+    "coca",
+    "imdb-large-movie-review",
+    "speech-accent-archive"
+   ]
+  }
+ ]
+}

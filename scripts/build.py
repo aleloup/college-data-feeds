@@ -12,6 +12,7 @@ import build_site  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "data" / "sources.json"
+FEATURED = ROOT / "data" / "featured.json"
 CSV_OUT = ROOT / "data" / "sources.csv"
 TEMPLATE = ROOT / "site" / "template.html"
 HTML_OUT = ROOT / "site" / "index.html"
@@ -42,6 +43,28 @@ def validate(sources):
     return errors
 
 
+def load_featured(sources):
+    """Hand-picked starting points for the home page. Unknown ids are dropped with a warning
+    so a removed source never blocks a build."""
+    if not FEATURED.exists():
+        return {"goals": []}
+    featured = json.loads(FEATURED.read_text(encoding="utf-8"))
+    ids = {s["id"] for s in sources}
+    cats = {s["category"] for s in sources}
+    for g in featured.get("goals", []):
+        missing = [i for i in g["picks"] if i not in ids]
+        if missing:
+            print(f"Warning: featured goal '{g['id']}' lists unknown sources, skipped: {', '.join(missing)}")
+        g["picks"] = [i for i in g["picks"] if i in ids]
+        if g.get("topic") and g["topic"] not in cats:
+            print(f"Warning: featured goal '{g['id']}' names unknown topic '{g['topic']}'")
+            g.pop("topic")
+        if not g.get("topic") and not g.get("q"):
+            g["q"] = g["title"].split()[-1].lower()
+    featured.pop("_about", None)
+    return featured
+
+
 def main():
     sources = json.loads(SOURCES.read_text(encoding="utf-8"))
     errors = validate(sources)
@@ -62,12 +85,12 @@ def main():
                         "; ".join(a["formats"]), a.get("api_docs", ""), s["update_frequency"],
                         s["coverage"], s["license"], s["url"], s.get("notes", ""), s["last_checked"]])
 
-    data = json.dumps(sources, ensure_ascii=False).replace("</", "<\\/")
-    standalone = TEMPLATE.read_text(encoding="utf-8").replace("/*DATA*/[]", data)
+    featured = load_featured(sources)
+    standalone = build_site.fill_data(TEMPLATE.read_text(encoding="utf-8"), sources, featured)
     for marker in ("<!--HEAD-->", "<!--STATIC-->", "<!--NOSCRIPT-->", "<!--DOWNLOADS-->"):
         standalone = standalone.replace(marker, "")
     HTML_OUT.write_text(standalone, encoding="utf-8")
-    pages = build_site.build(sources, CSV_OUT)
+    pages = build_site.build(sources, CSV_OUT, featured)
     print(f"OK: {len(sources)} sources -> {CSV_OUT.name}, {HTML_OUT.relative_to(ROOT)}, "
           f"{build_site.OUT.relative_to(ROOT)}/ ({pages} pages)")
 

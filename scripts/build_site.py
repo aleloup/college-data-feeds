@@ -167,7 +167,15 @@ def write(rel_path, content):
     f.write_text(content, encoding="utf-8")
 
 
-def build(sources, csv_path):
+def fill_data(template, sources, featured):
+    """Inline the catalog and the home page's hand-picked goals into the page template."""
+    def js(obj):
+        return json.dumps(obj, ensure_ascii=False).replace("</", "<\\/")
+    return (template.replace("/*DATA*/[]", js(sources))
+            .replace('/*FEATURED*/{"goals": []}', js(featured)))
+
+
+def build(sources, csv_path, featured=None):
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir(parents=True)
@@ -194,12 +202,10 @@ def build(sources, csv_path):
     write(path, content)
 
     # Home: the searchable catalog, with plain links so search engines can follow them.
-    data = json.dumps(sources, ensure_ascii=False).replace("</", "<\\/")
     static = (f'<nav class="topics" aria-label="Topics"><span class="label">Browse</span>' +
               "".join(f'<a href="{BASE_PATH}/topics/{slug(c)}/">{e(c)}</a>' for c in cats) + "</nav>")
     noscript = "<noscript><ul>" + "".join(source_li(s) for s in sources) + "</ul></noscript>"
-    home = (TEMPLATE.read_text(encoding="utf-8")
-            .replace("/*DATA*/[]", data)
+    home = (fill_data(TEMPLATE.read_text(encoding="utf-8"), sources, featured or {"goals": []})
             .replace('/*PAGEBASE*/""', json.dumps(BASE_PATH))
             .replace("<!--HEAD-->", f'<meta name="description" content="{len(sources)} free data feeds and APIs from universities, searchable by topic, with what each contains and how to use it.">\n'
                                     f'<link rel="canonical" href="{SITE_ORIGIN}{BASE_PATH}/">')

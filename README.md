@@ -7,6 +7,7 @@ A catalog of free data feeds and APIs published by universities, sorted by topic
 | Path | What it is |
 | --- | --- |
 | `data/sources.json` | The catalog. Edit this file; everything else is generated from it. |
+| `data/featured.json` | The home page's "start with what you want to do" goals: a title, a one-line blurb, 6 hand-picked source ids, and the topic (or search word) that "See all" opens. |
 | `data/sources.csv` | Spreadsheet version, generated. |
 | `site/index.html` | Searchable web page with filters, generated. Opens straight from disk. |
 | `site/template.html` | The page template. |
@@ -38,6 +39,10 @@ It needs one repository secret, `HUB_PUSH_TOKEN`: a fine-grained GitHub token wi
 2. Run `python3 scripts/build.py`. It refuses to build if a required field is missing.
 3. Optionally run `python3 scripts/check_links.py` to catch dead links.
 4. Commit all changed files, including `public/`. Once merged to main, the live site updates by itself (see below).
+
+## Home page goals
+
+The home page offers goals like "Invest and track markets" or "Explore space". Each one opens six hand-picked starter sources, then a button to see the whole topic. To change them, edit `data/featured.json` and rebuild. Picks with a dead link (`link_problems`) are hidden automatically, and an id that no longer exists is skipped with a warning, so the build never breaks over a pick. A goal can be linked directly: `/college-data-feeds/?goal=space`.
 
 ## Entry fields
 

@@ -56,6 +56,27 @@ dt{color:var(--muted)}dd{margin:0;overflow-wrap:anywhere}
 .go{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--hot);color:#fff;text-decoration:none;font-weight:600;border:0;cursor:pointer}
 .btn.ghost{background:none;color:var(--ink);border:1px solid var(--line)}
+.searchrow{display:flex;gap:10px;max-width:860px;flex-wrap:wrap}
+.searchrow #q{flex:1 1 300px}
+.surprise{min-height:52px;padding:0 20px;border-radius:12px;border:1px solid #3d6b7c;background:none;color:var(--hero-ink);font-weight:600;cursor:pointer;white-space:nowrap}
+.surprise:hover{border-color:var(--hot);color:#fff}
+.ask{margin:28px 0 10px!important;font-size:14px;font-weight:600;color:#93b3c0!important;letter-spacing:.04em;text-transform:uppercase}
+.goals{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:1240px}
+.goal{background:#0c2f3d;border:1px solid #1d4757;border-radius:12px;padding:12px 14px;text-align:left;cursor:pointer;color:var(--hero-ink);display:flex;flex-direction:column;gap:2px;min-height:44px}
+.goal b{font:700 17px/1.2 "Space Grotesk",system-ui,sans-serif}
+.goal span{font-size:13px;color:#93b3c0}
+.goal:hover,.goal[aria-pressed=true]{border-color:var(--hot);background:#10394a}
+.goal[aria-pressed=true]{box-shadow:inset 4px 0 0 var(--hot)}
+#start{padding:28px max(5vw,16px) 8px;max-width:1440px;margin:0 auto;scroll-margin-top:8px}
+#start>h2{font-size:clamp(26px,3vw,34px);margin:0 0 4px}
+#start .sub{margin:0 0 16px;color:var(--muted);max-width:70ch}
+.kicker{font-size:13px;font-weight:600;color:var(--hot-ink);letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
+.picks{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.picks .card{border:1.5px solid var(--hot-ink)}
+.num{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--hot);color:#fff;font:700 13px/1 "Space Grotesk",system-ui,sans-serif;margin-right:6px}
+.seeall{margin:18px 0 0;display:flex;gap:10px;flex-wrap:wrap}
+@media (max-width:1000px){.goals,.picks{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.goals,.picks{grid-template-columns:1fr}.goal span{display:none}}
 .topics{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:18px;font-size:14px;max-width:900px}
 .topics a{color:#b7d3de}.topics a:hover{color:#fff}
 .topics .label{color:#7fa3b2}
@@ -69,9 +90,11 @@ footer{max-width:1440px;margin:0 auto;padding:0 max(5vw,16px) 40px;color:var(--m
 <section class="hero">
   <h1>Free data from universities, in one place</h1>
   <p id="intro">Datasets and APIs from Harvard, MIT, Dartmouth and hundreds more, with what each one contains and how you can use it.</p>
-  <input type="search" id="q" placeholder="Try stocks, drought, elections" aria-label="Search sources">
+  <div class="searchrow"><input type="search" id="q" placeholder="Try stocks, drought, elections" aria-label="Search sources"><button class="surprise" id="surprise" type="button">Surprise me</button></div>
+  <div id="goalwrap" hidden><p class="ask" id="ask">Or start with what you want to do</p><div class="goals" id="goals" role="group" aria-labelledby="ask"></div></div>
   <!--STATIC-->
 </section>
+<section id="start" hidden aria-live="polite"></section>
 <div class="tb">
   <select id="cat" aria-label="Topic"><option value="">All topics</option></select>
   <select id="sort" aria-label="Sort by">
@@ -89,6 +112,7 @@ footer{max-width:1440px;margin:0 auto;padding:0 max(5vw,16px) 40px;color:var(--m
 <footer><!--DOWNLOADS-->Details were checked on the date shown for each source. Licenses and access rules change, so confirm on the source before building on it.</footer>
 <script>
 const SOURCES = /*DATA*/[];
+const FEATURED = /*FEATURED*/{"goals": []};
 const PAGE_BASE = /*PAGEBASE*/"";
 {
 const $ = id => document.getElementById(id);
@@ -185,6 +209,48 @@ function open(i) {
   history.replaceState(null, "", "#" + encodeURIComponent(s.id));
 }
 function close() { $("drawer").close(); }
+
+// "Start with a goal": hand-picked sources from data/featured.json. Dead links are skipped.
+const byId = Object.fromEntries(SOURCES.map((s, i) => [s.id, i]));
+const goals = FEATURED.goals.map(g => ({ ...g, picks: g.picks.filter(id => id in byId && !SOURCES[byId[id]].link_problems) }))
+  .filter(g => g.picks.length);
+function setGoalParam(id) {
+  const u = new URL(location.href);
+  if (id) u.searchParams.set("goal", id); else u.searchParams.delete("goal");
+  history.replaceState(null, "", u.pathname + u.search + u.hash);
+}
+function pickGoal(k, scroll) {
+  const g = goals[k]; if (!g) return;
+  document.querySelectorAll(".goal").forEach(b => b.setAttribute("aria-pressed", b.dataset.k == k));
+  const all = g.topic ? SOURCES.filter(s => s.category === g.topic).length : 0;
+  $("start").hidden = false;
+  $("start").innerHTML = `<div class="kicker">Start here</div><h2>${esc(g.title)}</h2>
+    <p class="sub">${esc(g.blurb)} These are the easiest way in. Click one for what's inside and how to use it.</p>
+    <div class="picks">${g.picks.map((id, n) => card(SOURCES[byId[id]], byId[id]).replace('<span class="cat">', `<span class="cat"><span class="num">${n + 1}</span>`)).join("")}</div>
+    <p class="seeall"><button class="btn" id="seeall">${g.topic ? `See all ${all} ${esc(g.topic)} sources` : `See everything about ${esc(g.q)}`}</button>
+    <button class="btn ghost" id="back">Back to all goals</button></p>`;
+  $("seeall").onclick = () => {
+    $("cat").value = g.topic || ""; $("q").value = g.topic ? "" : g.q;
+    render(); document.querySelector(".tb").scrollIntoView({ behavior: "smooth" });
+  };
+  $("back").onclick = () => {
+    $("start").hidden = true; setGoalParam("");
+    document.querySelectorAll(".goal").forEach(b => b.setAttribute("aria-pressed", "false"));
+    $("goals").scrollIntoView({ behavior: "smooth", block: "center" });
+  };
+  setGoalParam(g.id);
+  if (scroll) $("start").scrollIntoView({ behavior: "smooth" });
+}
+if (goals.length) {
+  $("goalwrap").hidden = false;
+  $("goals").innerHTML = goals.map((g, k) => `<button class="goal" type="button" data-k="${k}" aria-pressed="false"><b>${esc(g.title)}</b><span>${esc(g.blurb)}</span></button>`).join("");
+  $("goals").addEventListener("click", e => { const b = e.target.closest(".goal"); if (b) pickGoal(+b.dataset.k, true); });
+  $("start").addEventListener("click", e => { const b = e.target.closest(".card"); if (b) open(+b.dataset.i); });
+}
+$("surprise").addEventListener("click", () => {
+  const ok = SOURCES.map((s, i) => i).filter(i => !SOURCES[i].link_problems);
+  open(ok[Math.floor(Math.random() * ok.length)]);
+});
 $("drawer").addEventListener("close", () => history.replaceState(null, "", location.pathname + location.search));
 $("drawer").addEventListener("click", e => {
   const r = $("drawer").getBoundingClientRect();
@@ -193,6 +259,8 @@ $("drawer").addEventListener("click", e => {
 $("list").addEventListener("click", e => { const b = e.target.closest(".card"); if (b) open(+b.dataset.i); });
 ["q", "cat", "sort", "api", "open", "fresh"].forEach(id => $(id).addEventListener("input", render));
 render();
+const firstGoal = goals.findIndex(g => g.id === new URLSearchParams(location.search).get("goal"));
+if (firstGoal >= 0) pickGoal(firstGoal, false);
 const start = decodeURIComponent(location.hash.slice(1));
 if (start) open(SOURCES.findIndex(s => s.id === start));
 }
