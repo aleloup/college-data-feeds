@@ -17,6 +17,10 @@ A catalog of free data feeds and APIs published by universities, sorted by topic
 | `scripts/check_links.py` | Checks every link; with `--apply` updates moved links and marks dead ones. |
 | `.github/workflows/check-links.yml` | Runs the link check every Monday and opens a pull request with any fixes. |
 | `scripts/merge_batches.py` | Folds `data/batches/*.json` into the catalog, skipping duplicate ids and URLs. |
+| `scripts/discover_sources.py` | Finds university-run open data repositories in the re3data registry that the catalog lacks. |
+| `.github/workflows/discover-sources.yml` | Runs the discovery scan on the 1st of each month. |
+| `docs/monthly-source-run.md` | Instructions the monthly Claude run follows to write up candidates. |
+| `data/discovery/reviewed.json` | Candidates already looked at, with the decision and reason, so they aren't proposed again. |
 
 ## Website
 
@@ -58,6 +62,15 @@ It needs one repository secret, `HUB_PUSH_TOKEN`: a fine-grained GitHub token wi
 A GitHub Action checks every `url` and `api_docs` link each Monday. Links that moved permanently are updated to the new address. Dead links (404, gone, unknown host) get a `link_problems` note on the source, which clears itself once the link works again; nothing is deleted. Sites that refuse automated checks or time out are only listed in the report. Any change arrives as one pull request named "Weekly link check" for review. The report for every run is on its page in the Actions tab, and you can start a run there with "Run workflow".
 
 One-time setup so the Action can open that pull request: Settings > Actions > General > Workflow permissions > tick "Allow GitHub Actions to create and approve pull requests".
+
+## Finding new sources
+
+Two steps, once a month:
+
+1. **Registry scan (free GitHub Action, 1st of the month).** `scripts/discover_sources.py` reads [re3data](https://www.re3data.org), a registry of about 3,000 research data repositories, keeps the ones run by a university or college that are open and still running, and drops anything already in the catalog or in `data/discovery/reviewed.json`. The result goes to `data/discovery/candidates.json` on the branch `bot/source-candidates`; main is not touched.
+2. **Claude write-up (scheduled Claude task, 3rd of the month).** Claude reads the candidates, checks each one, writes full entries for the good ones (contents, use cases, access, license), adds every candidate it looked at to `reviewed.json` with a reason, rebuilds, and opens one pull request, "New sources for <month>". The steps are in `docs/monthly-source-run.md`. Nothing is added until that pull request is merged.
+
+To run the scan by hand: Actions tab > Discover sources > Run workflow.
 
 ## Caveats
 
