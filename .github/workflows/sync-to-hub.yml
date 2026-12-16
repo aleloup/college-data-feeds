@@ -1,0 +1,98 @@
+# Sends catalog changes to the live site at projects.alexleloup.com/college-data-feeds/.
+#
+# On every push to main that touches the catalog (a merged pull request, including the weekly
+# link check and the monthly new-sources pull request), it:
+#   1. rebuilds the site with scripts/build.py, so a pull request that only edited
+#      data/sources.json still reaches the live site,
+#   2. copies public/college-data-feeds/ into the aleloup/projects repo and rebuilds its landing page,
+#   3. pushes that to projects' main branch, whose Deploy workflow publishes it to Cloudflare.
+# If nothing changed, it pushes nothing.
+#
+# Needs the repository secret HUB_PUSH_TOKEN: a fine-grained GitHub token limited to the
+# aleloup/projects repo with Contents: Read and write. Until it exists, this skips with a warning.
+name: Sync to hub
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/sources.json"
+      - "scripts/**"
+      - "site/**"
+      - "public/**"
+      - ".github/workflows/sync-to-hub.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync-to-hub
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      HUB_PUSH_TOKEN: ${{ secrets.HUB_PUSH_TOKEN }}
+    steps:
+      - name: Stop if the hub token isn't saved yet
+        id: token
+        run: |
+          if [ -z "$HUB_PUSH_TOKEN" ]; then
+            echo "::warning::No HUB_PUSH_TOKEN secret in this repo, so the live site was not updated. See README, 'Automatic updates to the live site'."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - if: steps.token.outputs.ok == 'true'
+        uses: actions/checkout@v4
+        with:
+          path: catalog
+
+      # Build before the hub repo (and its token) is checked out.
+      - name: Rebuild the catalog site
+        if: steps.token.outputs.ok == 'true'
+        run: python3 catalog/scripts/build.py
+
+      - if: steps.token.outputs.ok == 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: aleloup/projects
+          ref: main
+          token: ${{ secrets.HUB_PUSH_TOKEN }}
+          path: hub
+
+      - if: steps.token.outputs.ok == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Copy the catalog into the hub and rebuild its landing page
+        if: steps.token.outputs.ok == 'true'
+        run: |
+          sh hub/scripts/sync-project.sh college-data-feeds "$GITHUB_WORKSPACE/catalog/public/college-data-feeds"
+          node hub/scripts/build.mjs
+
+      - name: Push to the hub's main branch
+        if: steps.token.outputs.ok == 'true'
+        working-directory: hub
+        run: |
+          git add -A
+          if git diff --cached --quiet; then
+            echo "The live catalog is already up to date. Nothing to push."
+            exit 0
+          fi
+          git diff --cached --stat | tail -1
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Update College Data Feeds from college-data-feeds@${GITHUB_SHA::7}" \
+            -m "https://github.com/${GITHUB_REPOSITORY}/commit/${GITHUB_SHA}"
+          for try in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            echo "Push rejected, pulling the hub's latest main and retrying ($try)."
+            git pull -q --rebase origin main
+          done
+          echo "::error::Couldn't push to aleloup/projects main."
+          exit 1
