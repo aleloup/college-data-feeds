@@ -20,9 +20,6 @@ OUT = ROOT / "public" / BASE_PATH.strip("/")
 TEMPLATE = ROOT / "site" / "template.html"
 STYLE = ROOT / "site" / "pages.css"
 SITE_NAME = "College Data Feeds"
-SUGGEST_URL = ("mailto:hello@alexleloup.com?subject=" +
-               "Suggest%20a%20source%20for%20College%20Data%20Feeds&body=" +
-               "Name%3A%0AUniversity%3A%0ALink%3A%0AWhat%20it%20contains%3A%0A")
 
 e = lambda t: html.escape(str(t or ""), quote=True)
 
@@ -60,7 +57,7 @@ def page(title, description, canonical_path, body, json_ld=None):
 {ld}
 </head>
 <body>
-<nav class="top"><a href="{BASE_PATH}/">{SITE_NAME}</a><span><a href="{BASE_PATH}/topics/">Topics</a><a href="{e(SUGGEST_URL)}">Suggest a source</a></span></nav>
+<nav class="top"><a href="{BASE_PATH}/">{SITE_NAME}</a><span><a href="{BASE_PATH}/topics/">Topics</a></span></nav>
 <main class="page">
 {body}
 </main>
@@ -208,7 +205,7 @@ def build(sources, csv_path):
                                     f'<link rel="canonical" href="{SITE_ORIGIN}{BASE_PATH}/">')
             .replace("<!--STATIC-->", static)
             .replace("<!--NOSCRIPT-->", noscript)
-            .replace("<!--SUGGEST-->", f'<a href="{e(SUGGEST_URL)}">Suggest a source</a> · <a href="{BASE_PATH}/sources.csv">Download as CSV</a> · <a href="{BASE_PATH}/sources.json">JSON</a> · '))
+            .replace("<!--SUGGEST-->", f' · <a href="{BASE_PATH}/sources.csv">Download as CSV</a> · <a href="{BASE_PATH}/sources.json">JSON</a> · '))
     (OUT / "index.html").write_text(home, encoding="utf-8")
 
     (OUT / "404.html").write_text(page("Page not found | " + SITE_NAME, "Page not found.", f"{BASE_PATH}/",
