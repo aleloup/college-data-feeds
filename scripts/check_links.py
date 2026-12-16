@@ -108,9 +108,13 @@ def classify(url, status, final, hops):
         old, new = urlparse(url), urlparse(final)
         if new.path in ("", "/") and old.path not in ("", "/"):
             return "home-redirect", final
-        if hops and all(h in PERMANENT for h in hops):
-            return "moved", final
-        return "ok", ""  # temporary redirects (logins, load balancers): leave the link alone
+        if not (hops and all(h in PERMANENT for h in hops)):
+            return "ok", ""  # temporary redirects (logins, load balancers): leave the link alone
+        same_host = old.netloc.removeprefix("www.") == new.netloc.removeprefix("www.")
+        https_upgrade = old.scheme == "http" and new.scheme == "https"
+        if same_host and not https_upgrade and new.path.startswith(old.path.rstrip("/")):
+            return "ok", ""  # e.g. example.edu -> example.edu/home: the short address still works
+        return "moved", final
     if status in DEAD_CODES or status in ("unknown-host", "connection-refused", "bad-certificate",
                                           "too-many-redirects"):
         return "broken", str(status)
