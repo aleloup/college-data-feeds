@@ -205,7 +205,7 @@ def build(sources, csv_path):
                                     f'<link rel="canonical" href="{SITE_ORIGIN}{BASE_PATH}/">')
             .replace("<!--STATIC-->", static)
             .replace("<!--NOSCRIPT-->", noscript)
-            .replace("<!--SUGGEST-->", f' · <a href="{BASE_PATH}/sources.csv">Download as CSV</a> · <a href="{BASE_PATH}/sources.json">JSON</a> · '))
+            .replace("<!--DOWNLOADS-->", f'<a href="{BASE_PATH}/sources.csv">Download as CSV</a> · <a href="{BASE_PATH}/sources.json">JSON</a> · '))
     (OUT / "index.html").write_text(home, encoding="utf-8")
 
     (OUT / "404.html").write_text(page("Page not found | " + SITE_NAME, "Page not found.", f"{BASE_PATH}/",

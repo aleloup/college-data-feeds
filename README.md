@@ -12,7 +12,7 @@ A catalog of free data feeds and APIs published by universities, sorted by topic
 | `site/template.html` | The page template. |
 | `site/pages.css` | Styles for the per-source and per-topic pages. |
 | `public/college-data-feeds/` | The public website, generated: search page, one page per source, one per topic, `sitemap.xml`. |
-| `scripts/build_site.py` | Generates `public/`. Called by `build.py`; the site address and suggest-a-source link are set at the top. |
+| `scripts/build_site.py` | Generates `public/`. Called by `build.py`; the site address is set at the top. |
 | `scripts/build.py` | Validates the catalog and rebuilds the CSV and page. |
 | `scripts/check_links.py` | Reports source links that are broken or redirect. |
 | `scripts/merge_batches.py` | Folds `data/batches/*.json` into the catalog, skipping duplicate ids and URLs. |

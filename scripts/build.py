@@ -64,7 +64,7 @@ def main():
 
     data = json.dumps(sources, ensure_ascii=False).replace("</", "<\\/")
     standalone = TEMPLATE.read_text(encoding="utf-8").replace("/*DATA*/[]", data)
-    for marker in ("<!--HEAD-->", "<!--STATIC-->", "<!--NOSCRIPT-->", "<!--SUGGEST-->"):
+    for marker in ("<!--HEAD-->", "<!--STATIC-->", "<!--NOSCRIPT-->", "<!--DOWNLOADS-->"):
         standalone = standalone.replace(marker, "")
     HTML_OUT.write_text(standalone, encoding="utf-8")
     pages = build_site.build(sources, CSV_OUT)
