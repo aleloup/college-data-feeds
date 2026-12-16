@@ -10,16 +10,23 @@ A catalog of free data feeds and APIs published by universities, sorted by topic
 | `data/sources.csv` | Spreadsheet version, generated. |
 | `site/index.html` | Searchable web page with filters, generated. Opens straight from disk. |
 | `site/template.html` | The page template. |
+| `site/pages.css` | Styles for the per-source and per-topic pages. |
+| `public/college-data-feeds/` | The public website, generated: search page, one page per source, one per topic, `sitemap.xml`. |
+| `scripts/build_site.py` | Generates `public/`. Called by `build.py`; the site address is set at the top. |
 | `scripts/build.py` | Validates the catalog and rebuilds the CSV and page. |
 | `scripts/check_links.py` | Reports source links that are broken or redirect. |
 | `scripts/merge_batches.py` | Folds `data/batches/*.json` into the catalog, skipping duplicate ids and URLs. |
+
+## Website
+
+The site is served at **projects.alexleloup.com/college-data-feeds**. The hub in [aleloup/projects](https://github.com/aleloup/projects) copies the whole `public/college-data-feeds/` folder into its own `public/` and serves it. Every link in it starts with `/college-data-feeds/`. To preview locally, run `python3 -m http.server -d public 8000` and open http://localhost:8000/college-data-feeds/.
 
 ## Add or change a source
 
 1. Edit `data/sources.json` (copy an existing entry as a starting point).
 2. Run `python3 scripts/build.py`. It refuses to build if a required field is missing.
 3. Optionally run `python3 scripts/check_links.py` to catch dead links.
-4. Commit all changed files.
+4. Commit all changed files, including `public/`. Then re-run the hub's sync so the live site picks it up.
 
 ## Entry fields
 
